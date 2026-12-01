@@ -1,0 +1,10 @@
+{
+  "iteration": 21,
+  "selected": "iter-20.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round21.py",
+  "source_hash": "1144c014d91952846f584e82b5f8e72271e10d8a5d2a71288042ce852d8210bc",
+  "interpretation": "The intensity-based seam loses thin center openings through max pooling. Replace only the authored conv2 channel with a paired-edge detector: left flank from left-facing edge channel 1, right flank from right-facing channel 6, vertically averaged, with a fixed 0.6 threshold requiring substantial edge evidence. Keep the same central torso readout. Development paired result {\"rescued\": 211, \"regressed\": 244, \"gain\": -0.06599999964237213}. Practice paired result {\"rescued\": 20, \"regressed\": 20, \"gain\": 0.0}. Rejected.",
+  "ledger_hash": "96ed99955198be02a0c7353ad17c159082ef9b27728d2282a7340cd08172079f"
+}

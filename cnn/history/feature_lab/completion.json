@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "candidate_count": 19,
+  "frozen_before_evaluation": true,
+  "selected_formula_local_replay_bit_exact": true,
+  "actual_forward_verification_all_19_candidates_passed": true,
+  "gpu_deleted": true,
+  "gpu_hosting_seconds_through_verified_deletion": 863.9513032436371,
+  "estimated_gpu_usd": 0.08399526559313138,
+  "no_epoch15_weights_accessed_in_followup": true,
+  "prior_completed_run_unchanged": true
+}

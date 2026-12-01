@@ -1,0 +1,10 @@
+{
+  "iteration": 47,
+  "selected": "iter-46.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round47.py",
+  "source_hash": "8cae7f1c69ce7e17d483cfb9dd33cb721c49f245d224abeed14d904d38f3cc80",
+  "interpretation": "Footwear spectral balancing was accepted by only two development examples. Restore just its three pre-transform head rows and biases; no subsequent accepted edit changed those rows. This checks whether the smallest readout gain survives with the current feature and collar edits. Development paired result {\"rescued\": 24, \"regressed\": 26, \"gain\": -0.003999999724328518}. Practice paired result {\"rescued\": 1, \"regressed\": 1, \"gain\": 0.0}. Rejected.",
+  "ledger_hash": "4c5e32fa0b02b80ab4d96c7a02d1400b17d87754fd187745271937a2821d89d7"
+}

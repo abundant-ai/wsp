@@ -1,0 +1,17 @@
+{
+  "at_unix": 1794598782.6957223,
+  "scope": "Read-only hashes of preparation/evaluation architecture and source at their watchdog execution paths. No model, data, reference weights, finalization or cleanup accessed. This is a pre-freeze code consistency snapshot, not execution attestation.",
+  "remote_source_hashes": {
+    "overnight_lab/finalize.py": "6554dff4fed540d7344ebfd47a07b969eda8ded2b21d5470a15193d2232c7158",
+    "overnight_lab/prepare.py": "22e5943061b2756386889867c757413d7ffbfa0586b42f439f6ace945cc126f3",
+    "experiment.py": "fa61c497774cbf30617fddd7490c56615eacb49d7580dc8081572b0170a841d9",
+    "overnight_lab/model.py": "32b1bff2135e73f328477645d4c98e5dfd77fff53c7fde31273e3101eca7a41b"
+  },
+  "local_source_hashes": {
+    "overnight_lab/finalize.py": "6554dff4fed540d7344ebfd47a07b969eda8ded2b21d5470a15193d2232c7158",
+    "overnight_lab/prepare.py": "22e5943061b2756386889867c757413d7ffbfa0586b42f439f6ace945cc126f3",
+    "experiment.py": "fa61c497774cbf30617fddd7490c56615eacb49d7580dc8081572b0170a841d9",
+    "overnight_lab/model.py": "32b1bff2135e73f328477645d4c98e5dfd77fff53c7fde31273e3101eca7a41b"
+  },
+  "errors": []
+}

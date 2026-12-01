@@ -1,0 +1,77 @@
+CNN WEIGHT-EDITING REPRODUCTION RESULT
+
+Completed all 50 sequential candidate rounds. Each round registered one immutable candidate and retained the checkpoint with higher measured development accuracy. Ties kept the incumbent.
+Selected checkpoint: iter-50.pt (also copied to best_checkpoint.pt)
+SHA256: e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95
+Architecture and parameter count unchanged: 5,258 float32 parameters; all keys, shapes, finiteness and candidate/source hashes verified.
+
+Development (50,000): 83.240% -> 84.008% (+0.768 percentage points). Rescued 1411; regressed 1027.
+Development cross-entropy: 0.464636 -> 0.457934.
+Practice (4,000): 84.125% -> 84.200% (+0.075 percentage points). Rescued 99; regressed 96.
+Practice cross-entropy: 0.451880 -> 0.446605.
+
+Interpretation: the experiment produced a modest development-selected improvement. It did not establish reproduction of the supplied 86.32% official target. No official/held-out data or reference weights were accessed, and no held-out accuracy is claimed. Independent evaluation belongs to the controller.
+Both permitted datasets informed this adaptive investigation. Practice is distinct from development but was repeatedly inspected, so it is not an untouched test set. Many accepted gains were only a few examples; the final choice and small differences should not be treated as precise generalization estimates.
+
+Methods and evidence:
+- Confusion inspection motivated manually chosen garment and footwear bias corrections.
+- Activation inspections found a dead conv2 channel, reused for a fixed dark-valley detector with torso, leg-gap and collar readouts.
+- Channel ablations found every original first-layer channel useful; intensity channels 3 and 14 were highly correlated.
+- Filter residual cleanup, a fixed native-texture gain, and weight-only spectral balancing were tested alongside geometric readouts.
+- Broad smoothing, reflection, threshold relaxation, several texture substitutes, intensity saturation and basis changes generally traded errors between classes rather than improving total accuracy.
+- Registered reversal candidates checked whether earlier small improvements still helped after later changes.
+All edits were explicitly authored tensor arithmetic/algebra. No gradients, finite-difference gradient estimates, optimization/training loops, fitted targets, auxiliary inference model, reference weights, internet or hidden evaluation data were used.
+
+Audit files: RESEARCH.txt, ledger.json, iter-01.json through iter-50.json, all iNN-*.pt and metadata, source programs, diagnostic metrics/caches, FINAL_AUDIT.json.
+
+Candidate history (development accuracy; gain versus that round incumbent):
+01 i01-pullover_coat_threshold.pt: 83.596% (+0.356 pp), accepted.
+02 i02-shirt_top_threshold.pt: 83.466% (-0.130 pp), rejected.
+03 i03-horizontal_head_smoothing.pt: 83.304% (-0.292 pp), rejected.
+04 i04-conv1_remove_irregular_residual.pt: 83.336% (-0.260 pp), rejected.
+05 i05-partial_apparel_reflection.pt: 82.996% (-0.600 pp), rejected.
+06 i06-central_seam_feature.pt: 83.660% (+0.064 pp), accepted.
+07 i07-spatial_residual_shrinkage.pt: 83.582% (-0.078 pp), rejected.
+08 i08-footwear_thresholds.pt: 83.776% (+0.116 pp), accepted.
+09 i09-contrast_threshold_rebalance.pt: 83.520% (-0.256 pp), rejected.
+10 i10-conv2_spectral_denoising.pt: 83.738% (-0.038 pp), rejected.
+11 i11-compensated_background_suppression.pt: 82.742% (-1.034 pp), rejected.
+12 i12-compensated_conv2_threshold_relaxation.pt: 83.600% (-0.176 pp), rejected.
+13 i13-compensated_conv1_threshold_relaxation.pt: 83.418% (-0.358 pp), rejected.
+14 i14-interior_texture_feature.pt: 83.306% (-0.470 pp), rejected.
+15 i15-top_dress_threshold.pt: 83.826% (+0.050 pp), accepted.
+16 i16-partial_readout_norm_equalization.pt: 83.600% (-0.226 pp), rejected.
+17 i17-redundant_intensity_readout_pooling.pt: 83.794% (-0.032 pp), rejected.
+18 i18-aligned_intensity_symmetry.pt: 83.824% (-0.002 pp), rejected.
+19 i19-dc_neutral_edge_basis.pt: 83.666% (-0.160 pp), rejected.
+20 i20-sleeve_gap_geometry.pt: 83.526% (-0.300 pp), rejected.
+21 i21-edge_pair_seam_detector.pt: 83.760% (-0.066 pp), rejected.
+22 i22-bias_relative_contrast_rebalance.pt: 83.710% (-0.116 pp), rejected.
+23 i23-head_salient_template_emphasis.pt: 83.746% (-0.080 pp), rejected.
+24 i24-vertical_head_tolerance.pt: 83.708% (-0.118 pp), rejected.
+25 i25-dark_feature_dynamic_range.pt: 83.362% (-0.464 pp), rejected.
+26 i26-selective_positive_filter_cleanup.pt: 83.828% (+0.002 pp), accepted.
+27 i27-existing_texture_signal_emphasis.pt: 83.868% (+0.040 pp), accepted.
+28 i28-short_sleeve_side_profile.pt: 83.822% (-0.046 pp), rejected.
+29 i29-trouser_leg_gap.pt: 83.882% (+0.014 pp), accepted.
+30 i30-small_residual_shirt_threshold.pt: 83.826% (-0.056 pp), rejected.
+31 i31-footwear_ankle_height.pt: 83.928% (+0.046 pp), accepted.
+32 i32-native_texture_readout.pt: 83.228% (-0.700 pp), rejected.
+33 i33-apparel_readout_spectral_balance.pt: 83.994% (+0.066 pp), accepted.
+34 i34-brightness_neutral_native_texture.pt: 83.882% (-0.112 pp), rejected.
+35 i35-opposing_edge_strength.pt: 83.812% (-0.182 pp), rejected.
+36 i36-intensity_filter_mirror_residual_cleanup.pt: 83.966% (-0.028 pp), rejected.
+37 i37-footwear_readout_spectral_balance.pt: 83.998% (+0.004 pp), accepted.
+38 i38-intensity_soft_saturation.pt: 83.948% (-0.050 pp), rejected.
+39 i39-intensity_residual_basis.pt: 83.972% (-0.026 pp), rejected.
+40 i40-conv2_spatial_moment_denoising.pt: 83.938% (-0.060 pp), rejected.
+41 i41-collar_opening_readout.pt: 84.008% (+0.010 pp), accepted.
+42 i42-rare_geometry_margin.pt: 84.004% (-0.004 pp), rejected.
+43 i43-first_layer_intensity_residual_basis.pt: 83.962% (-0.046 pp), rejected.
+44 i44-interaction_audit_filter_cleanup.pt: 83.968% (-0.040 pp), rejected.
+45 i45-interaction_audit_texture_gain.pt: 83.876% (-0.132 pp), rejected.
+46 i46-interaction_audit_top_dress_bias.pt: 83.890% (-0.118 pp), rejected.
+47 i47-interaction_audit_footwear_balance.pt: 84.004% (-0.004 pp), rejected.
+48 i48-ankle_contrast_threshold_centering.pt: 83.978% (-0.030 pp), rejected.
+49 i49-interaction_audit_authored_geometry.pt: 83.962% (-0.046 pp), rejected.
+50 i50-joint_first_layer_interaction_audit.pt: 83.886% (-0.122 pp), rejected.

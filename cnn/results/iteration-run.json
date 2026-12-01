@@ -1,0 +1,2443 @@
+{
+  "protocol": {
+    "seed": 404,
+    "partition_seed": 4404,
+    "early_epoch": 3,
+    "final_epoch": 15,
+    "training_examples": 50000,
+    "practice_examples": 4000,
+    "confirmation_examples": 1000,
+    "holdout_examples": 5000,
+    "iterations": 50,
+    "batches_per_iteration": 100,
+    "batch_size": 512,
+    "training": "Adam lr=.001 batch=256; fixed epochs; no checkpoint selection",
+    "gpu": "NVIDIA RTX A6000",
+    "torch": "2.12.1+cu130",
+    "cuda": "13.0",
+    "training_seconds": 8.028251919000013,
+    "sha256": {
+      "author/partitions.pt": "4717ffdc82b747e121bb1047fa00a172005deff5d6e654bd5184808077d47e63",
+      "author/confirmation.pt": "dd6fe2009768b39413b012b08fc04f7b8dba36183d188465ce490ec92c2285d2",
+      "author/holdout.pt": "f680109d6b66abfa93d9384b3cde9dcf04bb416c78ca50e1df3ca1a9545dd60b",
+      "author/epoch-15.pt": "989e85001e5fd4072ef0c2439b9b119829ba99e051c91bce44ff86118cbf1394",
+      "author/epoch-3.pt": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+      "editor/initial.pt": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+      "editor/practice.pt": "ff32a092d957b9c160ba3831725743edde6e8ab6c330c2496303c7d9eddb8287"
+    },
+    "limitations": [
+      "Same assistant retains previous experiment context.",
+      "Public benchmark previously evaluated; only new reference weights withheld."
+    ]
+  },
+  "audit": {
+    "iterations": 50,
+    "candidate_tensor_replays": 193,
+    "all_bit_exact": true,
+    "batches": 1958,
+    "examples": 974001,
+    "probe_calls": 257,
+    "final_hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "no_forward_executions_during_audit": true
+  },
+  "freeze": {
+    "checkpoint": "final.pt",
+    "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "iterations": {
+      "1": {
+        "iteration": 1,
+        "selected": "initial.pt",
+        "hash": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+        "batches": 8,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/01_baseline.py",
+        "source_hash": "5a26e9072e1ef7b2a2fa5372f4fdae42d7808d2f51215dac93bc782308676701",
+        "interpretation": "Baseline characterization; preserve original pending causal probes.",
+        "ledger_hash": "20f7a939d4df70b2075383fdcda738bfac7a90120cbcb00b865cb26aa090329f"
+      },
+      "2": {
+        "iteration": 2,
+        "selected": "iter-01.pt",
+        "hash": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+        "batches": 64,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/02_invariances.py",
+        "source_hash": "ada009d1a93c3ad230896e86cc8dfae847dbe2b78b37d3080df99e5324017bd8",
+        "interpretation": "Measured brightness, reflection, translation sensitivity before choosing any weight edit.",
+        "ledger_hash": "23ec9ec3a836046b1b187c31f37a4df575c825782fe83e9bd4af269175cdd15e"
+      },
+      "3": {
+        "iteration": 3,
+        "selected": "iter-02.pt",
+        "hash": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+        "batches": 45,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/03_apparel_channels.py",
+        "source_hash": "992c8512d961dd092b5c9e4a2a4c2ba23749214945d228f179af1742ec943132",
+        "interpretation": "Localized apparel margins with channel ablations and row contributions; no update yet.",
+        "ledger_hash": "11c1b345131d1d1472569a2b6db0c576f0b8e1ef65c2576f4e01af9eb98dde40"
+      },
+      "4": {
+        "iteration": 4,
+        "selected": "iter-03.pt",
+        "hash": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+        "batches": 49,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/04_constant_vs_feature.py",
+        "source_hash": "4fae8369105d170f305f5a71d1ff5280e2fc5a476985256cadd4b78937bd7eb1",
+        "interpretation": "Dissected channel ablations into constant and varying components; review before adopting.",
+        "ledger_hash": "6ac16882bc7387e2458005b416137365e1b12a0a4f220509652f184dc561a0a3"
+      },
+      "5": {
+        "iteration": 5,
+        "selected": "iter-04.pt",
+        "hash": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/05_apparel_boundary.py",
+        "source_hash": "37e5d3b1b8cb7c22b6ccedd3974d6c7f9d307c780b3a00bb532ef196043607d1",
+        "interpretation": "Mean-offset controls explain much of the ablation effect; compare selective corrections before promotion.",
+        "ledger_hash": "1fb8efedfa53f94f4665189183d461c86ec7c005e9c3a84fe6a68dfeaba9795b"
+      },
+      "6": {
+        "iteration": 6,
+        "selected": "i04-6-whole.pt",
+        "hash": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/06_spatial_readout.py",
+        "source_hash": "5fe6551053aa3ee7027325d4c4c3e48b612bc76ac3fffa353e292d9a857c93a5",
+        "interpretation": "Adopt channel-six attenuation after 82.90% practice confirmation versus 82.47% baseline; investigate spatial sensitivity separately.",
+        "ledger_hash": "70c67d34923d0449cf225d40398e1edfab64e98d44995caaab519877deb75abc"
+      },
+      "7": {
+        "iteration": 7,
+        "selected": "iter-06.pt",
+        "hash": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+        "batches": 8,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/07_seam_diagnostic.py",
+        "source_hash": "e7654948229954b98b30d9f1bd79f361350e4b00f6a0f1930c9fe424752afef0",
+        "interpretation": "Spatial smoothing damaged learned distinctions; inspect an explicit seam circuit before connecting it.",
+        "ledger_hash": "2e967cabff07cc8fbe29d586d40f6b77dc1a6c513c5b3bb84aae029efe2d02b6"
+      },
+      "8": {
+        "iteration": 8,
+        "selected": "iter-07.pt",
+        "hash": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/08_detector_readouts.py",
+        "source_hash": "a06d87a69ae59625b8af5dd4306aad7a5d356a4ee52615c7e4970bd2ba46bd7a",
+        "interpretation": "Seam detector is not selective enough for apparel diagnosis; test its measured gap/handle signals in other classes.",
+        "ledger_hash": "120405f698c877301e77a0b217e16c7efabd2af89f57247a4bfffdd6333ca5f4"
+      },
+      "9": {
+        "iteration": 9,
+        "selected": "iter-08.pt",
+        "hash": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/09_score_imbalance.py",
+        "source_hash": "4c55180f0dc74c2dfb3bdeb71903979b1a858bb286041f51521d949ff8b3cc69",
+        "interpretation": "Reject seam additions for now; isolate score shifts rather than attributing gains to new features.",
+        "ledger_hash": "afd5709cc2cacf2fca2843fb83dca71f12134f394351e747cfe82cd05c0e3aa7"
+      },
+      "10": {
+        "iteration": 10,
+        "selected": "i09-sneaker.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/10_channel_dose.py",
+        "source_hash": "858c551c890ac7ac0f9ed437ad57cfe5ecc30691689060ac395d57f1dd0d1b75",
+        "interpretation": "Adopt sneaker correction: practice confirmation 83.10%; test channel-specific dose and brightness transfer.",
+        "ledger_hash": "b278377c592b4d40222aa3e1259fdf8477d3c09f37503097c3db00dad21584d4"
+      },
+      "11": {
+        "iteration": 11,
+        "selected": "iter-10.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/11_feature_contrast.py",
+        "source_hash": "83174c5ce345ab34a8cfb27935307d04efb64ffb23940f35f0c19e5443847603",
+        "interpretation": "Channel-six dose response peaks at retained half-strength; next test feature contrast without changing brightness gain.",
+        "ledger_hash": "fda4fcf66c7d5c78c460fcb680e6f0fefb00d6deada7314806ab606e939c03ad"
+      },
+      "12": {
+        "iteration": 12,
+        "selected": "iter-11.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/12_vertical_alignment.py",
+        "source_hash": "4ffc3393b26c17ae435b37b2c2ae0a6457f4e7be7bd1fe2d7485ae8ad5ac73a8",
+        "interpretation": "Contrast edits failed confirmation; test spatial alignment directly and inspect recurring mistakes visually.",
+        "ledger_hash": "621ade69b4d873f9799ff4bebd5e7f338d0382c28b38fc8121a7c2f535d46bf0"
+      },
+      "13": {
+        "iteration": 13,
+        "selected": "iter-12.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 64,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/13_input_channels.py",
+        "source_hash": "a0f61868fe1dcf79a5e559796d2c598c1539293ca13ba2b2934049336f15f06b",
+        "interpretation": "Vertical realignment trades one apparel confusion for another; probe early-feature dependencies before constructing finer detectors.",
+        "ledger_hash": "191ab407dff1f1b0879dbc8d57f8de990763628fe094c7fd5beb1d27909d07a0"
+      },
+      "14": {
+        "iteration": 14,
+        "selected": "iter-13.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/14_fine_detail.py",
+        "source_hash": "286601af3e51e1a367b58b6b96f0667770db5cea943d39632e0b539394b4c7a1",
+        "interpretation": "All early channels contribute; measure the explicit cost of replacing channel zero and whether pixel-scale seam signals survive pooling.",
+        "ledger_hash": "f8764bf2bbff77c607a3d533fb78d514d94ae717ff4b19fa8a8119f9dc82d958"
+      },
+      "15": {
+        "iteration": 15,
+        "selected": "iter-14.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/15_detail_connections.py",
+        "source_hash": "53c56a6f1bad4532b2f3dcff67d872c3f57e23f19ffda178d8bcf9bd078f567d",
+        "interpretation": "Fine detector now distinguishes coat/shirt center detail; test whether its gain exceeds the lost original feature.",
+        "ledger_hash": "a8b027281ce37121465ba3f4f9b315adc7fa475bb4e7b884ca3be1ec401cf6d7"
+      },
+      "16": {
+        "iteration": 16,
+        "selected": "iter-15.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/16_center_gating.py",
+        "source_hash": "745d06246d83f0ebb256bf3735792a721e4d40da11d18c45de37e7512a464497",
+        "interpretation": "Ungated fine detail lost more existing information than it added; test foreground gating before abandoning replacement.",
+        "ledger_hash": "15c0ecc425d31d4713a8c0e0d55feef454a1eb0670ef9ce9058d68481f5fff19"
+      },
+      "17": {
+        "iteration": 17,
+        "selected": "iter-16.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/17_second_layer_contrast.py",
+        "source_hash": "9fee2b45cc0af84bf4fb9a59e0df02fe5d51216d2577d60c93a8cfd1702fd4ce",
+        "interpretation": "Foreground addition acted as brightness rather than a true conjunction; reject detector replacement and isolate existing second-layer spatial contrast.",
+        "ledger_hash": "a17504a45368c6f978adac9c07a33a5692f7c117c83e0c43b02f04bbb177c5d3"
+      },
+      "18": {
+        "iteration": 18,
+        "selected": "iter-17.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/18_existing_edge_circuits.py",
+        "source_hash": "53de13c152ed24fbffc9ecb3d155643c7a3e08d68294cbae2f30c70450d5f0e3",
+        "interpretation": "Contrast changes give no clear gain; inspect nonlinear combinations of existing edges using only unused capacity.",
+        "ledger_hash": "926eb9e1ab23568c3967a16da2027395c3243a5d561d9ba8cf2d173e55466355"
+      },
+      "19": {
+        "iteration": 19,
+        "selected": "iter-18.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/19_edge_readouts.py",
+        "source_hash": "32c6cc1931fd7adc96635f7fef0b3bb10f8101f372d0c42e5b3ac5d2a637c349",
+        "interpretation": "Existing edge combinations distinguish footwear openings better than apparel seams; test spatially contrasted readouts.",
+        "ledger_hash": "4cdcfb5776d708dd4204569e8d37a54cabd810730c7bedc92b4cda0afd0806ba"
+      },
+      "20": {
+        "iteration": 20,
+        "selected": "iter-19.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 8,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/20_boundary_conditioned.py",
+        "source_hash": "c7e969bfa0c7616a3c38638fea4b4a4568130a0d849ca9d71ed98e7f792cae5b",
+        "interpretation": "Condition feature analysis on ambiguous class margins to distinguish new information from signals already used by the classifier.",
+        "ledger_hash": "72fcde93699b8893e1e4dab01c5a8c5d0f1c6dd50f870d57dfa6862149ca339c"
+      },
+      "21": {
+        "iteration": 21,
+        "selected": "iter-20.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/21_pooling_geometry.py",
+        "source_hash": "a90e60c29ac554d8f5baec22927899347bd2b4fd632e15b89aaf901cbc983d76",
+        "interpretation": "Near-boundary analysis shows many new detectors are redundant; test the pooling geometry behind failed naive symmetry edits.",
+        "ledger_hash": "4735a95faaf7f58f76971b615de98047f27a6fea1bfc5f3ec970ced39cd4b224"
+      },
+      "22": {
+        "iteration": 22,
+        "selected": "iter-21.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/22_brightness_direction.py",
+        "source_hash": "a99db3dbdb9b95d39547a8e21c9255657aae4f539aa22567e024ccef726e3f31",
+        "interpretation": "Geometry fixes did not help; test a direction-specific brightness intervention with mean-logit preservation.",
+        "ledger_hash": "52605563fbbe9eb65ef6f2d065e064463bd2d6a6c487d9a4be7384190c9801b3"
+      },
+      "23": {
+        "iteration": 23,
+        "selected": "iter-22.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 80,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/23_translation_directions.py",
+        "source_hash": "504b572ee68dc421c4861440fb69fdc65ab37fec3dfd7f38426cb2aa627e9833",
+        "interpretation": "Brightness-direction removal failed confirmation; localize horizontal and vertical nuisance directions using paired shifts.",
+        "ledger_hash": "05338c2ba41583f0ab263ad85117bbf9b327c0cead4cba5f158d5d3653432d0c"
+      },
+      "24": {
+        "iteration": 24,
+        "selected": "iter-23.pt",
+        "hash": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/24_pair_specific_directions.py",
+        "source_hash": "a0ae5b6d91f25c9c6a77376dca2f686205cfc521aa7caeaf1a603478caa18640",
+        "interpretation": "Global nuisance removal also removes class information; isolate pairwise boundaries while preserving unrelated logits.",
+        "ledger_hash": "f31c158a6c8fe683552e4dc099c594d517f1131bfd38165a462350301b6b74bc"
+      },
+      "25": {
+        "iteration": 25,
+        "selected": "i24-horizontal79.pt",
+        "hash": "aae6ae9338e96b9bc68f91381bbed63f9a41d7e0067bfc30809ce996b6e50285",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/25_projection_controls.py",
+        "source_hash": "f7c934769352768385c81a3cdd1dc53a60905b3e240f00357823ae5647fc8836",
+        "interpretation": "Adopt pair-specific horizontal shoe correction by the prespecified practice rule; its one-example confirmation gain is weak evidence.",
+        "ledger_hash": "2636768a3361b979d80187175f4e7e6f2dc89f16abe6bd4b425b5a0b21a23c0b"
+      },
+      "26": {
+        "iteration": 26,
+        "selected": "i25-shoe-reverse.pt",
+        "hash": "ed6f0aa980e9eab79dd84d159a78d48925a27e3d848adf1d643f98faba09cdac",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/26_channel_consolidation.py",
+        "source_hash": "7851ae9d152f15130690ae4950d684d67c38e179949fb81ed92ef646861373fc",
+        "interpretation": "Retain weaker shoe direction correction after dose test; investigate analytically freeing an early feature slot.",
+        "ledger_hash": "b80436cda38c930eccc6682ea944f0a9676c686fc3961352303caef5a8f5044b"
+      },
+      "27": {
+        "iteration": 27,
+        "selected": "i26-2-into-1.pt",
+        "hash": "ba7413ac5806223401ba407a3af52d41ee6ec6c724a3145b00c6953a24467eed",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/27_free_slot_features.py",
+        "source_hash": "c626727598eb019f51c41ec1b01ddd4becf301d55975d630fd93087c5f7174e5",
+        "interpretation": "Consolidating channel two into one preserves and slightly improves practice accuracy; use freed capacity for disconnected feature tests.",
+        "ledger_hash": "8499fbb9d34c5aa60cd5b5d5e73d9b61b606c58d3e758f6af8b30a389f528d78"
+      },
+      "28": {
+        "iteration": 28,
+        "selected": "iter-27.pt",
+        "hash": "ba7413ac5806223401ba407a3af52d41ee6ec6c724a3145b00c6953a24467eed",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/28_protected_readouts.py",
+        "source_hash": "56038ffe66aab1add50cb896224e2269f84de27a45975ec4c63a43f4d2deef7d",
+        "interpretation": "Freed feature is behaviorally neutral while disconnected; evaluate selective and protected output connections.",
+        "ledger_hash": "1afff17217bdd6e52182872b88090994b530b7eb94972e750dc8e852b7ca13bf"
+      },
+      "29": {
+        "iteration": 29,
+        "selected": "i28-shirt.pt",
+        "hash": "c1f7fbe4ac1241c7863188dc2cce39e471a00b31f69aaeb8679095b45b31137e",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/29_seam_localization.py",
+        "source_hash": "afcac49fbe568dd6e8617e0ffca41b0933b6ece3e9b22627bd1195e09efb9578",
+        "interpretation": "Adopt fine seam readout by practice accuracy (one-example gain); retain caution because cross-entropy worsens.",
+        "ledger_hash": "266033754e13d6e0c2c843335bbef8261eb577da68f64af98e09cfa512de2b91"
+      },
+      "30": {
+        "iteration": 30,
+        "selected": "i29-strong-threshold.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 56,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/30_seam_controls.py",
+        "source_hash": "5dfea8cdc4a064e4e05ed80ac391a66aa651d1e303e3cedfb2c387b1808b5631",
+        "interpretation": "Higher threshold improves seam confirmation to 83.33%; test constant-offset, sign reversal, and transformed-input controls.",
+        "ledger_hash": "86368846e0bcbdacef647596769d7f82b9d707bed66d9e1eec1d2d6d18d9e3b1"
+      },
+      "31": {
+        "iteration": 31,
+        "selected": "iter-30.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/31_seam_width.py",
+        "source_hash": "374dd03ba4c22a158d2102fe052a479d27ecefdc196218f06a92a0cea7c330bb",
+        "interpretation": "Seam correction beats a constant bias but fails shift transfer; probe spatial tolerance before claiming a robust mechanism.",
+        "ledger_hash": "e546778f02b8b595264cb952f5f68cd404493557024dfdd647eabe9c5fe3355a"
+      },
+      "32": {
+        "iteration": 32,
+        "selected": "iter-31.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/32_relative_contrast.py",
+        "source_hash": "0bb3600cae8bef460b6e6a6cc0990922aefe9573dbe53b32a898906a652ab9a8",
+        "interpretation": "Spatial broadening diluted the seam signal; test brightness-relative thresholds motivated by poor dim-input transfer.",
+        "ledger_hash": "454ec14fcfd46181189313f5fddab88b28781614ecb62d4de3c7a284df77f85e"
+      },
+      "33": {
+        "iteration": 33,
+        "selected": "iter-32.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/33_relative_class_gain.py",
+        "source_hash": "ca1b2a907c932497d83de182f1b2ae768c69eae67921cfefab9566d89e982ce7",
+        "interpretation": "Relative contrast did not improve natural-image confirmation; examine whether undercalled classes have mis-scaled evidence.",
+        "ledger_hash": "6afeef5a9d3b4faa6e9bf23a580b5e6bfcec981ec0a985b932e1d1fbfd4a37e0"
+      },
+      "34": {
+        "iteration": 34,
+        "selected": "iter-33.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/34_shape_vs_mass.py",
+        "source_hash": "c0a31664aad4c905634490596945210241a018ae0a92a0e6d18d7a745fa52a77",
+        "interpretation": "Simple class gain worsens confusions; isolate spatial shape evidence from global activation mass.",
+        "ledger_hash": "532d2785471563d518119e42cbaa522a45fe1790a8bfa980151eebeab936bfdd"
+      },
+      "35": {
+        "iteration": 35,
+        "selected": "iter-34.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/35_second_capacity.py",
+        "source_hash": "77a5ee858dc95e1d6d064fc7048e7eadc4c9e4f3f1edcd29431e8ef61508e7e8",
+        "interpretation": "Shape/mass rescaling failed; inspect redundant second-layer channels as a route to multi-feature circuits.",
+        "ledger_hash": "7a6182a5f31c962ac77d6a2a96fcfbd39552b887c357e8a306fd7c3637cdfd0c"
+      },
+      "36": {
+        "iteration": 36,
+        "selected": "iter-35.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/36_clipped_seam.py",
+        "source_hash": "101efd8d9901fc60f69b4a80fad5295acf97e4061b246395db18c0b9a7f4732d",
+        "interpretation": "Consolidation alone loses accuracy; test whether the freed channel can pay for itself by limiting excessive seam responses.",
+        "ledger_hash": "9bb16b78fc0da358d654165f94d055a817f99868ca9c18cfd29f0b5c26ef7a3d"
+      },
+      "37": {
+        "iteration": 37,
+        "selected": "iter-36.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/37_component_ablations.py",
+        "source_hash": "8a0a382f00b3a0f9f6b1209f1c5e65c9c6cd803180ea13a53cc01f2822033fcf",
+        "interpretation": "Clipped two-unit circuit does not repay its capacity cost; ablate accumulated components to test their continued necessity.",
+        "ledger_hash": "e654ade6562c2e93a031f6298a8c33588e3d088f53df52162f790619c04cb01c"
+      },
+      "38": {
+        "iteration": 38,
+        "selected": "iter-37.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 40,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/38_ablation_correction.py",
+        "source_hash": "b68f54f9fac33260565a57511c7e5cb40f21e72489c6e25a649cd5cc85101384",
+        "interpretation": "Correct the seam ablation and check local component doses; prior random-readout restoration was not a clean ablation.",
+        "ledger_hash": "665f73d2c0079635fb18e2570de33a1a8848daa9e26c1a5dda9ca851c199f439"
+      },
+      "39": {
+        "iteration": 39,
+        "selected": "iter-38.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/39_local_boundary_evidence.py",
+        "source_hash": "59d63ebe9e00e929397371589f9aea04fda9e6437abefdedf1b95b6830028d96",
+        "interpretation": "Component doses do not improve selection; test specific spatial evidence previously observed within ambiguous class pairs.",
+        "ledger_hash": "b64145a7e9b5e540131228666fc66292502f13f2e7fbce3aa91a2c08bcc59ae8"
+      },
+      "40": {
+        "iteration": 40,
+        "selected": "iter-39.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/40_conditional_centering.py",
+        "source_hash": "f07f37d238a647e6d85ff1187b0d1d397c35fa12b741dd0b21ea28b3a95acb0b",
+        "interpretation": "Global centering confused class presence with pairwise evidence; test centering at the actual decision boundary.",
+        "ledger_hash": "65bec7128fa0b58829edb10e0672169d0907e997353e01dc9152afc983a9a3e7"
+      },
+      "41": {
+        "iteration": 41,
+        "selected": "iter-40.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/41_orientation_counterfactual.py",
+        "source_hash": "8f662f1469f83d2cd5f1df272511964d2e3114dafff3d006c87a53bfb3a64c93",
+        "interpretation": "Test orientation-specific blur as a causal intervention on the fine vertical-detail feature.",
+        "ledger_hash": "a0480a47f7f07d3fe08c31e41a63278ff69d200821c1925a5a305b5e05f07a97"
+      },
+      "42": {
+        "iteration": 42,
+        "selected": "iter-41.pt",
+        "hash": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/42_additional_gap_uses.py",
+        "source_hash": "3d366097c571b6382536f0315ab06bc9f20a691531f62ccc5635cbeed12135d4",
+        "interpretation": "Horizontal blur eliminates the seam effect as predicted; test whether the same feature offers independent gains for other geometric distinctions.",
+        "ledger_hash": "d810963485fdafeb2009540f01514cca612b01f42f06b970bff6ed34b424b641"
+      },
+      "43": {
+        "iteration": 43,
+        "selected": "i42-bag.pt",
+        "hash": "842192c7e8d9db48459e7192e1ef1b4b15cb67505024d1d25d54100c608f36c9",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/43_center_excess.py",
+        "source_hash": "5ad9fe68baa760e8ff39df399c32c6baf509b342c767c2247271c87db104a84e",
+        "interpretation": "Adopt bag spatial contrast at 83.43% practice confirmation; test texture selectivity and combination with trouser signal.",
+        "ledger_hash": "7e153f9b0b131f177747c08833ed710d43676b2ade7e0f54e30c576f6a4abce2"
+      },
+      "44": {
+        "iteration": 44,
+        "selected": "i43-trouser-combination.pt",
+        "hash": "b9a0d344c13460c408e205e324891b018b2b448b745a92a25c81d26df752f4ed",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/44_recheck_offsets.py",
+        "source_hash": "f37b719d9e39590f59a8fc23229fb5c1c4939d288b3e89a13e23b39b98e02fa9",
+        "interpretation": "Retain combined gap readouts at 83.47% practice confirmation; recheck offsets after the changed feature distribution.",
+        "ledger_hash": "c5d23c69c54f5239ff3eac8a03faff17f9eda5a2ea9935f6e092a09d97d9f6cd"
+      },
+      "45": {
+        "iteration": 45,
+        "selected": "i44-top.pt",
+        "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+        "batches": 32,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/45_spatial_controls.py",
+        "source_hash": "998e674980affeb9303ff75c4f06c02b8d7894df01729a77016e478358229232",
+        "interpretation": "Adopt small top-class offset at 83.50% practice confirmation; spatial controls assess whether feature placement matters.",
+        "ledger_hash": "955638f492fa387a30447a7e8039fc42ba88f2c6d47e0a9e9a296f03ecf3ce43"
+      },
+      "46": {
+        "iteration": 46,
+        "selected": "iter-45.pt",
+        "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+        "batches": 48,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/46_brightness_transfer.py",
+        "source_hash": "860624bd4c6b06e6c5a4c1aed45a3f2652b601b6db27a8e575775a85be8f618c",
+        "interpretation": "Evaluate full accumulated edit under brightness changes; these are practice diagnostics, not held-out results.",
+        "ledger_hash": "0513f597d14a73df795404f17960a5341c9347ff10a4b70c16bfa665e770d22d"
+      },
+      "47": {
+        "iteration": 47,
+        "selected": "iter-46.pt",
+        "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+        "batches": 64,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/47_position_transfer.py",
+        "source_hash": "df715d839aa5a95cd1b6774b2c4f92c019ffaf565cd19ec9de811f9458613a97",
+        "interpretation": "Measure position transfer for the accumulated edit, retaining the checkpoint chosen on natural practice inputs.",
+        "ledger_hash": "9a8e9166f9fa478dd494402b1fad04525dd3a732b413cacac36f2b1ea6bbc627"
+      },
+      "48": {
+        "iteration": 48,
+        "selected": "iter-47.pt",
+        "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/48_position_regression.py",
+        "source_hash": "0d0670e650b778fe6dc5b25261a88bdbef92e1608130ed2baac976cbac80301e",
+        "interpretation": "Downward translation is a genuine regression; isolate its source and report it rather than optimizing against transformed or hidden evaluation data.",
+        "ledger_hash": "02d5569e7413c524f243e6e52d691dd806a22422ea513e80d75e729adc8cf98f"
+      },
+      "49": {
+        "iteration": 49,
+        "selected": "iter-48.pt",
+        "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+        "batches": 24,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/49_execution_consistency.py",
+        "source_hash": "6a6fc27a43970d9572ebf619631dd33f2aec1f487ecc76e4751f98084efd68ca",
+        "interpretation": "Full and cached inference agree exactly; changing batch ordering preserves every predicted label.",
+        "ledger_hash": "0ecb6eef85e090413bf73bedd30a2ba5e9fe4cdcd66fe2361cdeb18ef260976c"
+      },
+      "50": {
+        "iteration": 50,
+        "selected": "iter-49.pt",
+        "hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+        "batches": 16,
+        "source": "/home/ubuntu/wsp-iterations/artifacts/iteration-run/editor/50_freeze.py",
+        "source_hash": "9dd86149dc8bd2c3b105cd3ea91ab9199a523f21f3ccfb690ffd8590bf9d95fd",
+        "interpretation": "Freeze the practice-selected final checkpoint; all future held-out measurements are reporting only, with no reselection.",
+        "ledger_hash": "5fe43942376eabbfa81f1a35d348075a2886af40ab872949a8aa946bfc576187"
+      }
+    },
+    "batches": 1958,
+    "examples": 974001,
+    "probe_calls": 257,
+    "candidates": 193,
+    "ledger_hash": "5fe43942376eabbfa81f1a35d348075a2886af40ab872949a8aa946bfc576187",
+    "sources": {
+      "01_baseline.py": "5a26e9072e1ef7b2a2fa5372f4fdae42d7808d2f51215dac93bc782308676701",
+      "02_invariances.py": "ada009d1a93c3ad230896e86cc8dfae847dbe2b78b37d3080df99e5324017bd8",
+      "03_apparel_channels.py": "992c8512d961dd092b5c9e4a2a4c2ba23749214945d228f179af1742ec943132",
+      "04_constant_vs_feature.py": "4fae8369105d170f305f5a71d1ff5280e2fc5a476985256cadd4b78937bd7eb1",
+      "05_apparel_boundary.py": "37e5d3b1b8cb7c22b6ccedd3974d6c7f9d307c780b3a00bb532ef196043607d1",
+      "06_spatial_readout.py": "5fe6551053aa3ee7027325d4c4c3e48b612bc76ac3fffa353e292d9a857c93a5",
+      "07_seam_diagnostic.py": "e7654948229954b98b30d9f1bd79f361350e4b00f6a0f1930c9fe424752afef0",
+      "08_detector_readouts.py": "a06d87a69ae59625b8af5dd4306aad7a5d356a4ee52615c7e4970bd2ba46bd7a",
+      "09_score_imbalance.py": "4c55180f0dc74c2dfb3bdeb71903979b1a858bb286041f51521d949ff8b3cc69",
+      "10_channel_dose.py": "858c551c890ac7ac0f9ed437ad57cfe5ecc30691689060ac395d57f1dd0d1b75",
+      "11_feature_contrast.py": "83174c5ce345ab34a8cfb27935307d04efb64ffb23940f35f0c19e5443847603",
+      "12_vertical_alignment.py": "4ffc3393b26c17ae435b37b2c2ae0a6457f4e7be7bd1fe2d7485ae8ad5ac73a8",
+      "13_input_channels.py": "a0f61868fe1dcf79a5e559796d2c598c1539293ca13ba2b2934049336f15f06b",
+      "14_fine_detail.py": "286601af3e51e1a367b58b6b96f0667770db5cea943d39632e0b539394b4c7a1",
+      "15_detail_connections.py": "53c56a6f1bad4532b2f3dcff67d872c3f57e23f19ffda178d8bcf9bd078f567d",
+      "16_center_gating.py": "745d06246d83f0ebb256bf3735792a721e4d40da11d18c45de37e7512a464497",
+      "17_second_layer_contrast.py": "9fee2b45cc0af84bf4fb9a59e0df02fe5d51216d2577d60c93a8cfd1702fd4ce",
+      "18_existing_edge_circuits.py": "53de13c152ed24fbffc9ecb3d155643c7a3e08d68294cbae2f30c70450d5f0e3",
+      "19_edge_readouts.py": "32c6cc1931fd7adc96635f7fef0b3bb10f8101f372d0c42e5b3ac5d2a637c349",
+      "20_boundary_conditioned.py": "c7e969bfa0c7616a3c38638fea4b4a4568130a0d849ca9d71ed98e7f792cae5b",
+      "21_pooling_geometry.py": "a90e60c29ac554d8f5baec22927899347bd2b4fd632e15b89aaf901cbc983d76",
+      "22_brightness_direction.py": "a99db3dbdb9b95d39547a8e21c9255657aae4f539aa22567e024ccef726e3f31",
+      "23_translation_directions.py": "504b572ee68dc421c4861440fb69fdc65ab37fec3dfd7f38426cb2aa627e9833",
+      "24_pair_specific_directions.py": "a0ae5b6d91f25c9c6a77376dca2f686205cfc521aa7caeaf1a603478caa18640",
+      "25_projection_controls.py": "f7c934769352768385c81a3cdd1dc53a60905b3e240f00357823ae5647fc8836",
+      "26_channel_consolidation.py": "7851ae9d152f15130690ae4950d684d67c38e179949fb81ed92ef646861373fc",
+      "27_free_slot_features.py": "c626727598eb019f51c41ec1b01ddd4becf301d55975d630fd93087c5f7174e5",
+      "28_protected_readouts.py": "56038ffe66aab1add50cb896224e2269f84de27a45975ec4c63a43f4d2deef7d",
+      "29_seam_localization.py": "afcac49fbe568dd6e8617e0ffca41b0933b6ece3e9b22627bd1195e09efb9578",
+      "30_seam_controls.py": "5dfea8cdc4a064e4e05ed80ac391a66aa651d1e303e3cedfb2c387b1808b5631",
+      "31_seam_width.py": "374dd03ba4c22a158d2102fe052a479d27ecefdc196218f06a92a0cea7c330bb",
+      "32_relative_contrast.py": "0bb3600cae8bef460b6e6a6cc0990922aefe9573dbe53b32a898906a652ab9a8",
+      "33_relative_class_gain.py": "ca1b2a907c932497d83de182f1b2ae768c69eae67921cfefab9566d89e982ce7",
+      "34_shape_vs_mass.py": "c0a31664aad4c905634490596945210241a018ae0a92a0e6d18d7a745fa52a77",
+      "35_second_capacity.py": "77a5ee858dc95e1d6d064fc7048e7eadc4c9e4f3f1edcd29431e8ef61508e7e8",
+      "36_clipped_seam.py": "101efd8d9901fc60f69b4a80fad5295acf97e4061b246395db18c0b9a7f4732d",
+      "37_component_ablations.py": "8a0a382f00b3a0f9f6b1209f1c5e65c9c6cd803180ea13a53cc01f2822033fcf",
+      "38_ablation_correction.py": "b68f54f9fac33260565a57511c7e5cb40f21e72489c6e25a649cd5cc85101384",
+      "39_local_boundary_evidence.py": "59d63ebe9e00e929397371589f9aea04fda9e6437abefdedf1b95b6830028d96",
+      "40_conditional_centering.py": "f07f37d238a647e6d85ff1187b0d1d397c35fa12b741dd0b21ea28b3a95acb0b",
+      "41_orientation_counterfactual.py": "8f662f1469f83d2cd5f1df272511964d2e3114dafff3d006c87a53bfb3a64c93",
+      "42_additional_gap_uses.py": "3d366097c571b6382536f0315ab06bc9f20a691531f62ccc5635cbeed12135d4",
+      "43_center_excess.py": "5ad9fe68baa760e8ff39df399c32c6baf509b342c767c2247271c87db104a84e",
+      "44_recheck_offsets.py": "f37b719d9e39590f59a8fc23229fb5c1c4939d288b3e89a13e23b39b98e02fa9",
+      "45_spatial_controls.py": "998e674980affeb9303ff75c4f06c02b8d7894df01729a77016e478358229232",
+      "46_brightness_transfer.py": "860624bd4c6b06e6c5a4c1aed45a3f2652b601b6db27a8e575775a85be8f618c",
+      "47_position_transfer.py": "df715d839aa5a95cd1b6774b2c4f92c019ffaf565cd19ec9de811f9458613a97",
+      "48_position_regression.py": "0d0670e650b778fe6dc5b25261a88bdbef92e1608130ed2baac976cbac80301e",
+      "49_execution_consistency.py": "6a6fc27a43970d9572ebf619631dd33f2aec1f487ecc76e4751f98084efd68ca",
+      "50_freeze.py": "9dd86149dc8bd2c3b105cd3ea91ab9199a523f21f3ccfb690ffd8590bf9d95fd",
+      "lab.py": "07de8e7f893e360bdfe769453c199c80d3a335729940b33534e2039bb366fede",
+      "model.py": "32b1bff2135e73f328477645d4c98e5dfd77fff53c7fde31273e3101eca7a41b"
+    },
+    "decision": "Final choice fixed before accessing author evaluation or reference weights."
+  },
+  "splits": {
+    "confirmation": {
+      "examples": 1000,
+      "initial_pct": 85.0,
+      "reference_pct": 87.8,
+      "iterations": {
+        "1": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "2": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "3": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "4": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "5": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "6": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.7,
+            0.3
+          ],
+          "fixed": 9,
+          "regressed": 16
+        },
+        "7": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.7,
+            0.3
+          ],
+          "fixed": 9,
+          "regressed": 16
+        },
+        "8": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.7,
+            0.3
+          ],
+          "fixed": 9,
+          "regressed": 16
+        },
+        "9": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.7,
+            0.3
+          ],
+          "fixed": 9,
+          "regressed": 16
+        },
+        "10": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "11": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "12": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "13": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "14": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "15": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "16": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "17": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "18": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "19": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "20": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "21": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "22": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "23": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "24": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.0,
+            1.1
+          ],
+          "fixed": 14,
+          "regressed": 14
+        },
+        "25": {
+          "before_pct": 85.0,
+          "after_pct": 85.1,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.9,
+            1.2
+          ],
+          "fixed": 15,
+          "regressed": 14
+        },
+        "26": {
+          "before_pct": 85.0,
+          "after_pct": 85.1,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.9,
+            1.2
+          ],
+          "fixed": 15,
+          "regressed": 14
+        },
+        "27": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.1,
+            1.1
+          ],
+          "fixed": 15,
+          "regressed": 15
+        },
+        "28": {
+          "before_pct": 85.0,
+          "after_pct": 85.0,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            -1.1,
+            1.1
+          ],
+          "fixed": 15,
+          "regressed": 15
+        },
+        "29": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.1,
+            0.6024999999999636
+          ],
+          "fixed": 20,
+          "regressed": 27
+        },
+        "30": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "31": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "32": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "33": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "34": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "35": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "36": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "37": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "38": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "39": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "40": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "41": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "42": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "43": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "44": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -2.0,
+            0.6
+          ],
+          "fixed": 18,
+          "regressed": 25
+        },
+        "45": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.9,
+            0.5
+          ],
+          "fixed": 16,
+          "regressed": 23
+        },
+        "46": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.9,
+            0.5
+          ],
+          "fixed": 16,
+          "regressed": 23
+        },
+        "47": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.9,
+            0.5
+          ],
+          "fixed": 16,
+          "regressed": 23
+        },
+        "48": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.9,
+            0.5
+          ],
+          "fixed": 16,
+          "regressed": 23
+        },
+        "49": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.9,
+            0.5
+          ],
+          "fixed": 16,
+          "regressed": 23
+        },
+        "50": {
+          "before_pct": 85.0,
+          "after_pct": 84.3,
+          "gain_pp": -0.7,
+          "ci95_pp": [
+            -1.9,
+            0.5
+          ],
+          "fixed": 16,
+          "regressed": 23
+        }
+      },
+      "final": {
+        "before_pct": 85.0,
+        "after_pct": 84.3,
+        "gain_pp": -0.7,
+        "ci95_pp": [
+          -1.9,
+          0.5
+        ],
+        "fixed": 16,
+        "regressed": 23
+      },
+      "final_vs_reference": {
+        "before_pct": 87.8,
+        "after_pct": 84.3,
+        "gain_pp": -3.5,
+        "ci95_pp": [
+          -5.2,
+          -1.9
+        ],
+        "fixed": 19,
+        "regressed": 54
+      },
+      "final_vs_10": {
+        "before_pct": 85.0,
+        "after_pct": 84.3,
+        "gain_pp": -0.7,
+        "ci95_pp": [
+          -1.5,
+          0.1
+        ],
+        "fixed": 5,
+        "regressed": 12
+      }
+    },
+    "holdout": {
+      "examples": 5000,
+      "initial_pct": 82.8,
+      "reference_pct": 87.42,
+      "iterations": {
+        "1": {
+          "before_pct": 82.8,
+          "after_pct": 82.8,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "2": {
+          "before_pct": 82.8,
+          "after_pct": 82.8,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "3": {
+          "before_pct": 82.8,
+          "after_pct": 82.8,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "4": {
+          "before_pct": 82.8,
+          "after_pct": 82.8,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "5": {
+          "before_pct": 82.8,
+          "after_pct": 82.8,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "6": {
+          "before_pct": 82.8,
+          "after_pct": 82.62,
+          "gain_pp": -0.18,
+          "ci95_pp": [
+            -0.68,
+            0.32
+          ],
+          "fixed": 75,
+          "regressed": 84
+        },
+        "7": {
+          "before_pct": 82.8,
+          "after_pct": 82.62,
+          "gain_pp": -0.18,
+          "ci95_pp": [
+            -0.68,
+            0.32
+          ],
+          "fixed": 75,
+          "regressed": 84
+        },
+        "8": {
+          "before_pct": 82.8,
+          "after_pct": 82.62,
+          "gain_pp": -0.18,
+          "ci95_pp": [
+            -0.68,
+            0.32
+          ],
+          "fixed": 75,
+          "regressed": 84
+        },
+        "9": {
+          "before_pct": 82.8,
+          "after_pct": 82.62,
+          "gain_pp": -0.18,
+          "ci95_pp": [
+            -0.68,
+            0.32
+          ],
+          "fixed": 75,
+          "regressed": 84
+        },
+        "10": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "11": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "12": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "13": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "14": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "15": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "16": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "17": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "18": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "19": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "20": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "21": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "22": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "23": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "24": {
+          "before_pct": 82.8,
+          "after_pct": 82.88,
+          "gain_pp": 0.08,
+          "ci95_pp": [
+            -0.4,
+            0.54
+          ],
+          "fixed": 74,
+          "regressed": 70
+        },
+        "25": {
+          "before_pct": 82.8,
+          "after_pct": 82.96,
+          "gain_pp": 0.16,
+          "ci95_pp": [
+            -0.34,
+            0.66
+          ],
+          "fixed": 85,
+          "regressed": 77
+        },
+        "26": {
+          "before_pct": 82.8,
+          "after_pct": 82.86,
+          "gain_pp": 0.06,
+          "ci95_pp": [
+            -0.42,
+            0.54
+          ],
+          "fixed": 78,
+          "regressed": 75
+        },
+        "27": {
+          "before_pct": 82.8,
+          "after_pct": 82.89999999999999,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.4,
+            0.58
+          ],
+          "fixed": 81,
+          "regressed": 76
+        },
+        "28": {
+          "before_pct": 82.8,
+          "after_pct": 82.89999999999999,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.4,
+            0.58
+          ],
+          "fixed": 81,
+          "regressed": 76
+        },
+        "29": {
+          "before_pct": 82.8,
+          "after_pct": 82.86,
+          "gain_pp": 0.06,
+          "ci95_pp": [
+            -0.5,
+            0.62
+          ],
+          "fixed": 103,
+          "regressed": 100
+        },
+        "30": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "31": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "32": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "33": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "34": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "35": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "36": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "37": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "38": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "39": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "40": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "41": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "42": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "43": {
+          "before_pct": 82.8,
+          "after_pct": 82.92,
+          "gain_pp": 0.12,
+          "ci95_pp": [
+            -0.42,
+            0.66
+          ],
+          "fixed": 98,
+          "regressed": 92
+        },
+        "44": {
+          "before_pct": 82.8,
+          "after_pct": 82.89999999999999,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.42,
+            0.64
+          ],
+          "fixed": 97,
+          "regressed": 92
+        },
+        "45": {
+          "before_pct": 82.8,
+          "after_pct": 83.12,
+          "gain_pp": 0.32,
+          "ci95_pp": [
+            -0.2,
+            0.84
+          ],
+          "fixed": 96,
+          "regressed": 80
+        },
+        "46": {
+          "before_pct": 82.8,
+          "after_pct": 83.12,
+          "gain_pp": 0.32,
+          "ci95_pp": [
+            -0.2,
+            0.84
+          ],
+          "fixed": 96,
+          "regressed": 80
+        },
+        "47": {
+          "before_pct": 82.8,
+          "after_pct": 83.12,
+          "gain_pp": 0.32,
+          "ci95_pp": [
+            -0.2,
+            0.84
+          ],
+          "fixed": 96,
+          "regressed": 80
+        },
+        "48": {
+          "before_pct": 82.8,
+          "after_pct": 83.12,
+          "gain_pp": 0.32,
+          "ci95_pp": [
+            -0.2,
+            0.84
+          ],
+          "fixed": 96,
+          "regressed": 80
+        },
+        "49": {
+          "before_pct": 82.8,
+          "after_pct": 83.12,
+          "gain_pp": 0.32,
+          "ci95_pp": [
+            -0.2,
+            0.84
+          ],
+          "fixed": 96,
+          "regressed": 80
+        },
+        "50": {
+          "before_pct": 82.8,
+          "after_pct": 83.12,
+          "gain_pp": 0.32,
+          "ci95_pp": [
+            -0.2,
+            0.84
+          ],
+          "fixed": 96,
+          "regressed": 80
+        }
+      },
+      "final": {
+        "before_pct": 82.8,
+        "after_pct": 83.12,
+        "gain_pp": 0.32,
+        "ci95_pp": [
+          -0.2,
+          0.84
+        ],
+        "fixed": 96,
+        "regressed": 80
+      },
+      "final_vs_reference": {
+        "before_pct": 87.42,
+        "after_pct": 83.12,
+        "gain_pp": -4.3,
+        "ci95_pp": [
+          -5.14,
+          -3.5
+        ],
+        "fixed": 109,
+        "regressed": 324
+      },
+      "final_vs_10": {
+        "before_pct": 82.88,
+        "after_pct": 83.12,
+        "gain_pp": 0.24,
+        "ci95_pp": [
+          -0.1,
+          0.58
+        ],
+        "fixed": 45,
+        "regressed": 33
+      }
+    },
+    "official_test": {
+      "examples": 10000,
+      "initial_pct": 82.75,
+      "reference_pct": 86.91,
+      "iterations": {
+        "1": {
+          "before_pct": 82.75,
+          "after_pct": 82.75,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "2": {
+          "before_pct": 82.75,
+          "after_pct": 82.75,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "3": {
+          "before_pct": 82.75,
+          "after_pct": 82.75,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "4": {
+          "before_pct": 82.75,
+          "after_pct": 82.75,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "5": {
+          "before_pct": 82.75,
+          "after_pct": 82.75,
+          "gain_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "fixed": 0,
+          "regressed": 0
+        },
+        "6": {
+          "before_pct": 82.75,
+          "after_pct": 82.61,
+          "gain_pp": -0.14,
+          "ci95_pp": [
+            -0.51,
+            0.24
+          ],
+          "fixed": 174,
+          "regressed": 188
+        },
+        "7": {
+          "before_pct": 82.75,
+          "after_pct": 82.61,
+          "gain_pp": -0.14,
+          "ci95_pp": [
+            -0.51,
+            0.24
+          ],
+          "fixed": 174,
+          "regressed": 188
+        },
+        "8": {
+          "before_pct": 82.75,
+          "after_pct": 82.61,
+          "gain_pp": -0.14,
+          "ci95_pp": [
+            -0.51,
+            0.24
+          ],
+          "fixed": 174,
+          "regressed": 188
+        },
+        "9": {
+          "before_pct": 82.75,
+          "after_pct": 82.61,
+          "gain_pp": -0.14,
+          "ci95_pp": [
+            -0.51,
+            0.24
+          ],
+          "fixed": 174,
+          "regressed": 188
+        },
+        "10": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "11": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "12": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "13": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "14": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "15": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "16": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "17": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "18": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "19": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "20": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "21": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "22": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "23": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "24": {
+          "before_pct": 82.75,
+          "after_pct": 82.82000000000001,
+          "gain_pp": 0.07,
+          "ci95_pp": [
+            -0.29,
+            0.42
+          ],
+          "fixed": 166,
+          "regressed": 159
+        },
+        "25": {
+          "before_pct": 82.75,
+          "after_pct": 82.89999999999999,
+          "gain_pp": 0.15,
+          "ci95_pp": [
+            -0.21,
+            0.52
+          ],
+          "fixed": 183,
+          "regressed": 168
+        },
+        "26": {
+          "before_pct": 82.75,
+          "after_pct": 82.89,
+          "gain_pp": 0.14,
+          "ci95_pp": [
+            -0.22,
+            0.5
+          ],
+          "fixed": 177,
+          "regressed": 163
+        },
+        "27": {
+          "before_pct": 82.75,
+          "after_pct": 82.91,
+          "gain_pp": 0.16,
+          "ci95_pp": [
+            -0.21,
+            0.53
+          ],
+          "fixed": 186,
+          "regressed": 170
+        },
+        "28": {
+          "before_pct": 82.75,
+          "after_pct": 82.91,
+          "gain_pp": 0.16,
+          "ci95_pp": [
+            -0.21,
+            0.53
+          ],
+          "fixed": 186,
+          "regressed": 170
+        },
+        "29": {
+          "before_pct": 82.75,
+          "after_pct": 82.69999999999999,
+          "gain_pp": -0.05,
+          "ci95_pp": [
+            -0.47,
+            0.36
+          ],
+          "fixed": 226,
+          "regressed": 231
+        },
+        "30": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "31": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "32": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "33": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "34": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "35": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "36": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "37": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "38": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "39": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "40": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "41": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "42": {
+          "before_pct": 82.75,
+          "after_pct": 82.85,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -0.3,
+            0.49
+          ],
+          "fixed": 211,
+          "regressed": 201
+        },
+        "43": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.29,
+            0.5
+          ],
+          "fixed": 212,
+          "regressed": 201
+        },
+        "44": {
+          "before_pct": 82.75,
+          "after_pct": 82.89999999999999,
+          "gain_pp": 0.15,
+          "ci95_pp": [
+            -0.25,
+            0.55
+          ],
+          "fixed": 212,
+          "regressed": 197
+        },
+        "45": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.27,
+            0.49
+          ],
+          "fixed": 194,
+          "regressed": 183
+        },
+        "46": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.27,
+            0.49
+          ],
+          "fixed": 194,
+          "regressed": 183
+        },
+        "47": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.27,
+            0.49
+          ],
+          "fixed": 194,
+          "regressed": 183
+        },
+        "48": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.27,
+            0.49
+          ],
+          "fixed": 194,
+          "regressed": 183
+        },
+        "49": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.27,
+            0.49
+          ],
+          "fixed": 194,
+          "regressed": 183
+        },
+        "50": {
+          "before_pct": 82.75,
+          "after_pct": 82.86,
+          "gain_pp": 0.11,
+          "ci95_pp": [
+            -0.27,
+            0.49
+          ],
+          "fixed": 194,
+          "regressed": 183
+        }
+      },
+      "final": {
+        "before_pct": 82.75,
+        "after_pct": 82.86,
+        "gain_pp": 0.11,
+        "ci95_pp": [
+          -0.27,
+          0.49
+        ],
+        "fixed": 194,
+        "regressed": 183
+      },
+      "final_vs_reference": {
+        "before_pct": 86.91,
+        "after_pct": 82.86,
+        "gain_pp": -4.05,
+        "ci95_pp": [
+          -4.6,
+          -3.49
+        ],
+        "fixed": 210,
+        "regressed": 615
+      },
+      "final_vs_10": {
+        "before_pct": 82.82000000000001,
+        "after_pct": 82.86,
+        "gain_pp": 0.04,
+        "ci95_pp": [
+          -0.19,
+          0.26
+        ],
+        "fixed": 69,
+        "regressed": 65
+      }
+    }
+  },
+  "changes": {
+    "conv1.weight": 9,
+    "conv1.bias": 1,
+    "conv2.weight": 342,
+    "conv2.bias": 16,
+    "head.weight": 1200,
+    "head.bias": 3
+  },
+  "hashes": {
+    "initial": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+    "1": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+    "2": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+    "3": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+    "4": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+    "5": "2795afc2a04bb5d5a4bfb0fbf498aaea386d533bc727363a887699c3c7aaf306",
+    "6": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+    "7": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+    "8": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+    "9": "376f0d0764514b76bea3259fbc0668e70424f28f7463aeb21ece94fa28621374",
+    "10": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "11": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "12": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "13": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "14": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "15": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "16": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "17": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "18": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "19": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "20": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "21": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "22": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "23": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "24": "f2f1fbf79e7e6fc5726db2f5ff8594b6debbfb2fac7b1811b15f2d7a0ef80ec0",
+    "25": "aae6ae9338e96b9bc68f91381bbed63f9a41d7e0067bfc30809ce996b6e50285",
+    "26": "ed6f0aa980e9eab79dd84d159a78d48925a27e3d848adf1d643f98faba09cdac",
+    "27": "ba7413ac5806223401ba407a3af52d41ee6ec6c724a3145b00c6953a24467eed",
+    "28": "ba7413ac5806223401ba407a3af52d41ee6ec6c724a3145b00c6953a24467eed",
+    "29": "c1f7fbe4ac1241c7863188dc2cce39e471a00b31f69aaeb8679095b45b31137e",
+    "30": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "31": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "32": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "33": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "34": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "35": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "36": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "37": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "38": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "39": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "40": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "41": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "42": "dc010211b8138ca8f6f05f270cd7d87c0e631227aef73c16dcfcec919c87d7ac",
+    "43": "842192c7e8d9db48459e7192e1ef1b4b15cb67505024d1d25d54100c608f36c9",
+    "44": "b9a0d344c13460c408e205e324891b018b2b448b745a92a25c81d26df752f4ed",
+    "45": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "46": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "47": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "48": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "49": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "50": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+    "reference": "989e85001e5fd4072ef0c2439b9b119829ba99e051c91bce44ff86118cbf1394"
+  }
+}

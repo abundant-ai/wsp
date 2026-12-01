@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "token": 3655,
+      "scale": -2,
+      "actual_delta_norm": 0.07218816876411438,
+      "rounding_relative_error": 0.014382409863173962,
+      "actual_mean_logit_offset": -3.9985480308532715,
+      "changed_entries": 999
+    },
+    {
+      "token": 11158,
+      "scale": -2,
+      "actual_delta_norm": 0.07218857854604721,
+      "rounding_relative_error": 0.01540808379650116,
+      "actual_mean_logit_offset": -3.998899459838867,
+      "changed_entries": 1002
+    },
+    {
+      "token": 13428,
+      "scale": -2,
+      "actual_delta_norm": 0.07219044864177704,
+      "rounding_relative_error": 0.012316633947193623,
+      "actual_mean_logit_offset": -3.999101161956787,
+      "changed_entries": 1010
+    },
+    {
+      "token": 13784,
+      "scale": -2,
+      "actual_delta_norm": 0.07219231873750687,
+      "rounding_relative_error": 0.012791700661182404,
+      "actual_mean_logit_offset": -3.999361753463745,
+      "changed_entries": 1010
+    }
+  ],
+  "causal_evidence": "combined firstfit12vs6, freshfit11vs7; Wait-only10vs6 and8vs7; opposite Wait amplification0/32 with32loops. Input and output tied effects simulated and execution counted."
+}

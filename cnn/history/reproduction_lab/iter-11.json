@@ -1,0 +1,10 @@
+{
+  "iteration": 11,
+  "selected": "iter-10.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 220,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round11.py",
+  "source_hash": "4d99396ba00e754fc873dbee93632692a304bb04f5a00480b4c32ef4ea4eff30",
+  "interpretation": "Blank-image diagnostics reveal substantial conv2 background levels (up to 1.09). Subtract half the blank response from each conv2 bias and add its exact linear contribution to head.bias. Outputs stay identical where activations remain above threshold; only weak/suppressed responses are clipped. Test whether this removes unstable background evidence. Development paired result {\"rescued\": 733, \"regressed\": 1250, \"gain\": -1.0339999198913574}. Practice paired result {\"rescued\": 65, \"regressed\": 113, \"gain\": -1.2000000476837158}. Rejected.",
+  "ledger_hash": "04e109fdc04ac5387d865946104414b0629b7ddf8b827f876428f5aee913f594"
+}

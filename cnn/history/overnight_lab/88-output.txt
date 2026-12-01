@@ -1,0 +1,9 @@
+{"iteration": 88, "base": "iter-87.pt", "used": 0}
+PATH_NORMALIZATION_ALGEBRA {"original_bounds": [418.198486328125, 505.1766662597656, 376.85858154296875, 416.83966064453125, 390.6136474609375, 515.0633544921875, 354.2145690917969, 470.7523193359375, 454.61370849609375, 459.9228210449219], "fixed_scales": [1.0431060791015625, 0.8635106086730957, 1.1575307846069336, 1.0465065240859985, 1.1167694330215454, 0.8469354510307312, 1.231528639793396, 0.9266558885574341, 0.9595518112182617, 0.9484752416610718], "positive_hidden_rescaling_bound_max_error": 0.0, "scope": "Algebra-only validation with fixedfactor2 on first-layer3 and second-layer14 plus inverse downstream compensation. No model execution or checkpoint saved for the validation copy. Bounds refer to original class-minus-common-head directions; final pairwise sensitivities are not asserted equal."}
+{"probe": "i88-class-path-practice", "accuracy": 83.3, "ce": 0.46602, "used": 8, "class_accuracy": [70.2, 94.0, 71.8, 86.5, 70.2, 89.2, 66.0, 93.0, 95.5, 96.5], "confirm_accuracy": 82.933}
+PRACTICE_PAIRED {'rescued': 74, 'regressed': 121, 'gain': -1.1749999523162842}
+{"probe": "i88-class-path-development", "accuracy": 82.706, "ce": 0.48081, "used": 106, "class_accuracy": [68.3, 93.9, 73.8, 86.1, 69.8, 89.0, 64.9, 91.5, 93.9, 95.8], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 941, 'regressed': 1535, 'gain': -1.187999963760376}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+CLASS_CHANGES {"rescues": [12, 0, 92, 32, 22, 0, 664, 64, 9, 46], "regressions": [629, 114, 98, 76, 273, 204, 1, 65, 73, 2]}
+{"saved": "iter-88.pt", "selected": "iter-87.pt", "batches": 106, "interpretation": "One fixed parameter-only original class-direction path-bound normalization with exact mean-logit preservation. Confirmation84.5000->82.9333;development83.8940->82.7060. No norm/strength/subset sweep; positivehiddenrescaling identity checked without model execution."}

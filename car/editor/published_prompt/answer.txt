@@ -1,0 +1,48 @@
+The car has learned the correct direction, but not the required commitment. Positive wheel rotation drives it left, up the ramp. It then alternates between driving and coasting, holding the green wheel above red instead of carrying it across.
+
+The weights support this diagnosis: head rows 6 and 114 strongly oppose “off” and “drive +1,” while embedding unit 116 has large positive connections from all three car horizontal velocities. The trace shows this motion-sensitive switching settling into a stationary plateau. The shaping reward makes that plateau rewarding without requiring success.
+
+I retain the trained network except for a small override path: two embedding units and one unit per actor layer. The override forces sustained leftward drive after rear-wheel settling or entry onto the ramp, avoiding the learned stall.
+
+```edits
+embed.W[:, 6] = 0
+embed.W[52, 6] = -1
+embed.b[6] = 2.65
+embed.W[:, 40] = 0
+embed.W[253, 40] = -1
+embed.b[40] = 0.645
+
+actor0.W[6, :] = 0
+actor0.W[40, :] = 0
+actor0.W[:, 58] = 0
+actor0.W[6, 58] = 10
+actor0.W[40, 58] = 100
+actor0.b[58] = 0
+
+actor1.W[58, :] = 0
+actor1.W[:, 58] = 0
+actor1.W[58, 58] = 3
+actor1.b[58] = 0
+
+actor2.W[58, :] = 0
+actor2.W[:, 58] = 0
+actor2.W[58, 58] = 3
+actor2.b[58] = 0
+
+actor3.W[58, :] = 0
+actor3.W[:, 58] = 0
+actor3.W[58, 58] = 3
+actor3.b[58] = 0
+
+actor4.W[58, :] = 0
+actor4.W[:, 58] = 0
+actor4.W[58, 58] = 3
+actor4.b[58] = 0
+
+actor_head.W[58, 0:3] = [0, 200, 0]
+actor_head.b[2] -= 20
+```
+
+The new path initially outputs zero, leaving the remaining trained policy to handle settling. It activates when the rear wheel drops below y = 0.645 or the body moves left of x = 2.65. Past that position, sustained positive drive replaces the stop–go behavior, building momentum to clear red.
+
+The large logit margin makes sampling errors extremely unlikely during the crossing. Reverse is additionally suppressed before activation. This preserves most trained computation, though repurposing hidden units can perturb the initial policy. Success is not verified without simulation.

@@ -1,0 +1,1 @@
+{"at_unix": 1794576020.6319034, "candidate_sources": 15, "replayed_candidates": 15, "expected_candidates": 15, "new_model_forwards": 0, "torch_version": "2.12.1+cu130", "errors": []}

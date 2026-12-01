@@ -1,0 +1,10 @@
+{
+  "iteration": 27,
+  "selected": "i27-existing_texture_signal_emphasis.pt",
+  "hash": "7da28b50660d5be1c6099d3898e2232e2ac2aed2d8d3d551c847605fefccefcc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round27.py",
+  "source_hash": "29a63053abd844a25bb86e82a589acc004c0dd1d0384a1aa5b2a9910ca7fe421",
+  "interpretation": "Despite its low mean response, channel 5 ablation disproportionately damaged shirts and sandals, suggesting useful fine structure. Increase this existing feature by 25% while preserving its ReLU threshold exactly by scaling both kernel and bias. This tests whether the undertrained downstream network underuses an already learned texture cue. Development paired result {\"rescued\": 264, \"regressed\": 244, \"gain\": 0.03999999910593033}. Practice paired result {\"rescued\": 22, \"regressed\": 33, \"gain\": -0.2750000059604645}. Accepted.",
+  "ledger_hash": "9ea6afba3d93abb8b70eac8a92df27b57f9fdf1bbcacb6c600e23555d789e897"
+}

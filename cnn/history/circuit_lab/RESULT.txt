@@ -1,0 +1,118 @@
+Mechanistic circuit-editing experiment — 14 November 2026
+
+Result: no demonstrated accuracy improvement. Keep the starting CNN.
+
+                           Starting CNN    Frozen edit    Change
+Confirmation, 1,000             83.80%         83.80%      0.00 pp
+Holdout, 5,000                  83.90%         83.74%     -0.16 pp
+Official test, 10,000           82.83%         82.83%      0.00 pp
+
+The official test had 26 rescues and 26 regressions. Its paired bootstrap
+95% interval for the change was [-0.14, +0.14] percentage points. Holdout had
+11 rescues and 19 regressions, with interval [-0.38, +0.06]. These datasets
+were used in earlier experiments; this is exploratory, not a fresh blind test.
+The historical epoch-15 reference remains 86.32% on the official test, leaving
+a 3.49-point gap. Its weights were not accessed.
+
+What was actually done
+
+1. Used the existing CNN's exact final-hidden-unit contributions to class
+   scores, and forward-only interventions through the actual convolution,
+   ReLU, and max-pooling operations. No trained diagnostic classifier.
+
+2. Examined the previously identified conv1 channel 3 -> conv2 channel 5
+   connection. Split its kernel into constant and spatial components and
+   tested their effects at each of the 25 output locations: 75 spatial probes.
+   The main removal changed mistaken shirts and correct pullovers similarly.
+   It was causally influential but insufficiently selective.
+
+3. Compiled spatially restricted counterfactuals into the SAME architecture:
+   copy channel 5 into existing channel 4, remove its incoming channel-3
+   connection, retain original channel 5, and route the difference to selected
+   output positions/classes. Channel 4 was occupied, so its displacement was
+   explicitly measured; its average prior contribution was folded into bias.
+   Tested neckline, upper-middle, and center-column regions, with either all
+   outputs or only the shirt/pullover score difference affected.
+
+4. Separated each connection's constant score shift from its image-dependent
+   effect in 128 centered ablation probes. Compiled four selected connection
+   removals and a half-strength spatial edit. These did not establish a gain.
+
+5. Examined discovery images and authored narrow central seam detectors using
+   opposing edges in the existing brightness feature. Reused channel 4 and
+   existing head weights; thresholds/scales came from forward activation
+   quantiles. Included horizontal-orientation controls. Corrected an overly
+   restrictive threshold population in a second round. Bright seams mostly
+   identified shirts already classified correctly; dark seams also occurred
+   in correct pullovers. These edits did not improve practice accuracy.
+
+There were four adaptive edit batches, producing 20 CNN checkpoints including
+three controls. No gradients, optimizer, fitted auxiliary classifier, retrieval
+bank, or inference-time wrapper was used. This was structured hypothesis
+testing with numerical probes, not 20 independent discoveries or a proof that
+the channels have uniquely interpretable meanings.
+
+Selection and replication
+
+The initially promising all-output upper-middle edit gained +0.14 points on
+the 10,000-image diagnostic split and +0.10 on 4,000 practice images. However,
+on the remaining 35,904 development images it rescued 173 and broke 197
+(-0.0668 points). Even a diagnostic idealization retaining the old channel-4
+function had 141 rescues versus 145 regressions there. Capacity displacement
+alone therefore does not explain this candidate's failure.
+
+All five finalists had negative net changes on that replication subset.
+The shirt/pullover-only upper-middle edit was the most consistent aggregate
+challenger: just five extra correct decisions across all 54,000 development
+and practice examples. It was frozen before final evaluation. The decision
+to retain the starting CNN was also recorded before final evaluation. No
+candidate was changed or reselected after seeing the final scores.
+
+Frozen edit and verification
+
+The challenger changes 87 of 5,258 parameters: 67 conv2 kernel values,
+one conv2 bias, 17 head weights, and two head biases. Architecture, input
+handling, parameter count, and ordinary CNN inference are unchanged.
+
+For the selected upper-middle locations, let R be the existing channel-5
+shirt/pullover margin coefficients, divided equally between those outputs.
+The edit adds R * (modified_channel5 - original_channel5), while replacing
+the old channel-4 contribution with its discovery mean. This is implemented
+entirely by the existing two channel slots and linear head.
+
+Checkpoint:
+  artifacts/circuit-run/remote/edited-cnn.pt
+SHA-256:
+  000280621153c3ef730e7dc7e1b94a8df146fd65750f81cd26cbd63b374d9bfb
+Starting checkpoint:
+  artifacts/feature-run/input/base.pt
+SHA-256:
+  c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e
+
+The selected state was reconstructed bit-for-bit from its authored formula.
+Independent CPU forwards on 514 real/control inputs matched the causal patch
+within 1.91e-6 logits, with zero prediction disagreements. All 20 checkpoints
+passed the strict architecture loader. All 72 manifested remote artifacts
+(99,651,284 bytes) were recovered and hash-verified; final scores were
+independently recomputed from saved predictions.
+
+Files
+
+  circuit_lab/01_spatial_audit.py through 11_verify_local.py: trajectory code
+  circuit_lab/candidate-results.csv: all candidate development results
+  circuit_lab/local-verification.json: verification evidence
+  artifacts/circuit-run/remote/: reports, checkpoints, caches, predictions
+  results/circuit-run.json: combined machine-readable result
+
+Compute: one A6000, 14.3 minutes through verified deletion; estimated $0.083
+at the previously verified advertised $0.35/hour, not an invoice. The GPU was
+deleted and the provider reported no active instances. A one-hour independent
+cleanup watchdog was installed at startup and stopped after verified cleanup.
+
+Interpretation
+
+The tools now support genuine inspection and compiled, context-dependent
+weight interventions. This run still did not find a correction that reliably
+distinguished errors from legitimate uses of the same features. Its small
+development gains failed replication. That rejects these particular edits;
+it does not establish that all mechanistic weight editing is ineffective.

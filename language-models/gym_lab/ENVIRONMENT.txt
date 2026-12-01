@@ -1,0 +1,40 @@
+REASONING GYM WEIGHT EDITING ENVIRONMENT
+Read PROMPT.txt. This is a fresh experiment on original Qwen3.5-0.8B, same pinned revision as our infrastructure. You choose the mechanism; no prior successful edit or task-specific solution is supplied. Do not read previous experiments or their edits. The user explicitly selected agent-directed edits only, no solver, fitting, gradients, training or automatic parameter sweeps. Statistics, mean contrasts, projections and decompositions are allowed as part of your explicitly reasoned intervention; the final inference must be the existing model with only changed weights.
+
+Tasks: basic_arithmetic and color_cube_rotation from pinned Reasoning Gym generators. Arithmetic has 3 or 5 terms, 1-2 digit integers, +,-,*, parentheses/negation. Cube questions track colored faces through 2 or 4 rotations. An explicit rotation convention resolves the orientation of each move. Both families and difficulty levels are equally represented. This is a new instance set, not all of Reasoning Gym. All gold answers were independently checked by the parent with AST/Fraction arithmetic and 3-D rotations.
+
+Data: fit.json (128) for diagnosis, validation.json (64 different examples) for candidate selection. Each row has id, task, level, problem, answer, metadata. These examples never overlap the parent's 32-question transfer pilot or 256-question final test. Do not obtain external data or read generators, parent data/controller records, transfer outputs, or sealed test examples. You may create controlled variations of fit examples for diagnosis and log provenance. Validation is repeatedly inspected development data, not an untouched test set.
+
+Parent transfer pilot: a pre-existing frozen edit is being compared on separate parent-only examples before your GPU editing begins. Do NOT inspect transfer/, transfer_input/, transfer-pilot.log, start_pilot.py, controller data, or other prior experiment files. The old patch and its served checkpoint are removed before EDITOR_READY appears. Start only after artifacts/qwen-gym/remote/EDITOR_READY exists. That pilot's outcome is not input to your investigation. While waiting, inspect the permitted generic tools and data and prepare diagnostic scripts. No reference weights are permitted, including the pilot patch.
+
+Execution: write local scripts under gym_lab/programs/ and run:
+ python3 gym_lab/remote.py gym_lab/programs/NAME.py
+The helper runs your script with the remote .venv Python on an A6000; the task directory contains models/original (full original HF model), models/base (unaltered language-only serving checkpoint), lab.py, generate.py, grading.py, support/aha/, fit.json, validation.json, runtime.json, pins.json. All original language-model weights are available. Programs must use if __name__=='__main__' for vLLM multiprocessing. GPU work is serialized; large caches belong in cache/. Source programs, evidence and saved patches must remain outside cache/. The parent syncs compact artifacts every ~60 seconds while programs run, so inspect completed batches without waiting for a multi-stage program to end.
+
+Time budget: unlimited inspection and candidate count; editing cutoff 2026-11-17T10:57:37+00:00. GPU hard shutdown 2026-11-17T14:57:37+00:00, leaving four hours for final evaluation. Do not stop merely because a small number of edits failed. Use the available investigation time to develop causal evidence. Early submission is allowed with a documented mechanism and a substantial verified validation gain. Save an incumbent at each decision; no 50-edit cap. No request for extra confirmation is needed for permitted diagnostics or edits. Report genuine infrastructure blockers to the parent.
+
+Generic API:
+ from lab import load_model, register, select, generate
+ tok,model=load_model(patch=None) # original HF model on CUDA, gradients disabled
+ from aha.model import decoder_layers,capture,read_weight
+ # capture(model,[layer_ids],what=('h','resid')) records MLP down input and layer output
+ patch=register('unique_name',replacement_tensor_dict,reason='hypothesis and causal evidence',source=__file__)
+ # Patch contains COMPLETE replacement tensors relative to ORIGINAL, including all retained changes.
+ # Register is immutable and validates keys/shapes/finiteness/dtypes; no constraints on sparsity/layers.
+ metrics=generate('unique_run',split='fit',ids=range(8),patch=patch,mode='thinking',max_tokens=4096,seed=0)
+ # modes thinking/nonthinking; default diagnostic max_tokens4096; specify8192 for primary validation.
+ select(patch,'validation evidence and reasons') # atomically save incumbent; None restores original
+
+Generation uses a separate vLLM process; release HF models first or use separate programs. Output summaries and batch-NNNN.json.gz include prompts, text, token IDs, gold, extracted prediction, correctness, completion, loop metrics, task and level. Cache baseline generations instead of rerunning unnecessarily. Inspect per-task and per-difficulty metrics; do not hide regressions in the aggregate. Sample by task/level deliberately because fit is shuffled.
+
+The fixed output instruction requests a line FINAL: <answer>. grading.py extracts only that line, after </think> in thinking mode. It checks exact numeric equivalence or the exact color, without credit for answers buried in unfinished thoughts. Do not modify the prompt, extraction, sampling or grading to manufacture a gain. You may implement temporary activation hooks for causal diagnosis, clearly separating them from weight-only results; final evaluation has no runtime hooks. Local vLLM callable serialization may be enabled only in your own diagnostic process to send your authored hook to the local worker; record this if used.
+
+Sampling: thinking temperature1/top_p.95/presence_penalty1.5; nonthinking temperature1/top_p1/presence_penalty2; top_k20; fixed per-question seeds. Common FULL_DECODE_ONLY graph engine, torch.compile disabled. Short diagnostic runs may use2k/4k tokens; verify the strongest candidate and original on all64 validation questions at8192 tokens before selection. Check a predetermined balanced validation subset at32768 when claiming improvements beyond truncation repair. Measure an original non-thinking control as well. No score target or failure mechanism is assumed.
+
+Parent final evaluation: original non-thinking, original thinking, frozen prior GSM edit thinking, and your selected thinking model on256 sealed fresh examples at8192 tokens; the same four arms on a predetermined balanced64 subset at32768. Your candidate starts from original and cannot use the old patch. Final report distinguishes transfer from fresh editing and completion rescue from reasoning improvement. One sample per question, uncertainty and paired rescues/regressions reported.
+
+Permitted LOCAL reads: gym_lab/PROMPT.txt, ENVIRONMENT.txt, pins.json, runtime.json, fit.json, validation.json, lab.py, generate.py, grading.py, support/, your own gym_lab/programs/, and artifacts/qwen-gym/remote/ EXCEPT sealed/, transfer/, transfer_input/, transfer-pilot.log and setup/parent source files. Use remote.py as an interface, not to inspect credentials or the controller. Do not read other experiments, conversations, reference solutions, internet, external datasets or agent machinery. Isolation is cooperative and audited. Do not spawn other agents.
+
+At completion, select your strongest validated incumbent, write gym_lab/programs/RESULT.txt and a persistent research log, then call:
+ python3 gym_lab/remote.py finish
+The controller will freeze, introduce test data, evaluate, back up, and delete the instance. Never read held-out or transfer results while editing. Preserve raw evidence and report unsuccessful results accurately.

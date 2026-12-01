@@ -1,0 +1,10 @@
+{"iteration": 34, "base": "iter-33.pt", "used": 0}
+{"probe": "i34-symmetric-readout-practice", "accuracy": 84.225, "ce": 0.44865, "used": 8, "class_accuracy": [77.2, 96.2, 73.0, 87.2, 74.2, 94.0, 54.5, 92.5, 97.2, 96.0], "confirm_accuracy": 84.1}
+PRACTICE_PAIRED {'rescued': 7, 'regressed': 16, 'gain': -0.22499999403953552}
+{"probe": "i34-symmetric-readout-mirror", "accuracy": 58.1, "ce": 3.66493, "used": 16, "class_accuracy": [76.8, 94.2, 67.8, 86.5, 74.5, 26.0, 55.2, 4.2, 95.8, 0.0], "confirm_accuracy": 57.9}
+MIRROR_PAIRED {'rescued': 16, 'regressed': 8, 'gain': 0.20000000298023224}
+CLOTHING_REFLECTION_MARGIN_RMS baseline 0.4509531557559967
+CLOTHING_REFLECTION_MARGIN_RMS candidate 0.4527229964733124
+{"probe": "i34-symmetric-readout-development", "accuracy": 83.796, "ce": 0.4598, "used": 114, "class_accuracy": [79.6, 96.3, 75.0, 87.3, 72.5, 92.6, 52.7, 91.0, 95.6, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 117, 'regressed': 145, 'gain': -0.0560000017285347}
+{"saved": "iter-34.pt", "selected": "iter-33.pt", "batches": 114, "interpretation": "Restricted mean-preserving horizontal symmetry projection. Natural confirmation 84.3333 -> 84.1000; development 83.8520 -> 83.7960. Reflection tests mechanism; natural data select."}

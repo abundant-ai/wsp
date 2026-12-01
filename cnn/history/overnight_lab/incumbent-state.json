@@ -1,0 +1,7 @@
+{
+  "checkpoint": "iter-99.pt",
+  "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+  "iteration": 99,
+  "interpretation": "GPU float64 numerical decision control on initial/selected model values. Stored checkpoint dtypes/weights unchanged; no candidate or selection.",
+  "updated_unix": 1794600656.5406194
+}

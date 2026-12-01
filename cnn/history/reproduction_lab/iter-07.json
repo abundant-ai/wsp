@@ -1,0 +1,10 @@
+{
+  "iteration": 7,
+  "selected": "iter-06.pt",
+  "hash": "c61e01807f6d78efb45b2b3542efd0f05f776a6747af5e303811eefdf7c0b23b",
+  "batches": 220,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round07.py",
+  "source_hash": "ad2689d01bfee5e13d414db76e1e475db300f880231ad4d9a0a2fb7afb8a7654",
+  "interpretation": "The epoch-3 head may retain small random spatial coefficients. Apply fixed soft threshold 0.0125 to class-centered within-channel spatial residuals, restoring each spatial sum exactly. This tests denoising while preserving channel-level brightness evidence and softmax-common components. Development paired result {\"rescued\": 770, \"regressed\": 809, \"gain\": -0.07800000160932541}. Practice paired result {\"rescued\": 68, \"regressed\": 76, \"gain\": -0.20000000298023224}. Rejected.",
+  "ledger_hash": "731e1e775e524bb88efa4a55646e9b1b7b106c9bfeaed55c66a113bad0b7ec2e"
+}

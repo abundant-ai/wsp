@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "remote_manifest_files_verified": 79,
+  "remote_manifest_bytes_verified": 1411241958,
+  "compiled_formulas_bit_exact": 3,
+  "cpu_vs_gpu_runtime_predictions_and_gates_identical_examples": 64,
+  "duplicate_queries_correctly_excluded": 4,
+  "cli_predictions_identical": true,
+  "evaluation_prediction_counts_verified": true,
+  "torch": "2.15.0+cpu"
+}

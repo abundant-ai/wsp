@@ -1,0 +1,10 @@
+{
+  "iteration": 49,
+  "selected": "iter-48.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round49.py",
+  "source_hash": "fac4d3f08a6a31e2c481d32a3ccc8b5e4279e22400aa08d3e44b5833cc777f7e",
+  "interpretation": "The authored channel accumulated torso, leg-gap, spectral-mixed and collar contributions, each individually small. Mute its complete readout as a registered reversal candidate to measure whether the combined final geometric feature still improves development accuracy after all retained edits. Development paired result {\"rescued\": 32, \"regressed\": 55, \"gain\": -0.04600000008940697}. Practice paired result {\"rescued\": 5, \"regressed\": 10, \"gain\": -0.125}. Rejected.",
+  "ledger_hash": "8f554b361a0b62ff3a19c876f875947931c799f380a0452087eb9d82f0838337"
+}

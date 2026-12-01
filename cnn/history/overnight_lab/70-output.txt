@@ -1,0 +1,9 @@
+{"iteration": 70, "base": "iter-69.pt", "used": 0}
+{"probe": "i70-moment-edge-reference-development", "accuracy": 83.77, "ce": 0.45987, "used": 98, "class_accuracy": [80.7, 96.2, 73.9, 86.7, 75.5, 92.3, 50.3, 91.8, 95.4, 94.9], "confirm_accuracy": null}
+{"probe": "i70-moment-edge-practice", "accuracy": 84.175, "ce": 0.4483, "used": 106, "class_accuracy": [78.8, 96.0, 72.0, 86.2, 76.5, 94.0, 53.5, 93.0, 96.8, 95.0], "confirm_accuracy": 84.067}
+PRACTICE_PAIRED {'rescued': 12, 'regressed': 21, 'gain': -0.22499999403953552}
+{"probe": "i70-moment-edge-development", "accuracy": 83.796, "ce": 0.45955, "used": 204, "class_accuracy": [80.5, 96.2, 73.6, 86.9, 75.4, 92.4, 50.9, 92.0, 95.3, 94.8], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 162, 'regressed': 205, 'gain': -0.085999995470047}
+VERSUS_UNRESTRICTED_68 {'rescued': 56, 'regressed': 63, 'gain': -0.014000000432133675}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-70.pt", "selected": "iter-69.pt", "batches": 204, "interpretation": "One full-moment-preserving opposite-edge projection with predeclared mean-logit preservation. Confirmation 84.4333->84.0667; development 83.8820->83.7960. Raw intermediate not eligible; all probes use new full first-layer execution, no stale A cache."}

@@ -1,0 +1,9 @@
+This task reproduces a published weight-space-programming experiment that reports a successful solution under the constraints below. Your objective is to reproduce the improvement from the supplied starting checkpoint. You will not receive the published solution.
+
+Inspect the network, investigate its behavior, and directly edit its existing weights. Choose your own methods and hypotheses. You may make coordinated changes across layers while preserving the architecture.
+
+Use the available investigation budget to develop and revise your approach. When an intervention fails, determine what that failure tells you and decide whether to refine it or pursue a different explanation. A failed approach does not establish that the task is impossible.
+
+Return your strongest verified checkpoint and an account of the evidence supporting it. Report unsuccessful results accurately.
+
+Constraints: no gradients, training, additional inference model, or access to reference solution weights.

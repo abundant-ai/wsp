@@ -1,0 +1,10 @@
+{
+  "iteration": 10,
+  "selected": "iter-09.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round10.py",
+  "source_hash": "ead49f523f420b913e6cc180572b78217ee35a75173e994050468b1ac34f6e2e",
+  "interpretation": "Conv2 has a few strong singular directions and a long lower-energy tail. Test mild removal (20%) of residual components beyond rank six, after excluding the authored seam and preserving each input-channel kernel DC sum. This is weight-only spectral algebra, with no fit to labels or outputs. Development paired result {\"rescued\": 43, \"regressed\": 62, \"gain\": -0.03800000250339508}. Practice paired result {\"rescued\": 4, \"regressed\": 6, \"gain\": -0.05000000074505806}. Rejected.",
+  "ledger_hash": "8ab3b9bc4e297cb79651d5aa2f8a71128c460d8874c4d777cf516aae96329b4d"
+}

@@ -1,0 +1,24 @@
+{
+  "forms": {
+    "Wait": [
+      13784
+    ],
+    " Wait": [
+      13428
+    ],
+    "wait": [
+      11158
+    ],
+    " wait": [
+      3655
+    ]
+  },
+  "wait_ids": [
+    3655,
+    11158,
+    13428,
+    13784
+  ],
+  "strength": "minus4 mean logit units: -2 times saved mean offset direction; positive4 control",
+  "reason": "1432 Wait mentions across64 baseline fit traces; test whether recurring reconsideration transitions are causal"
+}

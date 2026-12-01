@@ -1,0 +1,25 @@
+{
+  "mapping": [
+    [
+      "axis",
+      "line",
+      [
+        6958
+      ],
+      [
+        1021
+      ]
+    ],
+    [
+      " axis",
+      " line",
+      [
+        7772
+      ],
+      [
+        1500
+      ]
+    ]
+  ],
+  "reason": "Original cube traces repeatedly reinterpret axis as reflection, vertical direction, or face. Half-blend the original axis embedding toward ordinary line embedding as a semantic clarification diagnostic, with equal opposite control. Raw prompts unchanged; no task answers inserted."
+}

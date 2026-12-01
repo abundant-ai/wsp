@@ -1,0 +1,11 @@
+{
+  "provider": "Thunder Compute",
+  "instance_name": "04qksnlr",
+  "gpu": "A6000",
+  "created_at_utc": "2026-11-13T04:03:51Z",
+  "deleted": true,
+  "deletion_verified_at_utc": "2026-11-13T04:36:08.126277+00:00",
+  "downloaded_artifact_files_verified": 1140,
+  "archive_sha256": "8797f700d51250f5981fb02c373a3e1ab443d4899d34b38f49d9f46fc5ca0526",
+  "approx_instance_minutes": 32.28543795
+}

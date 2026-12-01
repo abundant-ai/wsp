@@ -1,0 +1,10 @@
+{
+  "iteration": 44,
+  "selected": "iter-43.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round44.py",
+  "source_hash": "a0cf4b6e8b70ed09556bd0bfdef1f96cd6fe2faf06495b3e8c253487871a154d",
+  "interpretation": "The selective filter cleanup was accepted by only one development example before later head changes. Restore its two original kernels as a registered candidate to test whether that tiny gain survives in the current combined model. Keep all other accepted edits. Development paired result {\"rescued\": 79, \"regressed\": 99, \"gain\": -0.03999999910593033}. Practice paired result {\"rescued\": 8, \"regressed\": 11, \"gain\": -0.07500000298023224}. Rejected.",
+  "ledger_hash": "84fa0bf868d676a5bb0ab66ca8accbc47eff6b1f8fe96f5776f0f50a59fe835e"
+}

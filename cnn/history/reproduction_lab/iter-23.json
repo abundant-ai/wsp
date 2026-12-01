@@ -1,0 +1,10 @@
+{
+  "iteration": 23,
+  "selected": "iter-22.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round23.py",
+  "source_hash": "e2206a2415a1621bcbf49b5d70f6e06b0da8b11d517c59d4390d47c250b1965e",
+  "interpretation": "Small residual shrinkage did not improve accuracy, but large learned spatial coefficients may be more trustworthy than near-initialization coefficients. Mildly emphasize residual magnitudes above 0.05, then restore spatial sums and each class residual norm exactly. Exclude the authored channel. This changes template shape without imposing a class score gain. Development paired result {\"rescued\": 440, \"regressed\": 480, \"gain\": -0.07999999821186066}. Practice paired result {\"rescued\": 40, \"regressed\": 61, \"gain\": -0.5249999761581421}. Rejected.",
+  "ledger_hash": "9d77105628095eea625dbcaab14bc2c1711cc2f0c06c0020dce32df51a9f6b47"
+}

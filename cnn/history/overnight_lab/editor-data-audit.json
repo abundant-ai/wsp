@@ -1,0 +1,77 @@
+{
+  "at_unix": 1794590845.6508899,
+  "source_hash": "07a962d15705d53e9c31106a17006ec6e90eac9cbf1c3408c6ba51ddda5ec59c",
+  "ledger_hash": "f2a33fbf92f45fed40a9e56a405b84382940da8eeec0dc2cb6658d40ca28f8c7",
+  "ledger_probes": 173,
+  "scope": "Editor practice/development only. Validate declared original-source indices, tensor schema, balance, finite range, split disjointness and equality to every logged data hash. Does not read author/reserved/original-full datasets or independently verify the declared source-index mapping. No model execution.",
+  "datasets": {
+    "practice.pt": {
+      "hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+      "n": 4000,
+      "labels_per_class": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400
+      ],
+      "source_index_min": 7,
+      "source_index_max": 59963,
+      "checks": {
+        "shape": true,
+        "x_dtype": true,
+        "label_shape": true,
+        "label_dtype": true,
+        "label_balance": true,
+        "unique_source_indices": true,
+        "source_index_range": true,
+        "finite_images": true,
+        "unit_intensity_range": true,
+        "matches_every_logged_data_hash": true
+      }
+    },
+    "development.pt": {
+      "hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+      "n": 50000,
+      "labels_per_class": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "source_index_min": 0,
+      "source_index_max": 59999,
+      "checks": {
+        "shape": true,
+        "x_dtype": true,
+        "label_shape": true,
+        "label_dtype": true,
+        "label_balance": true,
+        "unique_source_indices": true,
+        "source_index_range": true,
+        "finite_images": true,
+        "unit_intensity_range": true,
+        "matches_every_logged_data_hash": true
+      }
+    }
+  },
+  "editor_source_intersection": 0,
+  "split_checks": {
+    "practice_is_class_blocked": true,
+    "screen_confirmation_source_disjoint": true,
+    "screen_class_balance": true,
+    "confirmation_class_balance": true
+  },
+  "errors": []
+}

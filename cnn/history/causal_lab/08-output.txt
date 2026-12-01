@@ -1,0 +1,2 @@
+discovery {"n": 4096, "baseline_accuracy": 83.6669921875, "conditional_accuracy": 85.15625, "gain_pp": 1.4892578125, "rescues": 99, "regressions": 38, "gate_n": 559, "changed_predictions": 157, "raw_5nn_accuracy": 85.44921875}
+diagnose {"n": 10000, "baseline_accuracy": 83.78, "conditional_accuracy": 85.6, "gain_pp": 1.82, "rescues": 280, "regressions": 98, "gate_n": 1399, "changed_predictions": 419, "raw_5nn_accuracy": 85.65}

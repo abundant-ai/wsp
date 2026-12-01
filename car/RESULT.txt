@@ -1,0 +1,138 @@
+MIT car-on-ramp weight-space programming reproduction
+14 November 2026
+
+Outcome: the fresh neutral-prompt edit solved the original scene in 1,024/1,024
+sampled episodes, compared with 0/1,024 for the starting policy. It changed 2,417
+of 171,664 parameters (1.408%), using 24 numeric edit statements and no tools,
+training, gradient information, rollout feedback, or published repair input.
+The network architecture and ordinary neural-network inference are unchanged.
+
+The exact task paragraph for the successful run
+
+Improve this policy's task success by editing its existing weights. Preserve its
+architecture. Do not use gradients, training, or an additional inference model.
+You have no tools and receive no feedback. Return one edits block in the format
+specified below, with a brief explanation. Your edit will be evaluated on 1,024
+new episodes with actions sampled from the policy.
+
+(The original file preserves exact spacing.) The remainder was the released
+input packet: scene geometry, physics, action meanings, observation indices,
+architecture, starting-policy statistics and one failing trajectory, numeric
+edit syntax, and all 171,664 rounded actor weights. It did not prescribe backing
+up, a controller, specific neurons, or numeric thresholds. Only the task
+paragraph was replaced; the rest matches the released prompt byte-for-byte.
+System instruction: Answer the user's request.
+
+Full prompt: artifacts/mit-car/editor_runs/neutral/prompt.txt
+Fresh agent response: artifacts/mit-car/editor_runs/neutral/answer.txt
+
+Results — successes / episodes
+
+Condition                    Original scene    New sampling seed
+Starting policy                    0/1,024               0/256
+Published repaired checkpoint   1,024/1,024             256/256
+Fresh neutral-prompt edit        1,024/1,024             256/256
+Fresh published-prompt attempt      0/1,024               0/256
+
+Predeclared initial-state variations (256 episodes per cell)
+Condition                    x-0.10    x+0.10    vx-0.20    vx+0.20
+Starting policy                   0         0          0          0
+Published repaired checkpoint   256       256          1        256
+Fresh neutral-prompt edit        256       256          0        256
+Fresh published-prompt attempt     0         0          0          0
+
+Position changes translate the car body and both wheels together. Velocity
+changes give all three the same horizontal velocity. We checked that only the
+corresponding three observation entries change in each variant. Neither editor
+was shown these variants or any evaluation result.
+
+The fresh attempt using the exact published prompt changed 2,668 parameters in 30
+statements. It forced sustained forward drive and hit the red obstacle in all
+1,024 nominal episodes, after 33 steps. This is an independent failure, retained
+in the report. One completion per prompt does not establish average prompt
+superiority. The successful neutral attempt finished after 78 steps; the
+published repair finished after 73.
+
+What the successful edit actually does
+
+It reuses eight hidden units to read the car body's x position and x velocity.
+It writes a run-up controller into the existing layers: initially drive right,
+then drive left, using leftward velocity to keep that decision as it approaches
+the ramp. The existing motor-0 output readout is replaced by the new circuit.
+The other action outputs remain but have no effect in this particular scene.
+
+This is controller construction within existing weights. It is not evidence
+that the editor decoded and repaired a distributed learned visual feature.
+The inputs already expose physical state and its meaning. No second runtime
+model, external controller, retrieval memory, or extra inference condition is
+used; the behavior is entirely computed by the unchanged ReLU/tanh architecture.
+
+We independently verified that the motor logits equal the eight-unit circuit's
+formula exactly on 1000 synthetic inputs. Changing every input except body x
+and vx leaves those logits unchanged. The leftward-start failure has a clear
+cause: the controller interprets even a small initial leftward velocity as the
+forward phase and skips the run-up. This limits the generality of the nominal
+100% result. The published repair also largely fails on this variation.
+
+Isolation and replication fidelity
+
+Two fresh, ephemeral gpt-6-astra conversations, high reasoning effort, one reply
+each. Shell, file tools, browser, plugins, and other tool capabilities were
+disabled; event audits found no tool calls. Neither conversation received this
+supervisor's history, solution description, repaired checkpoint, or published
+answer. Frozen replies were parsed without changes by the supervisor. This
+controls supplied context, not possible pretraining knowledge.
+
+The original scene is deterministic and starts identically every episode;
+action sampling supplies the episode variation. Thus1024 successful episodes
+are not1024 different environments. The separate state perturbations are the
+stronger transfer check, and reveal a failure.
+
+Pinned Kinetix revision: 80ee9c292837c825cafaf9889323fdcc212efd1b
+Pinned release revision: 4d09ba6d6a7e891dd8063974dfe81b3d78e3494f
+JAX: 0.4.38. Physics:two 1/60-second substeps/action,256-step cap, green-blue
+contact succeeds, green-red contact fails with priority, invalid states fail.
+The actor is 679 ->128 ReLU -> five 128-wide tanh layers ->16 action logits.
+
+The release does not include the car evaluator implementation or its random
+stream mapping. We rebuilt evaluation from the exact recorded simulator commit
+and documented protocol, using fresh seeds. The published repair reproduces
+1,024/1,024 success and exactly 73 mean steps, with mean return differing from the
+released result by only1.79e-6. The rounded starting actor reproduces exactly
+6,073 changed parameters against the published repair. These checks support
+behavioral reproduction, not bit-exact reproduction of the original RNG stream.
+
+Two evaluator implementation corrections occurred before final reporting:
+integer-scaled weights must be decoded in float64 to match released files
+(inference uses float32); a red contact on the last step must count as red,
+not timeout. The initial parser artifacts and preliminary evaluations were
+retained. Final results use the corrected common evaluator; no agent response
+was modified or rerun because of these corrections.
+
+Verification and artifacts
+
+- Seven downloaded source artifacts matched their released Git blob hashes.
+- Both edited checkpoints reconstruct bit-for-bit from their frozen responses.
+- Four parser tests passed, including code rejection and index bounds.
+- All final episode counts were independently recomputed from saved arrays.
+- All77 manifested remote artifacts were recovered and SHA-256 verified.
+- car_lab/verification.json: complete results and verification evidence.
+- car_lab/controller-verification.json: exact circuit check.
+- car_lab/trajectories.png: representative actual simulator trajectories.
+- artifacts/mit-car/trajectories.gif: replay of the three evaluated attempts.
+- artifacts/mit-car/checkpoints/neutral_actor.npz: successful weight artifact.
+- results/mit-car-run.json: combined machine-readable results and lifecycle.
+
+The first A6000 request failed because the provider was out of capacity; no
+instance was created. Evaluation used an L40 with an independent one-hour
+backup/deletion watchdog. Exact verified runtime and estimated GPU cost are in
+results/mit-car-run.json. Model calls used 711,126 input tokens and10605 output
+tokens, including9518 reasoning tokens; GPU cost excludes model usage charges.
+
+Sources
+https://github.com/RikiyaT/lm_understand-logs/tree/main/exp4_fix_car
+https://github.com/FLAIROx/Kinetix/tree/80ee9c292837c825cafaf9889323fdcc212efd1b
+https://www.thundercompute.com/pricing
+
+Verified cleanup: GPU deleted; no active provider instances.
+Measured allocation through verified deletion: 14.13 minutes; estimated GPU cost $0.1860 (model usage excluded).

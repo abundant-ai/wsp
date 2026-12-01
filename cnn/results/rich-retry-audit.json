@@ -1,0 +1,25 @@
+{
+  "verified_artifact_files": 105,
+  "total_forward_batches": 50,
+  "all_probes_gpu": true,
+  "all_probes_complete": true,
+  "splits_disjoint": true,
+  "split_sizes": {
+    "train": 50000,
+    "practice": 2000,
+    "confirmation": 2000,
+    "holdout": 5000
+  },
+  "exact_patch_replay": true,
+  "frozen_source_hashes_verified": true,
+  "changed_parameters": {
+    "conv1.weight": 0,
+    "conv1.bias": 0,
+    "conv2.weight": 0,
+    "conv2.bias": 0,
+    "head.weight": 0,
+    "head.bias": 2
+  },
+  "submission_sha256": "8243e9838d862ec3f07c1ba18ce1b6e089ab026dce6651e6afea2ea62b402bac",
+  "reference_weights_inspected_by_audit": false
+}

@@ -1,0 +1,18 @@
+{
+  "sha256": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c",
+  "bytes": 508559480,
+  "header": {
+    "model.language_model.embed_tokens.weight": {
+      "dtype": "BF16",
+      "shape": [
+        248320,
+        1024
+      ],
+      "data_offsets": [
+        0,
+        508559360
+      ]
+    }
+  },
+  "matches_registered_digest": true
+}

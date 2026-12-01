@@ -1,0 +1,8 @@
+{"iteration": 63, "base": "iter-62.pt", "used": 0}
+{"probe": "i63-zero-bias-reference-development", "accuracy": 83.692, "ce": 0.45954, "used": 98, "class_accuracy": [78.4, 96.2, 71.3, 88.2, 71.3, 95.1, 57.3, 90.8, 94.7, 93.6], "confirm_accuracy": null}
+{"probe": "i63-homogeneous-gap-practice", "accuracy": 84.425, "ce": 0.44532, "used": 106, "class_accuracy": [78.2, 96.5, 71.8, 87.5, 75.2, 94.8, 55.8, 92.2, 97.0, 95.2], "confirm_accuracy": 84.333}
+PRACTICE_PAIRED {'rescued': 17, 'regressed': 16, 'gain': 0.02500000037252903}
+{"probe": "i63-homogeneous-gap-development", "accuracy": 83.794, "ce": 0.45744, "used": 204, "class_accuracy": [80.3, 96.5, 73.8, 86.6, 73.9, 93.2, 52.7, 91.3, 95.0, 94.7], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 190, 'regressed': 234, 'gain': -0.08799999952316284}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-63.pt", "selected": "iter-62.pt", "batches": 204, "interpretation": "One zero-bias diagonal-gap filter with predeclared mean-logit preservation. Confirmation 84.4333->84.3333; development 83.8820->83.7940. Raw intermediate not eligible; all probes use new full first-layer execution, no stale A cache."}

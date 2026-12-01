@@ -1,0 +1,25 @@
+2026-11-13 20:35:00 UTC — COMPLETE. Frozen results audited; GPU deletion verified.
+
+Holdout:83.20% ->83.90%, +0.70pp (95% paired bootstrap[+0.14,+1.26]).
+Reserved confirmation:83.70% ->83.80%, +0.10pp [-1.20,+1.40].
+Official test:82.18% ->82.83%, +0.65pp [+0.25,+1.04].
+Epoch15 holdout reference87.10%; remaininggap3.20pp.
+One fresh seed and one adaptive study; public test was previously used.
+
+99 closed iterations,77 authored candidates,6 accepted transitions.
+230 editorprobes,9364batches,4753030 image evaluations; no iteration/forward caps.
+Frozen checkpoint iter-99.pt retains selected84 weights.
+SHA256 c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e.
+
+Independent watchdog froze after configured20:27:31UTC editing stop,
+evaluated once, completed fullbackup and verified deletion20:27:55UTC.
+Fresh provider listing confirms zero instances. Estimated GPU hosting$2.7440;
+7.8401hours through verified deletion, before20:37:31UTC harddeadline.
+
+All frozen audits pass:77formula replays, selection/provenance/partition/prediction
+checks,77analysis bindings,1316indexed artifacts,146cachefiles/14630204348bytes.
+Audit limitations are explicit; no independent postfreeze inference rerun.
+
+RESULT.txt written; README updated; PNG/SVG generated and visually inspected.
+Research/continuation states preserve final outcome and evidence. No workers remain.
+Completion evidence:overnight_lab/completion-audit.json.

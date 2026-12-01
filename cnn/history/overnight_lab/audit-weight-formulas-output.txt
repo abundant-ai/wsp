@@ -1,0 +1,1 @@
+{"at_unix": 1794594400.7926757, "expected_candidates": 69, "verified_candidates": 69, "new_model_forwards": 0, "portable_without_activation_caches": true, "scope": "Candidate tensor formulas and bound compact inputs only; does not replay probe execution or selection logic. Pair with the ledger/source audit.", "torch_version": "2.12.1+cu130", "errors": []}

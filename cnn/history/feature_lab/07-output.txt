@@ -1,0 +1,159 @@
+{
+  "0-6": {
+    "bins": [
+      [
+        58,
+        141
+      ],
+      [
+        167,
+        205
+      ],
+      [
+        288,
+        207
+      ],
+      [
+        370,
+        147
+      ],
+      [
+        401,
+        108
+      ],
+      [
+        441,
+        53
+      ]
+    ],
+    "retained_contrast": 0.17070511263489496,
+    "derive_means": [
+      0.23191682758837479,
+      -0.23191682758837487
+    ],
+    "diagnose_means": [
+      0.19768219833006748,
+      -0.3003609387701357
+    ],
+    "cross_cov_max": 1.3384848784880887e-12
+  },
+  "2-6": {
+    "bins": [
+      [
+        23,
+        143
+      ],
+      [
+        69,
+        268
+      ],
+      [
+        164,
+        321
+      ],
+      [
+        346,
+        235
+      ],
+      [
+        454,
+        129
+      ],
+      [
+        512,
+        94
+      ],
+      [
+        467,
+        56
+      ]
+    ],
+    "retained_contrast": 0.6093824835318878,
+    "derive_means": [
+      0.30014773010122475,
+      -0.3001477301012246
+    ],
+    "diagnose_means": [
+      0.33494420869480956,
+      -0.2524706808894953
+    ],
+    "cross_cov_max": 1.0824674490095276e-14
+  },
+  "4-6": {
+    "bins": [
+      [
+        20,
+        148
+      ],
+      [
+        75,
+        252
+      ],
+      [
+        169,
+        248
+      ],
+      [
+        253,
+        177
+      ],
+      [
+        291,
+        112
+      ],
+      [
+        278,
+        58
+      ]
+    ],
+    "retained_contrast": 0.35506351791406593,
+    "derive_means": [
+      0.22228566863063984,
+      -0.2222856686306402
+    ],
+    "diagnose_means": [
+      0.21744409286667207,
+      -0.24163683484240053
+    ],
+    "cross_cov_max": 6.626643678231403e-14
+  },
+  "7-9": {
+    "bins": [
+      [
+        35,
+        109
+      ],
+      [
+        41,
+        86
+      ],
+      [
+        60,
+        55
+      ],
+      [
+        82,
+        46
+      ],
+      [
+        81,
+        37
+      ],
+      [
+        112,
+        30
+      ]
+    ],
+    "retained_contrast": 0.4227881243770867,
+    "derive_means": [
+      0.35421767899496104,
+      -0.35421767899496115
+    ],
+    "diagnose_means": [
+      0.3531451194063392,
+      -0.3385518928976183
+    ],
+    "cross_cov_max": 1.346839306748393e-14
+  }
+}
+{"name": "07-score-matched-coat", "reason": "Correct the earlier geometric assumption: Euclidean weight orthogonality does not imply independent information. Match margin bins and remove covariance with existing logits, plus non-target mean shifts. Explicit coat/shirt intervention at unchanged half-logit-RMS scale.", "source": "/home/ubuntu/wsp-feature/07_score_matched.py", "source_sha256": "6b7c7fe441748d4318025f31662e3ec8ece3bc7e26087df2fd9a3df942d2d6af", "checkpoint_sha256": "9ea6b885a13bdb72ee0c51b3d4c105aa41f57b1df7f4bac7e0a7a50c5f5b6bed", "changed": {"conv1.weight": 0, "conv1.bias": 0, "conv2.weight": 0, "conv2.bias": 0, "head.weight": 800, "head.bias": 2}, "metrics": {"derive": {"n": 40000, "accuracy": 83.79000091552734, "ce": 0.4600447118282318, "rescues": 490, "regressions": 543, "class_accuracy": [80.68809509277344, 96.11866760253906, 72.62443542480469, 87.22764587402344, 75.77191925048828, 92.88910675048828, 50.82335662841797, 91.5894775390625, 95.19717407226562, 94.93134307861328]}, "diagnose": {"n": 10000, "accuracy": 83.5999984741211, "ce": 0.46638935804367065, "rescues": 125, "regressions": 143, "class_accuracy": [81.33595275878906, 96.12565612792969, 72.79843139648438, 84.21052551269531, 73.78047943115234, 93.76277923583984, 53.02418899536133, 91.34329223632812, 95.21072387695312, 94.57286834716797]}, "practice": {"n": 4000, "accuracy": 84.30000305175781, "ce": 0.4486764669418335, "rescues": 45, "regressions": 52, "class_accuracy": [80.5, 96.25, 70.25, 86.5, 75.0, 94.75, 55.5, 92.74999237060547, 96.5, 95.0]}}, "time_unix": 1794608016.3031857}

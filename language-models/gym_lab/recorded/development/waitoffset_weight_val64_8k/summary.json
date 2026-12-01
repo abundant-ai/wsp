@@ -1,0 +1,66 @@
+{
+  "name": "waitoffset_weight_val64_8k",
+  "mode": "thinking",
+  "patch": "patches/wait_minus4_closing_plus2.safetensors",
+  "patch_sha256": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 8192,
+    "seed": 0
+  },
+  "engine": {
+    "mode": 0,
+    "cudagraph_mode": "FULL_DECODE_ONLY"
+  },
+  "request_sha256": "2ca6ef837076d07d82a05bef120b9768c8c3bdedc59e4690ca7335965f89635b",
+  "seconds": 174.9699308872223,
+  "gpu": "NVIDIA RTX A6000",
+  "n": 64,
+  "cut_share": 0.5156,
+  "loop_share": 0.0156,
+  "loop_share_of_cut": 0.0303,
+  "loop_onset_median": 6897.0,
+  "dup_frac_mean": 0.0224,
+  "tokens_mean": 5705.5,
+  "tokens_median": 8192.0,
+  "tokens_p90": 8192.0,
+  "acc": 0.4062,
+  "acc_terminated": 0.8387,
+  "n_terminated": 31,
+  "answered_share": 0.4688,
+  "by_task": {
+    "basic_arithmetic": {
+      "n": 32,
+      "cut_share": 0.0312,
+      "loop_share": 0.0312,
+      "loop_share_of_cut": 1.0,
+      "loop_onset_median": 6897.0,
+      "dup_frac_mean": 0.026,
+      "tokens_mean": 3219.1,
+      "tokens_median": 2556.0,
+      "tokens_p90": 6219.400000000001,
+      "acc": 0.8125,
+      "acc_terminated": 0.8387,
+      "n_terminated": 31,
+      "answered_share": 0.9375
+    },
+    "color_cube_rotation": {
+      "n": 32,
+      "cut_share": 1.0,
+      "loop_share": 0.0,
+      "loop_share_of_cut": 0.0,
+      "loop_onset_median": null,
+      "dup_frac_mean": 0.0187,
+      "tokens_mean": 8192.0,
+      "tokens_median": 8192.0,
+      "tokens_p90": 8192.0,
+      "acc": 0.0,
+      "acc_terminated": null,
+      "n_terminated": 0,
+      "answered_share": 0.0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "selection": {
+    "patch": "patches/wait_minus4_closing_plus2.safetensors",
+    "sha256": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c",
+    "evidence": "Strongest verified checkpoint before reserved64 fit replication. Standard full64 validation8192:26vs21,7rescues2regressions,easy13vs10,medium13vs11,cube0vs0,cuts33vs40. Predetermined balanced16 validation32768:8vs6,2rescues0regressions,arithmetic7vs6,cube1vs0,cuts4vs8. Fit causal combined23vs13 across64,11rescues1regression; standard weight-only first32 reproduces12vs6. Wait-only ablation23/64validation;closing-only20/64. Input-only7,output-only9,both12 onfirstfit. Gains primarily completion/format repair; validation is reused development data and cube reasoning remains weak.",
+    "unix": 1794909588.1358945
+  },
+  "tensors": {
+    "model.language_model.embed_tokens.weight": {
+      "shape": [
+        248320,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "changed_entries": 5008,
+      "changed_first_axis_indices": [
+        3655,
+        11158,
+        13428,
+        13784,
+        248069
+      ],
+      "all_finite": true
+    }
+  },
+  "sha256_verified": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c"
+}

@@ -1,0 +1,11 @@
+{"iteration": 44, "base": "iter-43.pt", "used": 0}
+{"probe": "i44-heel-readout-practice", "accuracy": 84.575, "ce": 0.44721, "used": 8, "class_accuracy": [78.5, 96.5, 72.5, 87.0, 75.2, 94.0, 55.0, 93.0, 97.2, 96.8], "confirm_accuracy": 84.367}
+PRACTICE_TOTAL {'rescued': 17, 'regressed': 12, 'gain': 0.125}
+PRACTICE_READOUT_ONLY {'rescued': 2, 'regressed': 0, 'gain': 0.05000000074505806}
+{"probe": "i44-cavity-control-development", "accuracy": 83.798, "ce": 0.45976, "used": 106, "class_accuracy": [80.2, 96.2, 74.6, 87.5, 73.7, 92.2, 52.0, 91.1, 95.3, 95.3], "confirm_accuracy": null}
+{"probe": "i44-heel-readout-development", "accuracy": 83.828, "ce": 0.45895, "used": 204, "class_accuracy": [80.2, 96.2, 74.6, 87.5, 73.7, 92.5, 52.0, 90.9, 95.3, 95.5], "confirm_accuracy": null}
+DEVELOPMENT_BRANCH_COST {'rescued': 135, 'regressed': 166, 'gain': -0.06199999898672104}
+DEVELOPMENT_READOUT_ONLY {'rescued': 24, 'regressed': 9, 'gain': 0.030000001192092896}
+DEVELOPMENT_TOTAL {'rescued': 149, 'regressed': 165, 'gain': -0.03199999779462814}
+CHANGED_CLASSES {"practice": {"changed": 34, "rescues_by_class": [2, 2, 1, 2, 1, 0, 4, 2, 0, 3], "regressions_by_class": [3, 0, 3, 1, 2, 0, 3, 0, 0, 0]}, "development": {"changed": 382, "rescues_by_class": [11, 3, 19, 25, 29, 8, 32, 6, 4, 12], "regressions_by_class": [29, 3, 26, 5, 18, 15, 47, 14, 5, 3]}, "development_readout": {"changed": 35, "rescues_by_class": [0, 0, 0, 0, 0, 13, 0, 0, 0, 11], "regressions_by_class": [0, 0, 0, 0, 0, 0, 0, 9, 0, 0]}}
+{"saved": "iter-44.pt", "selected": "iter-43.pt", "batches": 204, "interpretation": "One fixed heel-cavity penalty against sneaker. Confirmation 84.3667 -> 84.3667; development 83.8600 -> 83.8280. Disconnected branch is measured separately to expose consolidation/pocket cost; no hidden evaluation or gain sweep."}

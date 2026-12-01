@@ -1,0 +1,10 @@
+{
+  "iteration": 20,
+  "selected": "iter-19.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round20.py",
+  "source_hash": "22444705fad09493557596a00428b3c978fe4375ed283532371f5b376f602a47",
+  "interpretation": "The authored dark-valley channel responds more strongly to sleeve/body gaps than central seams. Its maps show lower-torso inner gaps in pullovers and weaker gaps in broad coats. Add a hand-set bilateral lower-inner-column readout favoring pullovers over coats, retaining the existing central-seam readout. This uses an explicit garment geometry hypothesis, not fitted templates. Development paired result {\"rescued\": 178, \"regressed\": 328, \"gain\": -0.30000001192092896}. Practice paired result {\"rescued\": 19, \"regressed\": 30, \"gain\": -0.2750000059604645}. Rejected.",
+  "ledger_hash": "288fcca1564874076475ea4bfe53969fde7b2e7f947f77aca1a86bf16408cfa4"
+}

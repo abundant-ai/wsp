@@ -1,0 +1,10 @@
+{
+  "iteration": 37,
+  "selected": "i37-footwear_readout_spectral_balance.pt",
+  "hash": "a6e4354cad9a1116ccab1897c1505cab156932b2fc87058b804a088e1ec2a296",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round37.py",
+  "source_hash": "e9fb99494480532718ff9737a5022121ca93b23b0a1aae5c43d0203fabd76e44",
+  "interpretation": "The mild spectral balancing helped within apparel. Apply the same fixed algebra to the separate sandal/sneaker/boot readout family, preserving its mean score and only rebalancing its two discriminative directions. This tests whether sneaker/boot confusion partly reflects unequal readout direction scales. Development paired result {\"rescued\": 26, \"regressed\": 24, \"gain\": 0.003999999724328518}. Practice paired result {\"rescued\": 1, \"regressed\": 1, \"gain\": 0.0}. Accepted.",
+  "ledger_hash": "6df62e8562d4ce0d5aedddee4c0c46e9f067e326abee31294220f1283949c12d"
+}

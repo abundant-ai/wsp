@@ -1,0 +1,399 @@
+{
+  "base_val64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 21,
+      "cut": 40,
+      "answered": 24,
+      "mean_tokens": 6845.9
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 10,
+        "cut": 3,
+        "answered": 13,
+        "mean_tokens": 5406.2
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 11,
+        "cut": 5,
+        "answered": 11,
+        "mean_tokens": 5593.4
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      }
+    }
+  },
+  "base_nonthink_val64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 19,
+      "cut": 18,
+      "answered": 44,
+      "mean_tokens": 2597.6
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 13,
+        "cut": 0,
+        "answered": 15,
+        "mean_tokens": 524.2
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 5,
+        "cut": 0,
+        "answered": 14,
+        "mean_tokens": 137.3
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 1,
+        "cut": 7,
+        "answered": 8,
+        "mean_tokens": 4095.4
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 11,
+        "answered": 7,
+        "mean_tokens": 5633.3
+      }
+    }
+  },
+  "offset2_weight_val64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 20,
+      "cut": 42,
+      "answered": 22,
+      "mean_tokens": 6572.8
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 10,
+        "cut": 4,
+        "answered": 12,
+        "mean_tokens": 4642.9
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 10,
+        "cut": 6,
+        "answered": 10,
+        "mean_tokens": 5264.4
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      }
+    }
+  },
+  "waitonly_weight_val64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 23,
+      "cut": 37,
+      "answered": 27,
+      "mean_tokens": 6120.1
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 12,
+        "cut": 2,
+        "answered": 14,
+        "mean_tokens": 3296.3
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 11,
+        "cut": 3,
+        "answered": 13,
+        "mean_tokens": 4800.1
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      }
+    }
+  },
+  "waitoffset_weight_val64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 26,
+      "cut": 33,
+      "answered": 30,
+      "mean_tokens": 5705.5
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 13,
+        "cut": 0,
+        "answered": 16,
+        "mean_tokens": 2523.7
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 13,
+        "cut": 1,
+        "answered": 14,
+        "mean_tokens": 3914.4
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      }
+    }
+  },
+  "base_val16_32k": {
+    "all": {
+      "n": 16,
+      "correct": 6,
+      "cut": 8,
+      "answered": 8,
+      "mean_tokens": 21065.5
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 4,
+        "correct": 4,
+        "cut": 0,
+        "answered": 4,
+        "mean_tokens": 7437.2
+      },
+      "basic_arithmetic/medium": {
+        "n": 4,
+        "correct": 2,
+        "cut": 1,
+        "answered": 3,
+        "mean_tokens": 12067.5
+      },
+      "color_cube_rotation/easy": {
+        "n": 4,
+        "correct": 0,
+        "cut": 4,
+        "answered": 0,
+        "mean_tokens": 32768
+      },
+      "color_cube_rotation/medium": {
+        "n": 4,
+        "correct": 0,
+        "cut": 3,
+        "answered": 1,
+        "mean_tokens": 31989.2
+      }
+    }
+  },
+  "waitoffset_weight_val16_32k": {
+    "all": {
+      "n": 16,
+      "correct": 8,
+      "cut": 4,
+      "answered": 12,
+      "mean_tokens": 16360.9
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 4,
+        "correct": 4,
+        "cut": 0,
+        "answered": 4,
+        "mean_tokens": 2853.2
+      },
+      "basic_arithmetic/medium": {
+        "n": 4,
+        "correct": 3,
+        "cut": 0,
+        "answered": 4,
+        "mean_tokens": 6255.5
+      },
+      "color_cube_rotation/easy": {
+        "n": 4,
+        "correct": 0,
+        "cut": 4,
+        "answered": 0,
+        "mean_tokens": 32768
+      },
+      "color_cube_rotation/medium": {
+        "n": 4,
+        "correct": 1,
+        "cut": 0,
+        "answered": 4,
+        "mean_tokens": 23566.8
+      }
+    }
+  },
+  "confirm_original_fit64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 20,
+      "cut": 41,
+      "answered": 21,
+      "mean_tokens": 6533.1
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 12,
+        "cut": 1,
+        "answered": 13,
+        "mean_tokens": 3567.6
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 8,
+        "cut": 8,
+        "answered": 8,
+        "mean_tokens": 6180.9
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      }
+    }
+  },
+  "confirm_selected_fit64_8k": {
+    "all": {
+      "n": 64,
+      "correct": 25,
+      "cut": 35,
+      "answered": 29,
+      "mean_tokens": 5523.7
+    },
+    "strata": {
+      "basic_arithmetic/easy": {
+        "n": 16,
+        "correct": 15,
+        "cut": 0,
+        "answered": 16,
+        "mean_tokens": 1650.8
+      },
+      "basic_arithmetic/medium": {
+        "n": 16,
+        "correct": 10,
+        "cut": 3,
+        "answered": 13,
+        "mean_tokens": 4060.1
+      },
+      "color_cube_rotation/easy": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      },
+      "color_cube_rotation/medium": {
+        "n": 16,
+        "correct": 0,
+        "cut": 16,
+        "answered": 0,
+        "mean_tokens": 8192
+      }
+    }
+  },
+  "paired_primary": {
+    "n": 64,
+    "rescues": [
+      "validation_basic_arithmetic_easy_10",
+      "validation_basic_arithmetic_easy_11",
+      "validation_basic_arithmetic_easy_2",
+      "validation_basic_arithmetic_easy_6",
+      "validation_basic_arithmetic_medium_2",
+      "validation_basic_arithmetic_medium_8",
+      "validation_basic_arithmetic_medium_9"
+    ],
+    "regressions": [
+      "validation_basic_arithmetic_easy_7",
+      "validation_basic_arithmetic_medium_13"
+    ],
+    "rescues_original_cut": 5,
+    "rescues_original_terminated": 2
+  },
+  "paired_long": {
+    "n": 16,
+    "rescues": [
+      "validation_basic_arithmetic_medium_13",
+      "validation_color_cube_rotation_medium_10"
+    ],
+    "regressions": [],
+    "rescues_original_cut": 1,
+    "rescues_original_terminated": 1
+  },
+  "paired_confirmation": {
+    "n": 64,
+    "rescues": [
+      "fit_basic_arithmetic_easy_25",
+      "fit_basic_arithmetic_easy_3",
+      "fit_basic_arithmetic_easy_9",
+      "fit_basic_arithmetic_medium_1",
+      "fit_basic_arithmetic_medium_19",
+      "fit_basic_arithmetic_medium_26",
+      "fit_basic_arithmetic_medium_4"
+    ],
+    "regressions": [
+      "fit_basic_arithmetic_medium_17",
+      "fit_basic_arithmetic_medium_24"
+    ],
+    "rescues_original_cut": 5,
+    "rescues_original_terminated": 2
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "baseline_fit32_8k",
+  "mode": "thinking",
+  "patch": null,
+  "patch_sha256": null,
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 8192,
+    "seed": 0
+  },
+  "request_sha256": "a9da66ad8c3098b1e47c4a8d81600cc4c18cfbda549bb40b7ef2286c3aa4fba1",
+  "seconds": 396.88709592819214,
+  "gpu": "NVIDIA L40",
+  "n": 32,
+  "cut_share": 0.875,
+  "loop_share": 0.0,
+  "loop_share_of_cut": 0.0,
+  "loop_onset_median": null,
+  "dup_frac_mean": 0.0334,
+  "tokens_mean": 7917.4,
+  "tokens_median": 8192.0,
+  "tokens_p90": 8192.0,
+  "acc": 0.125,
+  "acc_terminated": 1.0,
+  "n_terminated": 4,
+  "answered_share": 0.125
+}

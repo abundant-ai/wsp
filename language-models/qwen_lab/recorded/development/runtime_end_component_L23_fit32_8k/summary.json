@@ -1,0 +1,48 @@
+{
+  "name": "runtime_end_component_L23_fit32_8k",
+  "patch": null,
+  "runtime_intervention": true,
+  "source_sha256": "0d68f6fb007462d9b1ff88d6f591dd417d15817c6a9412f8d77b4157e32a54a5",
+  "direction_sha256": "d36033407bf1e5de9a0dba69e938becc76193c94f9f6327b25cab2b4322052c4",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 8192,
+    "seed": 0
+  },
+  "engine": {
+    "enforce_eager": true
+  },
+  "attachment": [
+    {
+      "module": "model.layers.23.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ],
+      "v_norm": 1.0,
+      "delta_norm": 0.4941049814224243
+    }
+  ],
+  "hook_calls": [
+    {
+      "model.layers.23.mlp.down_proj": 8193
+    }
+  ],
+  "seconds": 395.2540032863617,
+  "n": 32,
+  "cut_share": 0.5625,
+  "loop_share": 0.0312,
+  "loop_share_of_cut": 0.0556,
+  "loop_onset_median": 7468.0,
+  "dup_frac_mean": 0.0275,
+  "tokens_mean": 5821.2,
+  "tokens_median": 8192.0,
+  "tokens_p90": 8192.0,
+  "acc": 0.3125,
+  "acc_terminated": 0.7143,
+  "n_terminated": 14,
+  "answered_share": 0.4375
+}

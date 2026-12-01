@@ -1,0 +1,223 @@
+{
+  "passed": true,
+  "release_commit": "4d09ba6d6a7e891dd8063974dfe81b3d78e3494f",
+  "release_blobs_verified": 7,
+  "rounded_base_rebuilt_exactly": true,
+  "published_repair_change_count_matches": 6073,
+  "editor_checks": {
+    "neutral": {
+      "bit_exact_edit_replay": true,
+      "changed_parameters": 2417,
+      "statements": 24,
+      "tool_free": true,
+      "no_feedback": true,
+      "checkpoint_sha256": "e2f279b78e97f6cbe96c614c041bfde9a712d6ca0ab89801f3bd4bb3b5d703e9"
+    },
+    "published_prompt": {
+      "bit_exact_edit_replay": true,
+      "changed_parameters": 2668,
+      "statements": 30,
+      "tool_free": true,
+      "no_feedback": true,
+      "checkpoint_sha256": "250df7ec77a0b9132345311873a1bbe22d15c2e2f13ed116dc0e9b87b48ad785"
+    }
+  },
+  "evaluations": {
+    "final-primary": {
+      "base": {
+        "success": 0,
+        "episodes": 1024,
+        "red": 0,
+        "timeout": 1024,
+        "mean_length": 256.0
+      },
+      "published_repair": {
+        "success": 1024,
+        "episodes": 1024,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 73.0
+      },
+      "neutral": {
+        "success": 1024,
+        "episodes": 1024,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 78.0
+      },
+      "published_prompt": {
+        "success": 0,
+        "episodes": 1024,
+        "red": 1024,
+        "timeout": 0,
+        "mean_length": 33.0
+      }
+    },
+    "new_sampling_seed": {
+      "base": {
+        "success": 0,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 256,
+        "mean_length": 256.0
+      },
+      "published_repair": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 73.0
+      },
+      "neutral": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 78.0
+      },
+      "published_prompt": {
+        "success": 0,
+        "episodes": 256,
+        "red": 256,
+        "timeout": 0,
+        "mean_length": 33.0
+      }
+    },
+    "start_x_minus_010": {
+      "base": {
+        "success": 0,
+        "episodes": 256,
+        "red": 4,
+        "timeout": 252,
+        "mean_length": 252.89453125
+      },
+      "published_repair": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 71.0
+      },
+      "neutral": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 80.0
+      },
+      "published_prompt": {
+        "success": 0,
+        "episodes": 256,
+        "red": 256,
+        "timeout": 0,
+        "mean_length": 32.2265625
+      }
+    },
+    "start_x_plus_010": {
+      "base": {
+        "success": 0,
+        "episodes": 256,
+        "red": 38,
+        "timeout": 218,
+        "mean_length": 225.30859375
+      },
+      "published_repair": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 77.0
+      },
+      "neutral": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 78.0
+      },
+      "published_prompt": {
+        "success": 0,
+        "episodes": 256,
+        "red": 256,
+        "timeout": 0,
+        "mean_length": 34.0
+      }
+    },
+    "start_vx_minus_020": {
+      "base": {
+        "success": 0,
+        "episodes": 256,
+        "red": 248,
+        "timeout": 8,
+        "mean_length": 49.71484375
+      },
+      "published_repair": {
+        "success": 1,
+        "episodes": 256,
+        "red": 255,
+        "timeout": 0,
+        "mean_length": 28.26953125
+      },
+      "neutral": {
+        "success": 0,
+        "episodes": 256,
+        "red": 256,
+        "timeout": 0,
+        "mean_length": 30.0
+      },
+      "published_prompt": {
+        "success": 0,
+        "episodes": 256,
+        "red": 256,
+        "timeout": 0,
+        "mean_length": 31.0
+      }
+    },
+    "start_vx_plus_020": {
+      "base": {
+        "success": 0,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 256,
+        "mean_length": 256.0
+      },
+      "published_repair": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 71.0
+      },
+      "neutral": {
+        "success": 256,
+        "episodes": 256,
+        "red": 0,
+        "timeout": 0,
+        "mean_length": 79.0
+      },
+      "published_prompt": {
+        "success": 0,
+        "episodes": 256,
+        "red": 256,
+        "timeout": 0,
+        "mean_length": 34.0
+      }
+    }
+  },
+  "variant_observation_changes_verified": true,
+  "published_control_mean_length_matches": 73,
+  "published_control_return_absolute_difference": 1.7881393432617188e-06,
+  "all_saved_outcome_counts_recomputed": true,
+  "remote_manifest_files_verified": 77,
+  "editor_token_usage": {
+    "input_tokens": 711126,
+    "output_tokens": 10605,
+    "reasoning_output_tokens": 9518
+  },
+  "limitations": [
+    "Evaluator rebuilt from pinned simulator: original evaluation code and RNG streams not released.",
+    "One independent completion per prompt; no inference about average prompt superiority.",
+    "Primary episodes share a fixed deterministic initial scene; actions are stochastic.",
+    "Published solution withheld from supplied editor contexts, not a guarantee against pretraining knowledge."
+  ]
+}

@@ -1,0 +1,6 @@
+{"iteration": 52, "base": "iter-51.pt", "used": 0}
+{"probe": "i52-bag-offset-practice", "accuracy": 84.375, "ce": 0.44447, "used": 8, "class_accuracy": [79.0, 96.0, 73.0, 86.8, 75.5, 94.0, 54.8, 92.5, 96.0, 96.2], "confirm_accuracy": 84.233}
+PRACTICE_PAIRED {'rescued': 2, 'regressed': 5, 'gain': -0.07500000298023224}
+{"probe": "i52-bag-offset-development", "accuracy": 83.868, "ce": 0.45707, "used": 106, "class_accuracy": [80.7, 96.2, 74.8, 87.2, 73.5, 92.7, 52.5, 91.1, 94.8, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 32, 'regressed': 28, 'gain': 0.007999999448657036}
+{"saved": "iter-52.pt", "selected": "iter-51.pt", "batches": 106, "interpretation": "One fixed bag-intercept control -0.25; no handle feature added. Confirmation 84.3667->84.2333; development 83.8600->83.8680. No coefficient search."}

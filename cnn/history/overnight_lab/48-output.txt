@@ -1,0 +1,7 @@
+{"iteration": 48, "base": "iter-47.pt", "used": 0}
+{"probe": "i48-second-brightness-practice", "accuracy": 84.25, "ce": 0.44584, "used": 8, "class_accuracy": [79.0, 96.0, 72.8, 86.8, 73.5, 94.0, 54.5, 92.8, 97.2, 96.0], "confirm_accuracy": 84.067}
+PRACTICE_PAIRED {'rescued': 5, 'regressed': 13, 'gain': -0.20000000298023224}
+{"probe": "i48-second-brightness-development", "accuracy": 83.856, "ce": 0.45826, "used": 106, "class_accuracy": [80.4, 96.2, 74.9, 87.0, 72.8, 92.5, 53.0, 91.2, 95.3, 95.2], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 96, 'regressed': 98, 'gain': -0.003999999724328518}
+MEAN_LOGIT_PRESERVATION_MAX 4.76837158203125e-07
+{"saved": "iter-48.pt", "selected": "iter-47.pt", "batches": 106, "interpretation": "One mean-preserving second-layer brightness consolidation. Confirmation 84.3667 -> 84.0667; development 83.8600 -> 83.8560. Natural feedback tests whether high feature correlation permits capacity reuse; no regression or pair sweep."}

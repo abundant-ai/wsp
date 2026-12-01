@@ -1,0 +1,10 @@
+{
+  "iteration": 18,
+  "selected": "iter-17.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round18.py",
+  "source_hash": "77bce043782689c237d20a7a7c9839f60952223fd6e670d4d6ef4ffc424ef668",
+  "interpretation": "The failed blanket head reflection ignored oriented channels and pooling phase. Restrict reflection averaging to the two near-isotropic intensity channels (3,14), use the half-cell horizontal offset implied by final receptive-field centers 4.5..20.5 versus image center 13.5, and preserve each spatial coefficient sum. Apply only to apparel. Development paired result {\"rescued\": 151, \"regressed\": 152, \"gain\": -0.001999999862164259}. Practice paired result {\"rescued\": 8, \"regressed\": 17, \"gain\": -0.22499999403953552}. Rejected.",
+  "ledger_hash": "decefc7f6ce39a5f202a3d534afd77a5df3ccba3053a779b16129b2412461246"
+}

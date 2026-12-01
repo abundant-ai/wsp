@@ -1,0 +1,12 @@
+{
+  "at_unix": 1794601724.5571237,
+  "through_iteration": 99,
+  "probes": 230,
+  "forward_batches": 9364,
+  "image_evaluations": 4753030,
+  "cached_partial_probes": 77,
+  "reported_forward_seconds": 290.15603069300784,
+  "candidate_checkpoints": 77,
+  "errors": [],
+  "scope": "Hashes, source files, sample identities, ledger prefixes and selected-checkpoint provenance. Does not replay edits or access author assets."
+}

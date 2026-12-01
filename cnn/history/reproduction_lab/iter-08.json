@@ -1,0 +1,10 @@
+{
+  "iteration": 8,
+  "selected": "i08-footwear_thresholds.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round08.py",
+  "source_hash": "5ca1ba3a737a72cef46ff401983e26441361ef0a20656877a34c5136c05108d1",
+  "interpretation": "Practice confusion is directional along sandal-to-sneaker-to-boot: 26 sandals become sneakers versus 5 reverse, and 22 sneakers become boots versus 9 reverse. Apply small hand-set footwear threshold corrections (+0.35 sandal,+0.1 sneaker,-0.2 boot), leaving apparel untouched. Development paired result {\"rescued\": 133, \"regressed\": 75, \"gain\": 0.11599999666213989}. Practice paired result {\"rescued\": 11, \"regressed\": 7, \"gain\": 0.10000000149011612}. Accepted.",
+  "ledger_hash": "4b78072bcffc00f5db9b502a7c9c0a96c7340724d34aefc4474da97118f060f8"
+}

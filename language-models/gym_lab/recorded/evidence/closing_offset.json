@@ -1,0 +1,407 @@
+{
+  "construction": "equal average of calculation, reconsideration, prompt-final, answer-final means; project off original closing embedding; scale for fixed +2 mean readout offset",
+  "delta_norm": 0.03610050678253174,
+  "original_row_norm": 0.5706068873405457,
+  "relative_row_delta": 0.06326685845851898,
+  "orthogonality_to_original_row": 7.275957614183426e-11,
+  "group_offsets": {
+    "calculation": 1.7849278450012207,
+    "reconsideration": 1.6015806198120117,
+    "prompt": 2.815152168273926,
+    "answer": 1.7983391284942627
+  },
+  "state_checks": [
+    {
+      "state": "fit_basic_arithmetic_easy_21.prompt",
+      "original_close_logit": 17.85403823852539,
+      "original_max_logit": 25.182649612426758,
+      "offset": 2.825906276702881,
+      "remaining_margin_to_max": 4.502705097198486
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_30.prompt",
+      "original_close_logit": 17.837055206298828,
+      "original_max_logit": 24.44495391845703,
+      "offset": 2.828727960586548,
+      "remaining_margin_to_max": 3.7791707515716553
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_16.prompt",
+      "original_close_logit": 17.94255828857422,
+      "original_max_logit": 26.030345916748047,
+      "offset": 2.694972515106201,
+      "remaining_margin_to_max": 5.392815113067627
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_16.preclose",
+      "original_close_logit": 22.899864196777344,
+      "original_max_logit": 25.426555633544922,
+      "offset": 1.5617518424987793,
+      "remaining_margin_to_max": 0.9649395942687988
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_16.afterclose0",
+      "original_close_logit": 8.327009201049805,
+      "original_max_logit": 26.744905471801758,
+      "offset": 2.1325554847717285,
+      "remaining_margin_to_max": 16.285341262817383
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_16.afterclose1",
+      "original_close_logit": 13.724530220031738,
+      "original_max_logit": 22.746383666992188,
+      "offset": 2.313636064529419,
+      "remaining_margin_to_max": 6.708217620849609
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_16.afterclose2",
+      "original_close_logit": 4.037215709686279,
+      "original_max_logit": 24.006576538085938,
+      "offset": 2.1137802600860596,
+      "remaining_margin_to_max": 17.855579376220703
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_6.prompt",
+      "original_close_logit": 17.911319732666016,
+      "original_max_logit": 25.65508460998535,
+      "offset": 2.808530330657959,
+      "remaining_margin_to_max": 4.935234546661377
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_6.preclose",
+      "original_close_logit": 25.423110961914062,
+      "original_max_logit": 27.9377384185791,
+      "offset": 2.063305139541626,
+      "remaining_margin_to_max": 0.4513223171234131
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_6.afterclose0",
+      "original_close_logit": 8.29299259185791,
+      "original_max_logit": 25.06527328491211,
+      "offset": 2.2083282470703125,
+      "remaining_margin_to_max": 14.563953399658203
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_6.afterclose1",
+      "original_close_logit": 13.676691055297852,
+      "original_max_logit": 21.556903839111328,
+      "offset": 2.3695287704467773,
+      "remaining_margin_to_max": 5.510684013366699
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_6.afterclose2",
+      "original_close_logit": 4.5017409324646,
+      "original_max_logit": 28.519887924194336,
+      "offset": 1.632251262664795,
+      "remaining_margin_to_max": 22.385894775390625
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_8.prompt",
+      "original_close_logit": 18.168813705444336,
+      "original_max_logit": 25.799076080322266,
+      "offset": 2.7686767578125,
+      "remaining_margin_to_max": 4.86158561706543
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_8.preclose",
+      "original_close_logit": 23.50322914123535,
+      "original_max_logit": 23.916261672973633,
+      "offset": 1.2867465019226074,
+      "remaining_margin_to_max": -0.8737139701843262
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_8.afterclose0",
+      "original_close_logit": 8.11151123046875,
+      "original_max_logit": 26.072372436523438,
+      "offset": 2.179182529449463,
+      "remaining_margin_to_max": 15.781679153442383
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_8.afterclose1",
+      "original_close_logit": 12.935515403747559,
+      "original_max_logit": 21.106983184814453,
+      "offset": 2.3684184551239014,
+      "remaining_margin_to_max": 5.803049087524414
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_8.afterclose2",
+      "original_close_logit": 6.975931167602539,
+      "original_max_logit": 28.279483795166016,
+      "offset": 1.9356211423873901,
+      "remaining_margin_to_max": 19.367931365966797
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_26.prompt",
+      "original_close_logit": 18.084962844848633,
+      "original_max_logit": 24.562091827392578,
+      "offset": 2.8470449447631836,
+      "remaining_margin_to_max": 3.6300840377807617
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_4.prompt",
+      "original_close_logit": 17.9206485748291,
+      "original_max_logit": 25.25689125061035,
+      "offset": 2.7779972553253174,
+      "remaining_margin_to_max": 4.558245658874512
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_4.preclose",
+      "original_close_logit": 24.189958572387695,
+      "original_max_logit": 25.484413146972656,
+      "offset": 1.5404648780822754,
+      "remaining_margin_to_max": -0.24601030349731445
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_4.afterclose0",
+      "original_close_logit": 8.69169807434082,
+      "original_max_logit": 26.527782440185547,
+      "offset": 2.154694080352783,
+      "remaining_margin_to_max": 15.681390762329102
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_4.afterclose1",
+      "original_close_logit": 14.115965843200684,
+      "original_max_logit": 22.326322555541992,
+      "offset": 2.3372669219970703,
+      "remaining_margin_to_max": 5.873089790344238
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_4.afterclose2",
+      "original_close_logit": 1.35355544090271,
+      "original_max_logit": 25.41814422607422,
+      "offset": 1.749075174331665,
+      "remaining_margin_to_max": 22.315513610839844
+    },
+    {
+      "state": "fit_basic_arithmetic_easy_29.prompt",
+      "original_close_logit": 18.140729904174805,
+      "original_max_logit": 25.50984001159668,
+      "offset": 2.807190179824829,
+      "remaining_margin_to_max": 4.561920166015625
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_13.prompt",
+      "original_close_logit": 18.11653709411621,
+      "original_max_logit": 25.40452766418457,
+      "offset": 2.817337989807129,
+      "remaining_margin_to_max": 4.4706525802612305
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_13.preclose",
+      "original_close_logit": 24.965496063232422,
+      "original_max_logit": 25.235788345336914,
+      "offset": 1.6732583045959473,
+      "remaining_margin_to_max": -1.402966022491455
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_13.afterclose0",
+      "original_close_logit": 8.427997589111328,
+      "original_max_logit": 26.767253875732422,
+      "offset": 2.1889736652374268,
+      "remaining_margin_to_max": 16.15028190612793
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_13.afterclose1",
+      "original_close_logit": 13.902841567993164,
+      "original_max_logit": 22.37627601623535,
+      "offset": 2.371899127960205,
+      "remaining_margin_to_max": 6.101535320281982
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_13.afterclose2",
+      "original_close_logit": 3.9467220306396484,
+      "original_max_logit": 27.912126541137695,
+      "offset": 1.6170668601989746,
+      "remaining_margin_to_max": 22.348337173461914
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_9.prompt",
+      "original_close_logit": 17.981361389160156,
+      "original_max_logit": 24.994014739990234,
+      "offset": 2.7961928844451904,
+      "remaining_margin_to_max": 4.216460227966309
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_9.preclose",
+      "original_close_logit": 25.291831970214844,
+      "original_max_logit": 25.853084564208984,
+      "offset": 1.928415298461914,
+      "remaining_margin_to_max": -1.3671627044677734
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_9.afterclose0",
+      "original_close_logit": 7.814890384674072,
+      "original_max_logit": 27.746902465820312,
+      "offset": 2.1563644409179688,
+      "remaining_margin_to_max": 17.77564811706543
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_9.afterclose1",
+      "original_close_logit": 12.567865371704102,
+      "original_max_logit": 23.157896041870117,
+      "offset": 2.383716344833374,
+      "remaining_margin_to_max": 8.206314086914062
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_9.afterclose2",
+      "original_close_logit": 3.5187923908233643,
+      "original_max_logit": 28.349346160888672,
+      "offset": 1.5805577039718628,
+      "remaining_margin_to_max": 23.249996185302734
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_23.prompt",
+      "original_close_logit": 17.825380325317383,
+      "original_max_logit": 23.632715225219727,
+      "offset": 2.747377872467041,
+      "remaining_margin_to_max": 3.0599570274353027
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_10.prompt",
+      "original_close_logit": 18.353300094604492,
+      "original_max_logit": 23.950666427612305,
+      "offset": 2.6453967094421387,
+      "remaining_margin_to_max": 2.951969623565674
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_15.prompt",
+      "original_close_logit": 17.36625099182129,
+      "original_max_logit": 24.195894241333008,
+      "offset": 2.8794891834259033,
+      "remaining_margin_to_max": 3.9501540660858154
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_18.prompt",
+      "original_close_logit": 18.086320877075195,
+      "original_max_logit": 24.284526824951172,
+      "offset": 2.756124973297119,
+      "remaining_margin_to_max": 3.4420809745788574
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_25.prompt",
+      "original_close_logit": 18.05318832397461,
+      "original_max_logit": 23.939729690551758,
+      "offset": 2.8095197677612305,
+      "remaining_margin_to_max": 3.077021598815918
+    },
+    {
+      "state": "fit_basic_arithmetic_medium_3.prompt",
+      "original_close_logit": 17.839643478393555,
+      "original_max_logit": 23.517866134643555,
+      "offset": 2.8015575408935547,
+      "remaining_margin_to_max": 2.8766651153564453
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_29.prompt",
+      "original_close_logit": 14.526182174682617,
+      "original_max_logit": 23.513019561767578,
+      "offset": 2.841975212097168,
+      "remaining_margin_to_max": 6.144862174987793
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_31.prompt",
+      "original_close_logit": 14.498442649841309,
+      "original_max_logit": 23.413312911987305,
+      "offset": 2.8276379108428955,
+      "remaining_margin_to_max": 6.08723258972168
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_2.prompt",
+      "original_close_logit": 14.63638973236084,
+      "original_max_logit": 23.40229606628418,
+      "offset": 2.8699190616607666,
+      "remaining_margin_to_max": 5.895987510681152
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_30.prompt",
+      "original_close_logit": 14.665756225585938,
+      "original_max_logit": 23.317138671875,
+      "offset": 2.8374180793762207,
+      "remaining_margin_to_max": 5.813964366912842
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_14.prompt",
+      "original_close_logit": 14.66179084777832,
+      "original_max_logit": 23.303956985473633,
+      "offset": 2.8425040245056152,
+      "remaining_margin_to_max": 5.799662113189697
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_15.prompt",
+      "original_close_logit": 14.623851776123047,
+      "original_max_logit": 23.33318328857422,
+      "offset": 2.856482982635498,
+      "remaining_margin_to_max": 5.852848529815674
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_11.prompt",
+      "original_close_logit": 14.383803367614746,
+      "original_max_logit": 23.424819946289062,
+      "offset": 2.853943347930908,
+      "remaining_margin_to_max": 6.187073230743408
+    },
+    {
+      "state": "fit_color_cube_rotation_easy_7.prompt",
+      "original_close_logit": 14.555484771728516,
+      "original_max_logit": 23.413822174072266,
+      "offset": 2.8331117630004883,
+      "remaining_margin_to_max": 6.025225639343262
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_20.prompt",
+      "original_close_logit": 14.684471130371094,
+      "original_max_logit": 23.494911193847656,
+      "offset": 2.814591407775879,
+      "remaining_margin_to_max": 5.995848655700684
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_30.prompt",
+      "original_close_logit": 14.4188814163208,
+      "original_max_logit": 23.50682830810547,
+      "offset": 2.8225746154785156,
+      "remaining_margin_to_max": 6.265372276306152
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_21.prompt",
+      "original_close_logit": 14.506128311157227,
+      "original_max_logit": 23.524356842041016,
+      "offset": 2.841686964035034,
+      "remaining_margin_to_max": 6.176541328430176
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_19.prompt",
+      "original_close_logit": 14.469015121459961,
+      "original_max_logit": 23.344507217407227,
+      "offset": 2.8369550704956055,
+      "remaining_margin_to_max": 6.03853702545166
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_28.prompt",
+      "original_close_logit": 14.429433822631836,
+      "original_max_logit": 23.17605209350586,
+      "offset": 2.8365888595581055,
+      "remaining_margin_to_max": 5.910029411315918
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_2.prompt",
+      "original_close_logit": 14.499837875366211,
+      "original_max_logit": 23.427515029907227,
+      "offset": 2.8390421867370605,
+      "remaining_margin_to_max": 6.088634967803955
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_16.prompt",
+      "original_close_logit": 14.457637786865234,
+      "original_max_logit": 23.426433563232422,
+      "offset": 2.852306365966797,
+      "remaining_margin_to_max": 6.116489410400391
+    },
+    {
+      "state": "fit_color_cube_rotation_medium_22.prompt",
+      "original_close_logit": 14.543012619018555,
+      "original_max_logit": 23.336875915527344,
+      "offset": 2.8660900592803955,
+      "remaining_margin_to_max": 5.927773475646973
+    }
+  ]
+}

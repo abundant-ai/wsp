@@ -1,0 +1,8 @@
+{"iteration": 68, "base": "iter-67.pt", "used": 0}
+{"probe": "i68-paired-edge-reference-development", "accuracy": 83.774, "ce": 0.45995, "used": 98, "class_accuracy": [80.8, 96.2, 73.8, 86.9, 75.2, 92.5, 50.3, 91.8, 95.4, 94.8], "confirm_accuracy": null}
+{"probe": "i68-paired-edge-practice", "accuracy": 84.25, "ce": 0.44846, "used": 106, "class_accuracy": [79.0, 96.0, 72.0, 87.0, 76.5, 94.0, 53.3, 93.0, 96.8, 95.0], "confirm_accuracy": 84.167}
+PRACTICE_PAIRED {'rescued': 12, 'regressed': 18, 'gain': -0.15000000596046448}
+{"probe": "i68-paired-edge-development", "accuracy": 83.81, "ce": 0.45976, "used": 204, "class_accuracy": [80.7, 96.1, 73.7, 87.0, 75.3, 92.5, 50.7, 92.0, 95.3, 94.8], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 176, 'regressed': 212, 'gain': -0.07200000435113907}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-68.pt", "selected": "iter-67.pt", "batches": 204, "interpretation": "One reflection-paired opposite-edge projection with predeclared mean-logit preservation. Confirmation 84.4333->84.1667; development 83.8820->83.8100. Raw intermediate not eligible; all probes use new full first-layer execution, no stale A cache."}

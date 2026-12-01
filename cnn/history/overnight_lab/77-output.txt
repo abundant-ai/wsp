@@ -1,0 +1,7 @@
+{"iteration": 77, "base": "iter-76.pt", "used": 0}
+{"probe": "i77-footwear-offset-removal-practice", "accuracy": 84.525, "ce": 0.44686, "used": 8, "class_accuracy": [79.0, 96.2, 72.0, 87.0, 76.0, 92.8, 54.8, 93.2, 97.5, 96.8], "confirm_accuracy": 84.4}
+PRACTICE_PAIRED {'rescued': 13, 'regressed': 8, 'gain': 0.125}
+{"probe": "i77-footwear-offset-removal-development", "accuracy": 83.79, "ce": 0.45922, "used": 106, "class_accuracy": [80.7, 96.2, 74.0, 87.0, 74.8, 91.6, 51.6, 91.1, 95.3, 95.7], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 68, 'regressed': 114, 'gain': -0.09200000017881393}
+FOOTWEAR_OFFSET_COMPONENT {"practice": {"rescues_by_class": [0, 0, 0, 0, 0, 0, 0, 4, 2, 7], "regressions_by_class": [0, 0, 0, 0, 0, 6, 0, 2, 0, 0]}, "development": {"rescues_by_class": [1, 0, 0, 0, 0, 0, 0, 24, 4, 39], "regressions_by_class": [0, 0, 0, 0, 0, 64, 0, 50, 0, 0]}}
+{"saved": "iter-77.pt", "selected": "iter-76.pt", "batches": 106, "interpretation": "Exact removal of original17 footwear offset block after laterparity59. Confirmation84.4333->84.4000;development83.8820->83.7900. No bias-level search."}

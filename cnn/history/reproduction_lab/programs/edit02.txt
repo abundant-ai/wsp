@@ -1,0 +1,10 @@
+def change(s):
+ s['head.bias'][6]+=0.4
+ s['head.bias'][0]+=0.15
+def extra(it,b):
+ m=load(it.base).cuda()
+ print('BLANK_LOGITS',m(torch.zeros(1,1,28,28,device='cuda')).cpu())
+ print('MEAN_LOGITS',b['z'].mean(0))
+ print('PREDICTION_COUNTS',torch.bincount(b['z'].argmax(1),minlength=10))
+ print('CONFUSION',metrics(b['z'],b['y'])['confusion'])
+run(2,'shirt_top_threshold','Shirts remain under-recognized (47% recall) after the pullover correction. Add a modest fixed +0.4 shirt and +0.15 top bias to protect these competing lightweight-garment classes; test whether residual errors are primarily thresholds.',change,extra)

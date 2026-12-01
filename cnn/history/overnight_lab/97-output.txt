@@ -1,0 +1,7 @@
+{"iteration": 97, "base": "iter-96.pt", "used": 0}
+{"probe": "i97-white-blind-border-practice", "accuracy": 84.475, "ce": 0.44549, "used": 8, "class_accuracy": [79.0, 96.2, 72.0, 87.0, 76.0, 94.8, 54.8, 92.8, 97.2, 95.0], "confirm_accuracy": 84.5}
+BLIND_BORDER practice {"logits_bitexact": true, "mean_mass_fraction": 0.052816443145275116, "max_mass_fraction": 0.25495266914367676}
+{"probe": "i97-white-blind-border-development", "accuracy": 83.894, "ce": 0.45745, "used": 106, "class_accuracy": [80.7, 96.2, 74.0, 87.0, 74.8, 93.1, 51.6, 91.5, 95.2, 94.9], "confirm_accuracy": null}
+BLIND_BORDER development {"logits_bitexact": true, "mean_mass_fraction": 0.0520520880818367, "max_mass_fraction": 0.4100719392299652}
+VISIBLE_COLLISIONS {"combined_n": 54000, "repeated_groups": 0, "conflicting_groups": 0, "minimum_errors_from_identical_visible_inputs": 0, "finite_sample_visible_input_accuracy_ceiling_pct": 100.0, "conflict_records": []}
+{"saved": "iter-97.pt", "selected": "iter-96.pt", "batches": 106, "interpretation": "Structuralblindborder invariant verifiedbitexact on54000editorimages; exactvisible-input collisions andmass summarized. No weights orpreprocessing changed forsubmission, no selection."}

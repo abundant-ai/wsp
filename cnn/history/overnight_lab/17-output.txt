@@ -1,0 +1,6 @@
+{"iteration": 17, "base": "iter-16.pt", "used": 0}
+{"probe": "i17-footwear-offset-practice", "accuracy": 84.45, "ce": 0.44669, "used": 8, "class_accuracy": [78.2, 96.0, 73.0, 86.8, 75.5, 94.0, 55.2, 92.5, 97.2, 96.0], "confirm_accuracy": 84.333}
+PRACTICE_PAIRED {'rescued': 11, 'regressed': 7, 'gain': 0.10000000149011612}
+{"probe": "i17-footwear-offset-development", "accuracy": 83.852, "ce": 0.45807, "used": 106, "class_accuracy": [80.3, 96.2, 74.7, 87.1, 73.4, 92.6, 52.4, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 122, 'regressed': 59, 'gain': 0.12600000202655792}
+{"saved": "iter-17.pt", "selected": "i17-footwear-offset-control.pt", "batches": 106, "interpretation": "One directed footwear calibration control. Confirmation 84.1667 -> 84.3333; development 83.7260 -> 83.8520. Retain only if confirmation improves without contrary development evidence."}

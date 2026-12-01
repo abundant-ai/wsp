@@ -1,0 +1,6 @@
+{"iteration": 29, "base": "iter-28.pt", "used": 0}
+{"probe": "i29-shirt-offset-practice", "accuracy": 84.0, "ce": 0.44992, "used": 8, "class_accuracy": [75.8, 96.0, 68.2, 86.2, 71.8, 94.0, 62.5, 92.5, 97.0, 96.0], "confirm_accuracy": 83.733}
+PRACTICE_PAIRED {'rescued': 29, 'regressed': 47, 'gain': -0.44999998807907104}
+{"probe": "i29-shirt-offset-development", "accuracy": 83.58, "ce": 0.46194, "used": 106, "class_accuracy": [77.0, 96.2, 70.4, 86.6, 70.2, 92.6, 61.3, 91.0, 95.1, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 448, 'regressed': 584, 'gain': -0.2719999849796295}
+{"saved": "iter-29.pt", "selected": "iter-28.pt", "batches": 106, "interpretation": "One quarter-logit shirt calibration control, motivated by the remaining directed errors. Confirmation 84.3333 -> 83.7333; development 83.8520 -> 83.5800. Retain only if both feedback criteria agree."}

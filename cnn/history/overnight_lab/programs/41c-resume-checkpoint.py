@@ -1,0 +1,9 @@
+from lab import *
+check_open()
+inc=read('incumbent.json');prefix=read('diagnostics/prefix-audit.json');formula=read('diagnostics/weight-formula-audit.json')
+assert inc['iteration']==41 and not prefix['errors'] and not formula['errors']
+r=read('research-state.json');r.update(updated_unix=time.time(),iteration=41,next_iteration=42,incumbent=inc['checkpoint'],incumbent_hash=inc['hash'])
+r['audits']={'formula_candidates':formula['verified_candidates'],'formula_errors':formula['errors'],'prefix_through':prefix['through_iteration'],'probes':prefix['probes'],'image_evaluations':prefix['image_evaluations'],'prefix_errors':prefix['errors'],'compact_inputs':'diagnostics/replay-inputs/ holds bound mean-b and mean-a artifacts.'}
+r['recent_negative_results']+=['Iterations38/39 arch cuts show existing channels5/8 already encode heel gaps, but cached natural hard groups overlap; no reweighting candidate justified.','Iteration40 dark/above/right conjunction confounded by upward edges. Iteration41 algebraic below-brightness inhibition removes flat soles but not closed stripes. Both disconnected, unselected.']
+r['next']='Continue mechanistic footwear study from iteration42. Input maps i41b show a strong right-edge response A6 at thin heels where the brightness cue A3 is blurred, but A6 also responds to closed sole stripes; A4 darkness is clipped near bright upper material. A possible next diagnostic replaces the right brightness cue with DC-corrected normalized A6, keeping the same geometric conjunction and below-edge inhibition, then tests synthetic thin heels and closed stripes before any natural readout. Do not infer utility from hard-group means dominated by printed boot3749, and do not sweep gains. The selected pocket feature still occupies conv2 channel4.'
+write('research-state.json',r);print('RESUME_CHECKPOINT',inc['checkpoint'],inc['hash'])

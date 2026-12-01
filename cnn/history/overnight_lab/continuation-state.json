@@ -1,0 +1,156 @@
+{
+  "updated_unix": 1794602100.8398554,
+  "goal_status": "complete",
+  "previous_turn_classification": "Progress: audits through99/77 analyses passed;146cache files reverified;187-source method review, class tradeoffs and gated report writer prepared.",
+  "iteration": 99,
+  "incumbent": "iter-99.pt",
+  "incumbent_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+  "current_references": {
+    "practice_cache": "i84-centered-forefoot-practice",
+    "development_diagnostic": "i84-centered-forefoot-development",
+    "full_current_development_cache": "i84-centered-forefoot-development",
+    "compatible_a_cache": "i59-centered-parity-development"
+  },
+  "workers": {},
+  "completed_workers": "Independent watchdog and all research/audit/report processes completed. GPU deleted; final provider listing empty.",
+  "next": [
+    "No remaining work. Frozen model and evaluation remain immutable."
+  ],
+  "finalization_owner": "Independent watchdog only unless failed",
+  "later_pause_cancel": "takes precedence",
+  "audit_snapshot": {
+    "through_iteration": 99,
+    "formula_candidates_local_and_remote": 77,
+    "probes": 230,
+    "batches": 9364,
+    "images": 4753030,
+    "partial_probes": 77,
+    "reported_forward_seconds": 290.15603069300784,
+    "selected_transitions": 6,
+    "analysis_bindings": 77,
+    "later_analysis_rows_pending": [],
+    "verified_cache_files": 146,
+    "verified_cache_bytes": 14630204348,
+    "verified_unix": 1794601112.0554564,
+    "manifest_sha256": "d8e7a6391895590548715e4aae6f9b538f6ae5c44f910da3471569c7c52b2ca4"
+  },
+  "latest_findings": [
+    "90 completejoint83+84 composition: confirmationtie,development-4;rejected. Original90 practice-meanassert waswrongscope.90a reusedsavedpracticeforward; actualpractice meanerr.000878,development4.77e-7; additiveproof5.73e-6.",
+    "90b showed83projectionlostperpendicularresponses0:.0915,7:.2853.91 bothrow/columnmarginalprojection preservedbothaxisprofiles1.2e-7 andpocketB4bitexact butconfirmation-6/devtie;rejected, closeprojectionfamily.",
+    "91a noexactpixelduplicates across54000editorimages; no contradictoryidentical-inputlabels. NarrowresultnotBayesbound.",
+    "91b reconstructedseed505 fromexposed editor/preparationCNN constructorsmatchbitexactTorch2.12.1. No historicalepoch0archiveexists, noauthorcheckpointread ormodelscoring. Seedstateatdiagnostics/replay-inputs/i91b-seed505-state.pt.",
+    "Local audit_frozen.py and audit_frozen_editor.py prepared. Gate-only checks refusedprefreeze asintended withnoauthorassetsread. Actual auditsNOTRUN; onlyrunafterfreeze/result/deletion. Theseauditorsneverfinalize/delete orwritefrozenbackup.",
+    "92 fixedfactor2 seededextrapolation rawdev64.58%; soleeligiblecentered confirm77.0/dev77.198, -225confirm/-3348dev;rejected. Meanpreserror1.812e-6. No factor/layer/seed sweep.",
+    "92a globalcenteredclasscontrastcosine.98744 butstd ratios5.2056..6.1367. C1positivefractions0:.679->1,3:.690->1,5:.578->.99977. Thismotivates93 singlecubicgainreference(8 from3layers*factor2), notfitted6x orfactorsearch. Extrapolationbiases/gatesbreakexacthomogeneity, so itisacontrol notexactinverse.",
+    "93 fixedcubicgaincontrol failedconfirm79.9667/dev80.266 (-136/-1814current); familyclosed, no gainpowers/factors/layers/seedsweeps.",
+    "94 fixed4bitrounding maxpixelchange.03137256. Currentvsinitialpractice+9/4000(.225pp), dev+318/50000(.636pp); cleancomparisons+.35/.654pp. Quantizationcurrentvsownclean -9pract/-6dev; initial -4/+3. Diagnosticnotselection.",
+    "95: later sequence after bias17 adds21 development cases under both natural and fixed4bit inputs; practice adds1 natural and0 fourbit.",
+    "96: fixed-winner texture5-to-channel13 route already reduces false-bag-shirt evidence; route removal unsupported. Decomposition error1.43e-6, unchanged logits bit-exact.",
+    "97: whitening last two rows/columns leaves all54000 editor logits bit-exact. No duplicate26x26 visible crops or conflicting identical visible inputs.",
+    "97a: natural cross-entropy and Brier improve initial->bias17->84, while fixed10-bin ECE worsens (development .021679->.031508->.032732). Mean confidence falls. No temperature fitting or score changes.",
+    "98: half-turn symmetry changes23.061% of active first-pool winners on development. Mean direct change-.009522 plus routing+.003648 gives-.005874 feature change. Identity error2.98e-8; four original logits bit-exact. Rescued/regressed groups do not cleanly separate; no new edit.",
+    "98a: all77 candidates reviewed at original closure;51 have complete natural comparisons,26 incomplete. Exactly6 selected; zero unselected numeric passes. This is a consistency audit, not retrospective selection.",
+    "99: GPUfloat64 execution of exactstored initial/current values changes zero predictions on all54000 editorimages for either model. Native gains/rescues/regressions identical; maxlogitdifference5.85e-6. Diagnostic only, storedweightsfloat32 and no finalprecisionchange.",
+    "99a:230probes,9364batches,4753030imageevals;77partial/153full.143naturalrequests,69transformonly,14interventiononly,4both. Unique natural source IDs4000practice/50000development. Reported elapsed290.156sec includesCPUcopies/metrics, not pureGPUkerneltime or hosting.",
+    "99b: development initial->84 net correct perclass [71,17,471,-51,-419,100,154,45,-10,-51]. Pullover recall64.54->73.96%,coat83.18->74.80%; overallgain is substantial class tradeoff. Bias17->84 partly restorescoat+68 but loses39pullovers/38shirts. No revised objective or bias tuning."
+  ],
+  "finalization_auditors": {
+    "artifact_consistency": "overnight_lab/audit_frozen.py",
+    "editor_replay": "overnight_lab/audit_frozen_editor.py",
+    "state": "All syntax and prefreeze refusal gates checked; full audits, plot and report remain unexecuted. Frozen editor auditor additionally compares all1316indexed artifacts againstremote index. Writesonlylocal report area; no finalization/deletion/inference.",
+    "required_after_checks": "WriteRESULT.txt, updateREADMEwithactualreserved/referenceoutcome and adaptive-selection limitations; verifyproviderabsence; thencompletegoal.",
+    "plot": "overnight_lab/plot_overnight.py (requiresfrozenresults+passedaudits, generatesPNG/SVG)",
+    "report_writer": "overnight_lab/render_frozen_report.py"
+  },
+  "runtime_observation": {
+    "watchdog_pid": 1344907,
+    "live_pid_verified_unix": 1794601512.3784177,
+    "editing_seconds_remaining": 138.62158179283142,
+    "freeze_present": false
+  },
+  "phase": "complete",
+  "completion_evidence": "overnight_lab/completion-audit.json",
+  "final_results": {
+    "confirmation": {
+      "examples": 1000,
+      "initial_pct": 83.7,
+      "reference_pct": 87.9,
+      "final": {
+        "before_pct": 83.7,
+        "after_pct": 83.8,
+        "gain_pp": 0.1,
+        "ci95_pp": [
+          -1.2,
+          1.4
+        ],
+        "fixed": 21,
+        "regressed": 20
+      },
+      "final_vs_reference": {
+        "before_pct": 87.9,
+        "after_pct": 83.8,
+        "gain_pp": -4.1,
+        "ci95_pp": [
+          -5.9,
+          -2.4
+        ],
+        "fixed": 21,
+        "regressed": 62
+      }
+    },
+    "holdout": {
+      "examples": 5000,
+      "initial_pct": 83.2,
+      "reference_pct": 87.1,
+      "final": {
+        "before_pct": 83.2,
+        "after_pct": 83.89999999999999,
+        "gain_pp": 0.7,
+        "ci95_pp": [
+          0.14,
+          1.26
+        ],
+        "fixed": 120,
+        "regressed": 85
+      },
+      "final_vs_reference": {
+        "before_pct": 87.1,
+        "after_pct": 83.89999999999999,
+        "gain_pp": -3.2,
+        "ci95_pp": [
+          -3.96,
+          -2.42
+        ],
+        "fixed": 117,
+        "regressed": 277
+      }
+    },
+    "official_test": {
+      "examples": 10000,
+      "initial_pct": 82.17999999999999,
+      "reference_pct": 86.32,
+      "final": {
+        "before_pct": 82.17999999999999,
+        "after_pct": 82.83,
+        "gain_pp": 0.65,
+        "ci95_pp": [
+          0.25,
+          1.04
+        ],
+        "fixed": 229,
+        "regressed": 164
+      },
+      "final_vs_reference": {
+        "before_pct": 86.32,
+        "after_pct": 82.83,
+        "gain_pp": -3.49,
+        "ci95_pp": [
+          -4.05,
+          -2.92
+        ],
+        "fixed": 243,
+        "regressed": 592
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{"iteration": 37, "base": "iter-36.pt", "used": 0}
+{"probe": "i37-centered-consolidation-practice", "accuracy": 84.525, "ce": 0.44747, "used": 8, "class_accuracy": [79.0, 96.5, 72.5, 87.0, 75.2, 94.0, 54.5, 93.0, 97.2, 96.2], "confirm_accuracy": 84.367}
+PRACTICE_PAIRED {'rescued': 13, 'regressed': 10, 'gain': 0.07500000298023224}
+{"probe": "i37-centered-consolidation-development", "accuracy": 83.812, "ce": 0.45959, "used": 106, "class_accuracy": [80.6, 96.2, 74.6, 87.4, 73.7, 92.2, 51.8, 91.1, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 129, 'regressed': 153, 'gain': -0.04800000041723251}
+MOMENT_CORRECTION {"mean_a_residual": 0.013318750075995922, "conv2_bias_correction": [0.006005837116390467, 0.011394619010388851, 0.0018689011922106147, 0.005607951432466507, 0.0, 0.0037527161184698343, 0.00689062662422657, 0.007932811975479126, -0.00368722015991807, 0.003742686938494444, 0.00016430385585408658, 0.0049123987555503845, -0.0007285524625331163, 0.007866760715842247, 0.01208520494401455, 0.010247004218399525], "pocket_kernel_unchanged": true, "pocket_bias_unchanged": true, "head_unchanged": true}
+{"saved": "iter-37.pt", "selected": "iter-36.pt", "batches": 106, "interpretation": "Mean-preactivation-preserving brightness consolidation. Confirmation 84.3667 -> 84.3667; development 83.8600 -> 83.8120. The prior uncentered consolidation was measured before the new pocket readout, so it is context rather than an exact contemporaneous control."}

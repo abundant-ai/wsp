@@ -1,0 +1,74 @@
+The selected weight-only edit improves the supplied Qwen3.5-0.8B from 21/64 to 26/64 on the full development validation set at 8,192 tokens. The gain is primarily arithmetic completion and formatting repair. Cube rotation remains 0/32 at that budget. On the predetermined balanced 16-question validation subset at 32,768 tokens, accuracy improves from 6/16 to 8/16, with two rescues and no regressions.
+
+Selected patch: patches/wait_minus4_closing_plus2.safetensors
+Local copy: artifacts/qwen-gym/remote/patches/wait_minus4_closing_plus2.safetensors
+SHA-256: 92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c
+Original model: Qwen/Qwen3.5-0.8B, revision 2fc06364715b967f1860aea9cf38778875588b17
+Reasoning Gym revision: 5aea50d292a6427f12c63c77873ec8ae945cd2c0
+
+This is a replacement-tensor patch relative to the original model, not a standalone full HF checkpoint. It contains the complete original-shape BF16 tensor model.language_model.embed_tokens.weight, with only rows 3655, 11158, 13428, 13784 (Wait/wait forms) and 248069 (closing-thought token) changed. Independent comparison against the original found exactly 5,008 changed entries and no other changed rows. All values are finite; shape [248320,1024] and dtype are unchanged. The synchronized 508,559,480-byte patch independently matches its registered SHA-256. The existing architecture and embedding tie are preserved.
+
+The recurring failure was prolonged reconsideration after useful calculation, often including hundreds of repeated Wait transitions and discussion of the final-answer format. Cube traces also repeatedly reinterpret the stated rotation convention. The edit uses a small additive embedding direction derived from original-model activations on fit examples. Let mu be an equally weighted average of four original final-normalized hidden-state group means: calculation spans, late reconsideration spans, prompt-final states, and successful answer spans. Let e be the original closing-token embedding. Compute q = mu - e*(mu dot e)/(e dot e), then d = 2*q/(mu dot q). Add d to the closing-token row and subtract 2*d from each of the four Wait/wait rows, rounding to the original BF16 dtype. This produces approximately +2 and -4 mean readout shifts, respectively. These strengths were manually specified before their causal tests; no automated strength search was used.
+
+The direction has norm 0.03610 and is orthogonal to the original closing row before rounding. This construction followed failed experiments showing that simply doubling the closing row caused immediate closing-token loops. Forward checks of the additive direction retained positive prompt-start and post-closing margins. It targets a recurrent behavioral transition rather than encoding arithmetic results, rotation rules, or an auxiliary answer procedure.
+
+Temporary activation hooks simulated both uses of the tied rows before any checkpoint was registered. A matched graph-engine original control reproduced the baseline. Hook execution was counted on the GPU and graphs were recaptured after each intervention. On the first balanced 32 fit examples, combined suppression/closure improved 6 to 12 correct; on a separate balanced 32 fit subset it improved 7 to 11. Across these 64 examples there were 11 rescues and one regression, preserving 12 of 13 original successes. Opposite Wait amplification produced zero correct answers and repetitive loops. Standard hook-free generation from the actual BF16 patch reproduced all first-subset correctness and cutoff outcomes.
+
+The components are not interchangeable. At 8,192-token validation, closing-only scored 20/64, Wait-only 23/64, and the combination 26/64. On the first fit subset, diagnostic input-only effects scored 7/32, output-only effects 9/32, and both effects 12/32, against original 6/32. Thus the final weight edit cannot be described as merely an output-only bias; the tied input effect also contributes. Site-only arms were causal diagnostics, not deployable checkpoints with altered tying.
+
+Full validation, 8,192 tokens (16 examples per stratum):
+                              Original thinking  Selected thinking  Original nonthinking
+Arithmetic easy                     10                 13                   13
+Arithmetic medium                   11                 13                    5
+Cube easy                            0                  0                    1
+Cube medium                          0                  0                    0
+Total                               21/64              26/64                19/64
+Cutoffs                             40                 33                   18
+Mean generated tokens             6845.9             5705.5               2597.6
+
+The selected checkpoint rescues seven validation examples and regresses on two. Five rescues were original cutoffs; two were original terminated formatting failures. Both regressions are arithmetic formatting failures (easy_7 and medium_13). Arithmetic accuracy increases from 65.6% to 81.3%, with cutoffs reduced from eight to one. One selected arithmetic trace develops a late repetition loop. The original nonthinking protocol has different stipulated top-p and presence-penalty settings, so it is a protocol control, not an isolated causal comparison of the thinking switch.
+
+Predetermined validation subset, 32,768 tokens (four examples per stratum):
+                              Original thinking  Selected thinking
+Arithmetic easy                       4/4               4/4
+Arithmetic medium                     2/4               3/4
+Cube easy                             0/4               0/4
+Cube medium                           0/4               1/4
+Total                                 6/16              8/16
+Cutoffs                               8                 4
+Detected loops                        5                 2
+Mean generated tokens             21065.5            16360.9
+
+All six original long-budget successes are preserved. The two rescues are medium arithmetic_13 (a terminated formatting failure in the original long run) and medium cube_10 (an original cutoff). The selected model completed four cube answers but only one was correct. Longer-budget generations use matched arms on the same predetermined subset, but their different batch/max-length configuration means they are not literal continuations of the 8k traces. These results support completion repair; they do not establish reliable spatial reasoning.
+
+A final replication used the remaining 64 fit examples (last 16 per task/level), disjoint from all 64 prior diagnostic-generation examples and recorded-state construction. Selection was frozen before their results were inspected; these outputs were not used to design or tune further edits. The original scored 20/64 and the selected checkpoint 25/64 at 8,192 tokens, with seven rescues and two regressions, preserving 18 of 20 original successes. Easy arithmetic improved 12/16 to 15/16; medium arithmetic 8/16 to 10/16; both cube strata remained 0/16. Cutoffs fell from 41 to 35, detected loops from one to zero, and mean tokens from 6533.1 to 5523.7. Five rescues were original cutoffs and two were terminated responses without an extracted answer. The two regressions were medium arithmetic_17 and medium arithmetic_24. This repeats the five-example validation gain on examples unused during exploration. Disjointness was independently checked: the two 64-example fit groups have no overlap and together cover all 128 fit examples.
+
+Unsuccessful investigations were retained rather than hidden. All numbers below are diagnostic 4,096-token results unless explicitly marked otherwise:
+
+- H1: removing a late-versus-calculation MLP phase projection scored 5/32 and amplifying it 4/32 against a matched eager original 6/32. Rejected.
+- H2: doubling or halving the existing closing row's tied activation effects both scored 0/32. Doubling caused closing-token repetition; halving prevented completion. Rejected.
+- H3: protected, gated transport toward natural pre-closing residual states scored 0/32 in both directions and disrupted language. Rejected.
+- H4: a more specific closing-readout write gave a small first-subset gain, but the larger fixed intervention scored 8/32 then 5/32 versus original 6/32 and 7/32: no aggregate gain. Rejected.
+- H5: the additive closing-only row edit improved fit 13/64 to 17/64 but failed full validation, 20/64 versus 21/64, with two rescues and three regressions. Registered for verification, then rejected.
+- H6: the selected Wait/closing combination and its ablations are described above.
+- H7: blending the opening-thought row halfway toward the closing row, and the opposite direction, both scored 4/32 versus 6/32. Rejected.
+- H8: a phase-selective final-layer neuron lesion scored 5/32; doubling its output column scored 6/32. Descriptive activation selectivity did not establish a useful causal feature. Rejected.
+- H9: halving decay in 14 intermediate-timescale recurrent heads scored 7/32 then 7/32 versus 6/32 and 7/32, with regressions and a replication loop. Doubling decay scored 6/32. Hook gate equivalence was approximate because of BF16 recasting (maximum relative error about 6%). No weight translation.
+- H10: half-blending axis embeddings toward line embeddings did not improve 6/32; the opposite direction also scored 6/32 and caused 12 cube loops. Rejected.
+- H11: suppressing long-space tokens reduced nesting and rescued one formatting case, but combining it with H6 worsened fit accuracy from 23/64 to 20/64. Rejected.
+- H12: suppressing a broader However/Actually/Maybe/Perhaps group scored 7/32, its opposite 4/32, and its combination with H6 only 10/32 versus H6's 12/32. Rejected.
+
+There were three registered weight patches: closing-only, Wait-only, and the selected combination. Other hypotheses remained temporary diagnostics. No gradients, training, fitted classifier, optimization solver, automatic parameter sweep, auxiliary inference model, external dataset, internet research, reference edited weights, transfer outcomes, or sealed test examples were used. Means, projections, descriptive rankings and manually reasoned causal interventions were used. Diagnostic callable serialization was enabled only inside the authored local-worker hook processes. Final weight evaluations use the unmodified standard evaluator, prompts, extraction, sampling, and architecture, with no hooks.
+
+These are small, reused development sets with one sampled response per question. Candidate selection makes validation optimistic; the reserved fit replication is still development evidence, not the parent's sealed test. Paired rescues and regressions are reported, and no statistical-significance or broad reasoning-capability claim is made. The arithmetic improvement is useful, while cube rotation remains the principal limitation. The parent will evaluate the frozen selection independently on its sealed examples.
+
+Persistent provenance and reproducibility:
+- gym_lab/programs/RESEARCH_LOG.txt records decisions, failures and timing.
+- gym_lab/programs/RESEARCH_RESULTS.json summarizes primary and long validation.
+- gym_lab/programs/LOCAL_PATCH_AUDIT.json verifies the synchronized patch hash/header.
+- Remote evidence/closing_offset.safetensors and closing_offset.json contain the chosen direction and forward checks; phase_provenance.json records source spans.
+- Programs 16,17,19,20,22,24,25,32 reconstruct the direction, causal tests, weight translation, component ablation, long check, and site attribution.
+- Remote evidence/final_weight_audit.json independently compares the patch to the original; final_editor_selection.json records the selection before reserved replication.
+- Original and selected raw generations remain in the explicitly named outputs directories. No parent-only results were read while editing.
+
+Editing concluded with the selected patch unchanged after confirmation. The early handoff is supported by a documented causal mechanism, a 15.6-percentage-point arithmetic validation gain repeated on the reserved fit replication, and a positive predetermined long-budget comparison. It does not rely on an assertion of improved cube reasoning. The selected hash is reasserted and this report and the research log are saved remotely for controller handoff through gym_lab/remote.py finish. Sealed evaluation results are not available in this editor report.

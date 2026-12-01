@@ -1,0 +1,831 @@
+{
+  "at_unix": 1794601681.3146133,
+  "expected_candidates": 77,
+  "verified_candidates": 77,
+  "new_model_forwards": 0,
+  "portable_without_activation_caches": true,
+  "scope": "Candidate tensor formulas and bound compact inputs only; does not replay probe execution or selection logic. Pair with the ledger/source audit.",
+  "torch_version": "2.15.0+cpu",
+  "records": [
+    {
+      "checkpoint": "i03-coat-offset.pt",
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "base_hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+      "source_hash": "75782b9be25f64e81269d3ab047fdcecbe98efcc15c4202ccf87afe0e811daa2",
+      "formula": "reduce_coat",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i05-disconnected-edge-density.pt",
+      "hash": "bdca05081f5f24f3405a8a7ef4ab960b29ed1c75b899bd7d101bda1b5b7dcd94",
+      "base_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "source_hash": "e4c50b16e73fe5143c8bd5cb89b9c32ecd8a3c3110636c7f45d87abf25d0f653",
+      "formula": "detector",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i06-trouser-gap.pt",
+      "hash": "4e12e95e6d6051ddd9238cf3329f92a36531b3b873a0b8afe975d4259829048c",
+      "base_hash": "bdca05081f5f24f3405a8a7ef4ab960b29ed1c75b899bd7d101bda1b5b7dcd94",
+      "source_hash": "6c3cb0a780100d928439baa612db1f473946d79f4e475d7741b48e2bbd3cdc2e",
+      "formula": "readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i07-disconnected-dark-gap.pt",
+      "hash": "566a3fecb18398f4c9c5db563a24417dbf04581b93c9959a23f4f78ef06542dd",
+      "base_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "source_hash": "9ea2f826e4c66325f7b1f2c81dc5e61b88c1f057cf765d78ecea6a9328920f78",
+      "formula": "dark_gap",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i08-consolidate-two-into-three.pt",
+      "hash": "49e5f1bf73f524bf2c92ae2ecfb2f2533f8d158b296915cf21566fe9a406a431",
+      "base_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "source_hash": "22249b4de3024529f78a2fa2a72646a6da0bcb8d915ac7a0273b9c29b1338c5b",
+      "formula": "consolidate",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i09-disconnected-fine-valley.pt",
+      "hash": "e07dd03cdbcbece78569dbe50a023e1be2181a4b0bbb48c747d5b77f9119abd8",
+      "base_hash": "49e5f1bf73f524bf2c92ae2ecfb2f2533f8d158b296915cf21566fe9a406a431",
+      "source_hash": "2dbae5112ce3180ea06c9f16932e1eaf6f30898d30a156fdb495ffb6baad7654",
+      "formula": "fine_valley",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i10-fine-trouser-gap.pt",
+      "hash": "955d5c48c0a68a361f3d56a2a99e45fd46d420852d145d876eb53941d91c3731",
+      "base_hash": "e07dd03cdbcbece78569dbe50a023e1be2181a4b0bbb48c747d5b77f9119abd8",
+      "source_hash": "bdc6e46e8558cd33d7edfe823bfe39afe8c1f507f1e9774bc66a77643556a7e6",
+      "formula": "readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i13-vertical-readout-smoothing.pt",
+      "hash": "c8691fa2124ea588370f277197fca6b6e0c5433bb94d25d9a9e9150eb9f7cdbc",
+      "base_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "source_hash": "32aae76e71601830df814f606cb4d13a30a5f6b0d80b39efb48001338035e24d",
+      "formula": "smooth_vertical",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i13-mean-b.pt": "09b7d85660f310b776a1dd6dc7b98ef05821865cc326a127e93760bb627732db"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i16-clothing-offset-control.pt",
+      "hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+      "base_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "source_hash": "ad3727c27df80e97dcf4c9cb3a8faca6e00b879fe9e96a9244850d0e025820e3",
+      "formula": "clothing_offset",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i17-footwear-offset-control.pt",
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "base_hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+      "source_hash": "33e82a43ac573780af267235fcb4b5e0d235a66925e4a844174184827a8e1e4b",
+      "formula": "footwear_offset",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i18-disconnected-sleeve-ending.pt",
+      "hash": "42fcee5bb6a5e46e59da2c5de47a9beee5182df769a8787f9756f648e06f5a00",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "fbad880616d0b38f13932a01795b6811c363ea510ee774fcec0b14867e5b0471",
+      "formula": "ending_detector",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i19-dc-neutral-left-edge.pt",
+      "hash": "ca82616855e04524e8363f68255fc1069aaa9c2fa014240a54834defc57b37d9",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "4e7ca07918f332d9168a24ae050ffdcde7322d83c73bc5bc2499777c515118ab",
+      "formula": "separate_dc",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i20-mean-centered-dc-neutral-edge.pt",
+      "hash": "9ff2ef07e60808650323ccb10e9799602487ae5b0425902e802063f67d54ef05",
+      "base_hash": "ca82616855e04524e8363f68255fc1069aaa9c2fa014240a54834defc57b37d9",
+      "source_hash": "c2e92eda852fddd5b15274599f4231edac7553dd149c24c26ffd0e50cc0f63bd",
+      "formula": "center_residual",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i21-disconnected-diagonal-texture.pt",
+      "hash": "7a36a283540320acfe673eb427b418f1b811828d54c1c1fed8339bb075b33358",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "c35b0d435610d667ed0e30487fd26affdffda4674dafedd6521755e96318d3ed",
+      "formula": "texture",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i22-shirt-interior-texture.pt",
+      "hash": "dac0f1564ccb4fe587f4b4e654f3760d7e5d2da5cf06e287bb0c6aacf9c839ce",
+      "base_hash": "7a36a283540320acfe673eb427b418f1b811828d54c1c1fed8339bb075b33358",
+      "source_hash": "c9c1cabb7077a588fbc6cb98be03436d49907f098139feefc563f73ce757792e",
+      "formula": "shirt_texture",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i23-current-consolidation.pt",
+      "hash": "72501eab706eb2b298366bfb0db7b0ea76b19521facb280ce11002976605bdb8",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "d84bbd9cfc3640d6747f0c18e87c074927db504d5d53c4f38ea10ad51e7aca94",
+      "formula": "consolidate",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i23-disconnected-microtexture.pt",
+      "hash": "c965fb93de38a4973e0e0a9ce8140b2c2cff7a35244db2a8a161a9f92e90aad3",
+      "base_hash": "72501eab706eb2b298366bfb0db7b0ea76b19521facb280ce11002976605bdb8",
+      "source_hash": "d84bbd9cfc3640d6747f0c18e87c074927db504d5d53c4f38ea10ad51e7aca94",
+      "formula": "microtexture",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i25-disconnected-edge-inhibited-valley.pt",
+      "hash": "bcc68b65bd6fc6a0152052522f83d63dc6b7394a0098e31d873ae51956a426d7",
+      "base_hash": "72501eab706eb2b298366bfb0db7b0ea76b19521facb280ce11002976605bdb8",
+      "source_hash": "845fef42c4a08f1bde1693820091d3a84e48e59c7a1c4ca650d0b908e219b209",
+      "formula": "inhibited_valley",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i27-inhibited-trouser-gap.pt",
+      "hash": "fd3ed53eae870a8c335bf0e44bbba4f2c3f80e4dcf9c6b4960b4c4d9a23a0cb9",
+      "base_hash": "bcc68b65bd6fc6a0152052522f83d63dc6b7394a0098e31d873ae51956a426d7",
+      "source_hash": "d77a1b9e2c950365cafb5350895b4c08eac02a6caaa75d3597ce85533d4b0842",
+      "formula": "trouser_gap",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i28-edge-pair-row-integration.pt",
+      "hash": "a34fdabba62c08d7bf811426ab8ff65cdb39b61f6641b59d7397babc08b96861",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "ff1fd461fdd2e23d4fda28a6ef4d971d224a4e36c82a64d2c77042e21f96ddb7",
+      "formula": "integrate_rows",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i29-shirt-offset-control.pt",
+      "hash": "f5a554a51de6d34226064074211ffd3a97bd0a7d7ef9aca35190529cecc11d45",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "bf4f4695c96253f5917c7ce95e44c18acf2bc4a4a21e0171bd6766ad797752d3",
+      "formula": "shirt_offset",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i31-disconnected-body-brightness.pt",
+      "hash": "eb060ed6d2e8fc96bda11e6f0a21c164528f68d5ff3f8aeac9aa406c3ba14de6",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "67275a6d8498788391cf92583f7a546485a42e5a60462de30375ad01e1c77d56",
+      "formula": "brightness_proxy",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i32-centered-coat-brightness.pt",
+      "hash": "d247f922434a5b9a9ed0129d68bb883b9b9c41b539ab0d92b21813edb1ce1948",
+      "base_hash": "eb060ed6d2e8fc96bda11e6f0a21c164528f68d5ff3f8aeac9aa406c3ba14de6",
+      "source_hash": "7c632d1af23d5f100aa7a56cf53206e111e1fa74efcafac01be6f9f1d2f6fe33",
+      "formula": "coat_brightness",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i34-restricted-horizontal-symmetry.pt",
+      "hash": "84101d14dc57796a9576849fc3f95def0ee481f1e2cb384e757a6695a17f7dc6",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "079928d416ab3b48304bf4a225011255eb4fecce28a59fedd48d9ddb84147e4d",
+      "formula": "symmetric_readout",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i34-mean-b.pt": "0516f224ed9e8c5b7b956a4c996b8a79609a352955ddcbda3d01b2b3b4b587b9"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i35-disconnected-upper-pocket.pt",
+      "hash": "23e35c7b0b506bdccc29e3f8f08296eb67f47b9cf7a0869443b04c25d7c6232f",
+      "base_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "source_hash": "d1c1102b1c66c583397955763f18cca846d1fac627012d3073c7ed0bd8d1a22d",
+      "formula": "upper_pocket",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i36-pocket-top-readout.pt",
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "base_hash": "23e35c7b0b506bdccc29e3f8f08296eb67f47b9cf7a0869443b04c25d7c6232f",
+      "source_hash": "ee236b01b9ef70233e0044f7e7454e0c865248074063087eabcf401ff2ab17fd",
+      "formula": "top_readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i37-mean-centered-brightness-consolidation.pt",
+      "hash": "9c786d0f90c9dc600cbcb01bd523b0fd15a8202e85bd23dfacd645465d23be4c",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "606b9b1e1edf86018890e951ff7b515bb7f76dc1de22ac9afc3e688fa7f3b7de",
+      "formula": "centered_consolidation",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i37-mean-a.pt": "694c40ee9cd6b8859d1db8a78a6e79a5bef3cfb2a678aeda6365ae3d20d322ad"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i40-disconnected-heel-cavity.pt",
+      "hash": "03560e5a21a777be440cd76c09fbd12d92b97ca613f0776102e01292bcf2f65b",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "c68586df2825e31b84d19faaa4bc693c3a94bc46c169f241715abc71d43c1618",
+      "formula": "heel_cavity",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i41-disconnected-open-heel-cavity.pt",
+      "hash": "dd7b99e61a148c7b0d8eb216c732c84dbeffe904770fefaae8e62d18a6e27889",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "6881702c57fa13d13e30dd8cd69dc90d1494f101e25785de14fc77a614ad0302",
+      "formula": "open_heel_cavity",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i42-disconnected-edge-cavity.pt",
+      "hash": "af639ab49da79e444ad72c933c170d223edc6fa1b9b76cc65fac3681a74927f6",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "9f91740f19b76e45c0eac0d1eb830a6309db4ff914b47420f76c7e85f9fdf4c6",
+      "formula": "right_edge_cavity",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i43-disconnected-bounded-dark-cavity.pt",
+      "hash": "7a025c0b117922fc28b277a826a13fd9839cbc6fabedc46b924ee7414883f963",
+      "base_hash": "9c786d0f90c9dc600cbcb01bd523b0fd15a8202e85bd23dfacd645465d23be4c",
+      "source_hash": "ebb1f9960205bacc8040417e5a4dc8f92669cf0701bd6a4ee6648b3fd4da248f",
+      "formula": "bounded_dark_cavity",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i44-heel-against-sneaker.pt",
+      "hash": "e3d63ccf09fd9c44413f9bcfed72acebb8b094aed086305fb298ba1ca5c92c6d",
+      "base_hash": "7a025c0b117922fc28b277a826a13fd9839cbc6fabedc46b924ee7414883f963",
+      "source_hash": "55e25f4710adb76b723b7a1b155bf053b0a2ccc913e17a51be449205efafdd7d",
+      "formula": "heel_against_sneaker",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i45-original-layer-heel-readout.pt",
+      "hash": "d79fe079823afc5139b345c997c1f1186d1d36611d12c275a8c8da4c06c19a4a",
+      "base_hash": "af639ab49da79e444ad72c933c170d223edc6fa1b9b76cc65fac3681a74927f6",
+      "source_hash": "60134e15e553f7cb1a0c73afcd14df66a60d17c5b3f15703462ce86f46a6ac0b",
+      "formula": "original_layer_readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i47-disconnected-clipped-dark-copy.pt",
+      "hash": "511a8b738ba3d8d002bb565cb9ff34b88acfdf008d05ea66ffa3f171bb2a598f",
+      "base_hash": "9c786d0f90c9dc600cbcb01bd523b0fd15a8202e85bd23dfacd645465d23be4c",
+      "source_hash": "29f54688e066fd7815707eb690695088e2fd2d681913df26571e7ee9fc6a9383",
+      "formula": "clipped_dark_copy",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i48-second-brightness-consolidation.pt",
+      "hash": "e99fd264fb8f4d11e2bb016aaacf65c47525e581e247fba25b48a2f120d36bfa",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "9de603b03926d085cafa8eaf8853d88ab8aac924251f9ea190397f598a3ebdb4",
+      "formula": "consolidate_second_brightness",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i48-mean-b.pt": "dec0af38cbef0324f6bf4cef1000320d8cc3ee6246dcd00ae125e7eb91444f27"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i49-balanced-brightness-consolidation.pt",
+      "hash": "58d42a1d5e138f03a45051db93129ad33e1112e30fa0c5f20505f04e89a775c7",
+      "base_hash": "3a4ec66148c5584362ead02ff7523ce082eab44f6d78335fa8d1c655c8c77ce4",
+      "source_hash": "2cd8cce0ec44132e9c56071cc1b8f521ec0a11d7b8fdd9fc6a90fba771ed3e0b",
+      "formula": "balanced_readout",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i49-merge-inputs.pt": "a8f03124735abd15bd93ca34ef04490c64450ae37464eb8b2f65447eec0a8efa"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i49-balanced-brightness-kernel.pt",
+      "hash": "3a4ec66148c5584362ead02ff7523ce082eab44f6d78335fa8d1c655c8c77ce4",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "2cd8cce0ec44132e9c56071cc1b8f521ec0a11d7b8fdd9fc6a90fba771ed3e0b",
+      "formula": "balanced_kernel",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i51-monotone-brightness-filter.pt",
+      "hash": "e4532bd30ef945352ca964d81e365abb950084708817c54d528e91c612e5fd8b",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "c9fd0a94c7f4ab8c5606548ac6088593ba767a81822700a6e8af8f5c5e5c965d",
+      "formula": "positive_brightness",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i52-bag-offset-control.pt",
+      "hash": "eb8b23788d21c020f988c0fe682a2e46aa8ec7c5e5c8501b4612c9011a80d526",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "8df418887ff476c0163219c52ea7dbf513082508b67ce875c95ff95b165cd0ff",
+      "formula": "bag_offset",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i53-phase-aware-brightness-consolidation.pt",
+      "hash": "e2e0663365f7929debeb59545425a12ce86b8d3976cae032a70e3339a384ab7b",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "35084911ed63976e6bca0bf0cfd8c77cb2835cd072ed518d423b8553e8280a8a",
+      "formula": "phase_consolidation",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i53-mean-a.pt": "956ea67ebb897fad40c41737dfbb0ddce4be8fa325b4b6d33cf88f2d6fb95218"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i55-mean-preserving-texture-disconnection.pt",
+      "hash": "06468e069f25d18d2dd0ff768843917fc15604b51855a3e53a5cbc7122a6fa90",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "36ffaf7dd947d423194e790884827f216cf5e138bcded78d3a3bac5dd18ecc8d",
+      "formula": "disconnect_texture",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i55-mean-a.pt": "587c86a90c4158f87ab7674bb70254020d686ddd6cc3a47b989554dca490fd69"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i56-disconnected-inverse-brightness-cavity.pt",
+      "hash": "6172ba3db1284c9e36cc325988cdfc796f74b022a437f3c45c9e8f45ec83ac35",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "3a1956228a546c2d82f5637bd21819e593e22a86dc113aa93b31d21fcc3084cc",
+      "formula": "inverse_brightness_cavity",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i57-inverse-cavity-sneaker-readout.pt",
+      "hash": "03e0aa5d9b9af4a20cd7ec68d61140351dedd9c2a9c03825e00e37d293c44b49",
+      "base_hash": "6172ba3db1284c9e36cc325988cdfc796f74b022a437f3c45c9e8f45ec83ac35",
+      "source_hash": "757e2c47dab450694d202eb811d370d3fb27456a30611dec203b84d30ac55f1d",
+      "formula": "inverse_cavity_readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i58-diagonal-gap-parity.pt",
+      "hash": "65bb3b0d802b99567f23d4b18112bebd5a84f62090e41e7504910cc838f84e62",
+      "base_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "source_hash": "1359c038c373ff224be2113f053fac80e01b93cf41f3b27f6028922f7f58454f",
+      "formula": "diagonal_gap_parity",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i59-mean-preserving-diagonal-parity.pt",
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "base_hash": "65bb3b0d802b99567f23d4b18112bebd5a84f62090e41e7504910cc838f84e62",
+      "source_hash": "948d331b03547b32a918b8be2e9570db9a008fbb13facd86550d552eb5531d97",
+      "formula": "preserve_mean_logits",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i59-mean-logit-delta.pt": "9b94f2251189acb8bb32d83d5036259a7b4f8dabbd4cd64ef800109a290ee538"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i61-pocket-after-parity-ablation.pt",
+      "hash": "ea051b896f6153b8d42e5bed8950896dec8a633017fd2d5cd0c6aa0889ab895d",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "53fbb08c4b9b86ba628abb1f257ba92356d56a4e34ed740b5ff9641fd8cb9375",
+      "formula": "remove_pocket_readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i63-mean-preserving-homogeneous-diagonal-gap.pt",
+      "hash": "22cb86b39ea3e21b8a595f5d2142e1346448f2054bc9c387fbc7d89165741f44",
+      "base_hash": "3068208065bf4a0512d9069d4aff2d909d753fe2c95b01efa244d75d1b2a14e3",
+      "source_hash": "d104b593cae40e65c79872b9c96891868558c15857ed0f8111f73240382db3a1",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i63-mean-logit-delta.pt": "3b55fdf7da4b28222fe182f1824b1fc1c90566324e5109d4ec4ec55a6cab5209"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i63-zero-bias-diagonal-gap.pt",
+      "hash": "3068208065bf4a0512d9069d4aff2d909d753fe2c95b01efa244d75d1b2a14e3",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "d104b593cae40e65c79872b9c96891868558c15857ed0f8111f73240382db3a1",
+      "formula": "zero_diagonal_bias",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i64-disconnected-opposed-edge-coincidence.pt",
+      "hash": "2436599d568096aedaf8074d70b590dc1dfa95a8538cf2c2505306ab5dac718d",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "e7802e81e57e9cdbf6ab723a2e4897d4c3bcac49175c0eb1af394eff572b38b5",
+      "formula": "opposed_edge_coincidence",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i65-opposed-gap-trouser-readout.pt",
+      "hash": "4b592d25de5e2c300d22f682801330dc4ccb51ab41ee517f6ef44f4a66f972f2",
+      "base_hash": "2436599d568096aedaf8074d70b590dc1dfa95a8538cf2c2505306ab5dac718d",
+      "source_hash": "1ee85ff6fa729c7ee5ac1a941161aae193c670f9ab0f58cd22841a3565156069",
+      "formula": "gap_readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i66-positive-opposed-gap-component.pt",
+      "hash": "6ba46be561f231fe877be35a9cb3198485265d2f3d8aa5ad2c58445ba233aabd",
+      "base_hash": "2436599d568096aedaf8074d70b590dc1dfa95a8538cf2c2505306ab5dac718d",
+      "source_hash": "713dfd6bb54e58adf7478ec061474da7a5b1c7f0d8eb0b245a7107b26b21d405",
+      "formula": "positive_gap_only",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i68-mean-preserving-reflection-paired-edges.pt",
+      "hash": "732f078b6429f84ee9919213d4c0c30d885642c55aeb01a0fb1cf6950460a064",
+      "base_hash": "35c87d67637e29d99944b557c0640821ec1f176e43ad1c701cdade93163cbd08",
+      "source_hash": "fefe62d7d305efc835553f39d86abe4b167a805ab1da0a00655387e240cc190c",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i68-mean-logit-delta.pt": "741c185801ed2301f639870a4ee7b3c020b40bde5c1526b37c65d10144a83c30"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i68-reflection-paired-opposite-edges.pt",
+      "hash": "35c87d67637e29d99944b557c0640821ec1f176e43ad1c701cdade93163cbd08",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "fefe62d7d305efc835553f39d86abe4b167a805ab1da0a00655387e240cc190c",
+      "formula": "pair_opposite_edges",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i70-mean-preserving-moment-paired-edges.pt",
+      "hash": "0ed4c7e32ae952dde8bf9aa2402bc26bb1a74696df4e4b88a0878ae164bfecb0",
+      "base_hash": "c31210f2bf7b4d47b172d15babb5eae352e5c73a8017729280d8905199428b04",
+      "source_hash": "f756dbd5911897ff2cee21c2024e789922a26c90d9185cc26eb324dc0d0474e4",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i70-mean-logit-delta.pt": "3c39b51049d72f281377412d822490456e2c64fcc78bd719a84495b9cf3af93f"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i70-moment-preserving-opposite-edges.pt",
+      "hash": "c31210f2bf7b4d47b172d15babb5eae352e5c73a8017729280d8905199428b04",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "f756dbd5911897ff2cee21c2024e789922a26c90d9185cc26eb324dc0d0474e4",
+      "formula": "pair_opposite_high_order_edges",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i71-centered-coat-waist-hem-contrast.pt",
+      "hash": "a1874552dd7e80bdb6352288347a5fcba7dd21d1b85ab67327b6d636ac5f0a51",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "d81e8b186fe158ef651b40a7815e8d3bed8deae5481678a6f38bc2bdce103b6a",
+      "formula": "coat_waist_contrast",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i71-mean-flare.pt": "c090d194308e1cffb13160dc87e3d636f427d2670ab2c751916ab7b5f45c11e7"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i72-disconnected-relative-neck-contrast.pt",
+      "hash": "de457e3ac62cde4bbde811ddacdb7b3375d8a05024e6379ca651eda37ceb8c32",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "179f93052a1385b91b07d5fa76df6c956e0240715ae57e884bd1100fb55545fa",
+      "formula": "relative_pocket",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i73-mean-preserving-relative-neck.pt",
+      "hash": "234a7cc1ce3c74205de506764ea3130c21b84ab0db208caa6fc51203ae535d17",
+      "base_hash": "bec156d0a900ce24702bc794704df7bde00fc5661db27c0bfcce26872e234343",
+      "source_hash": "033b36cdbb539c2f19143e98ccedeaa3371d625c15b9a5ae85c77fbf539b546f",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i73-mean-logit-delta.pt": "05b307f1c0c4da4eb8e9be9380580c8e5daef2ea2760732b8ec97076ba18ecc3"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i73-relative-neck-original-readout.pt",
+      "hash": "bec156d0a900ce24702bc794704df7bde00fc5661db27c0bfcce26872e234343",
+      "base_hash": "de457e3ac62cde4bbde811ddacdb7b3375d8a05024e6379ca651eda37ceb8c32",
+      "source_hash": "033b36cdbb539c2f19143e98ccedeaa3371d625c15b9a5ae85c77fbf539b546f",
+      "formula": "original_top_readout",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i77-remove-original-footwear-offset-block.pt",
+      "hash": "a392fa8d6f3bae6ab587bd7de95e382170483f37697738e6937f66153820a2d6",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "6736113917d378529d8826c5c95434ceb84028590db3c4aa0f81b301d9f199a8",
+      "formula": "remove_footwear_offset_block",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i79-remove-original-clothing-offset-block.pt",
+      "hash": "86cfb8479ad6ff8ff8082f1323c51f0a38476ecc6653cca09543628cf24397ae",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "6ae8631ec89cc5f221ec56c47b5804e1de1ac905fd8a018592a96f42278b3ef2",
+      "formula": "remove_clothing_offset_block",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i80-mean-preserving-zero-dc-diagonal-detail.pt",
+      "hash": "d9467135d984e67df7b234d7401e5837407f5691ea165d2ddab7feebccc315a7",
+      "base_hash": "19ab8f8743a540e561101606ac7ab409d443a090545e75c5d3aa5468822f8019",
+      "source_hash": "94316b54eaca0b11020d48d434dfa237c21140521885818e68abf8b31d3dfbdb",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i80-mean-logit-delta.pt": "d6823778eb3a4fb4e10520715941d52e453db02d5dd989f1b04597b87abf4fe2"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i80-zero-dc-diagonal-detail.pt",
+      "hash": "19ab8f8743a540e561101606ac7ab409d443a090545e75c5d3aa5468822f8019",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "94316b54eaca0b11020d48d434dfa237c21140521885818e68abf8b31d3dfbdb",
+      "formula": "zero_dc_diagonal_filter",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i83-mean-preserving-tangential-lines.pt",
+      "hash": "acdae33c0450f6acdef395803ec6b9a99863fe8c91b7ac4a54bffb29cb8f02fa",
+      "base_hash": "44d079d87f8600f06260d753d61e092b516cff2a3dedf9afa08132286058b336",
+      "source_hash": "270006d87e6383ed0b0cf436428bfd5601efbdab09e9a2f00c53288cc627a787",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i83-mean-logit-delta.pt": "2333672e5748c6717ace01ec7595ac3f5140a56c34b0ba9be903bc3078c5bf6d"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i83-tangential-line-projection.pt",
+      "hash": "44d079d87f8600f06260d753d61e092b516cff2a3dedf9afa08132286058b336",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "270006d87e6383ed0b0cf436428bfd5601efbdab09e9a2f00c53288cc627a787",
+      "formula": "tangential_line_projection",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i84-centered-forefoot-pocket-readout.pt",
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "base_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "source_hash": "dee2fe0321c5a1d14c486795f9474e42ab3a60c02eb8b467596228703add95ab",
+      "formula": "centered_forefoot_readout",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i84-mean-forefoot.pt": "6cf8ddb3b26e5a8854c64cee56f3aab673677ad0e99efe44568cb997cce6cb7d"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i85-mean-preserving-monotone-brightness.pt",
+      "hash": "6a1890d415cee98ae0e7eed75704c1e899185765bfe6699487cd54914b885ef4",
+      "base_hash": "92fcca9f6f670721a5f875b400cdd2bdddb7479c318fe960e499d15bb62700d6",
+      "source_hash": "4a0ce3ce7a5c3e393c019f061708f99e88f4ebb22fd26d076aa699aa9f1df258",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i85-mean-logit-delta.pt": "60dac17454c3d37faa976b910f20cab5fde0c49046937b78465a6b5516475d34"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i85-monotone-brightness-current.pt",
+      "hash": "92fcca9f6f670721a5f875b400cdd2bdddb7479c318fe960e499d15bb62700d6",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "4a0ce3ce7a5c3e393c019f061708f99e88f4ebb22fd26d076aa699aa9f1df258",
+      "formula": "positive_brightness",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i87-disconnected-lateral-pocket-component.pt",
+      "hash": "f7ea295ee65cb9bad40eafe593b7aa8553359142f6982ffdbeaab5dd1145c0c5",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "274f09cb0fb2b881467602f21b495f576e72cd788d9c2f5d8e19b317b4cec2a3",
+      "formula": "lateral_component",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i88-mean-preserving-class-path-normalization.pt",
+      "hash": "50265a32d553f4a2e1e390e4a34a4222a66d82ac63df93ffb108ce72dd9aa2fb",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "976107ecd0d858f0e4ab2211f201fb8222d80baf4c8c79c241c814e132067a35",
+      "formula": "normalize_class_paths",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i88-mean-b.pt": "53de8916cb4bc34edaff21320de9c83c9770d93d3f8ce31ac79f6e9efaa32681"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i89-disconnected-exact-background-separator.pt",
+      "hash": "9b75236006e1cf6ea7ca467dc8a6c3aab00a46901d6ff5d19a3eb9df588731a6",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "8073a2c8ddc75eec97dceb9901e1217ef0eebffc0f0239d82950e24cb11e9249",
+      "formula": "exact_background_separator",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i90-line-pocket-composition.pt",
+      "hash": "394a6e5d8401a060621b47d0e339501315eeea6d2de73c844b7ecff440ab303b",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "ea5c836ec863fc9a4090ffa3dd02a6aa704d76f15ff6585a47f75a95808c4b71",
+      "formula": "compose_line_projection",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i90-mean-logit-delta.pt": "ebbd7d4a07d17be3492cfff579ed90d6ce863b811b81ca0cfd02fc8c974fdc92",
+        "diagnostics/replay-inputs/i83-mean-logit-delta.pt": "2333672e5748c6717ace01ec7595ac3f5140a56c34b0ba9be903bc3078c5bf6d"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i91-axis-marginal-preserving-lines.pt",
+      "hash": "194b842d68a65debbb9d51463db9a00d01bdf15fc0791adfa0668aca2c6c2915",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "6647bf6631959da4351461c9dacd42b8d394589f8e09b920ba4eca240c85dcc1",
+      "formula": "preserve_axis_marginals",
+      "derived_inputs": {},
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i91-mean-preserving-axis-marginal-lines.pt",
+      "hash": "17dad06e6ccb57cba7832d69f31d3e59a6b955c59830f95f04984c8a42bb0a40",
+      "base_hash": "194b842d68a65debbb9d51463db9a00d01bdf15fc0791adfa0668aca2c6c2915",
+      "source_hash": "6647bf6631959da4351461c9dacd42b8d394589f8e09b920ba4eca240c85dcc1",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i91-mean-logit-delta.pt": "72cc1e9c63e6a6ffcffb046b972c987bacd43ff7c240babf83c94d80a5f97501"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i92-double-seeded-displacement.pt",
+      "hash": "89d89acd3f47a1738ad0047b6b439f7597e927c3e78825ef5bd307e8427d0bee",
+      "base_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "source_hash": "cd8371298171c95bc2d15611c87b6ec9b5143397f119d592237cd79a3c67249f",
+      "formula": "double_seeded_displacement",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i92-extrapolation-inputs.pt": "1d101b6f43c22460e404b50084b5c093a5c07dd907a7a838a5c13a76dceaaa78",
+        "diagnostics/replay-inputs/i91b-seed505-state.pt": "98986aef3402ef87e55479f256db9a62e3ddb57aeb797e6ada7e21fea7d5d670",
+        "initial.pt": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i92-mean-preserving-seeded-extrapolation.pt",
+      "hash": "e1a6a9e0cd5aef7484b451ba99fed7b8b864e7f85f01c438a4e6d06840a5ddb1",
+      "base_hash": "89d89acd3f47a1738ad0047b6b439f7597e927c3e78825ef5bd307e8427d0bee",
+      "source_hash": "cd8371298171c95bc2d15611c87b6ec9b5143397f119d592237cd79a3c67249f",
+      "formula": "preserve_output_means",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i92-mean-logit-delta.pt": "34a33034400f41f4969816aa528f2f03f51f720125f9eac821f179953f50c0b1"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    },
+    {
+      "checkpoint": "i93-cubic-path-gain-control.pt",
+      "hash": "be9e13de5d61cddbc12bef4e0c7b1ee69a0df66622a4b72cea3dd95098e91ca3",
+      "base_hash": "e1a6a9e0cd5aef7484b451ba99fed7b8b864e7f85f01c438a4e6d06840a5ddb1",
+      "source_hash": "e2586d228344693100f981d81ad316119d6afd5ada27b6e1eee560c3184dac9b",
+      "formula": "cubic_path_gain_control",
+      "derived_inputs": {
+        "diagnostics/replay-inputs/i93-mean-b.pt": "7203c9af43b7ea693732b31d44f45eb8b2aa1430c288e46be18ede45dda95067"
+      },
+      "bit_exact": true,
+      "mismatching_tensors": []
+    }
+  ],
+  "errors": []
+}

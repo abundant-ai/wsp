@@ -1,0 +1,24 @@
+{
+  "updated_unix": 1794590589.3163733,
+  "status": "complete_and_verified",
+  "last_success": {
+    "started_unix": 1794590310.0750198,
+    "pid": 3853393,
+    "timeout_seconds": 3600,
+    "scope": "Completed editor activation caches only; independent watchdog remains finalization/cleanup owner.",
+    "status": "complete",
+    "returncode": 0,
+    "finished_unix": 1794590520.4597976
+  },
+  "verification": {
+    "at_unix": 1794590560.947613,
+    "remote_manifest_at_unix": 1794590443.8431277,
+    "manifest_sha256": "5ca9fae188d282e07b2843ae9e7b0e239f8a326e077e3d597b36903fedc53eac",
+    "verified_cache_files": 111,
+    "verified_bytes": 10052044579,
+    "errors": [],
+    "scope": "Every cache/*.pt in this completed editor artifact-index snapshot; files created later require another incremental backup/verification. No author assets or model execution."
+  },
+  "verified_terminal": true,
+  "next": "111 cachefiles through78 match remote manifest. No live copy/verifier worker. Incremental backup and new manifest verification after later caches; independentwatchdog ownsfinalization/cleanup."
+}

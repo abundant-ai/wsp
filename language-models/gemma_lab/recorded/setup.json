@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "model": "google/gemma-3-1b-it",
+    "model_revision": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+    "reasoning_gym_revision": "5aea50d292a6427f12c63c77873ec8ae945cd2c0",
+    "evaluation": "native Gemma chat; greedy; no thinking-tag requirement"
+  },
+  "base_sha256": "3d4ef8d71c14db7e448a09ebe891cfb6bf32c57a9b44499ae0d1c098e48516b6",
+  "original_sha256": {
+    "model.safetensors": "3d4ef8d71c14db7e448a09ebe891cfb6bf32c57a9b44499ae0d1c098e48516b6"
+  },
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "vllm": "0.33.0",
+    "math-verify": "0.9.0"
+  }
+}

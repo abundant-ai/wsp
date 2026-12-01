@@ -1,0 +1,18 @@
+name,kind,source,split,before,after,gain,ci,reference,n,scope
+Initial coordinate search,automated control,results/initial-control.json,official test,84.0499997138977,84.16000008583069,0.1100003719329834,"[-0.15024999999999997, 0.38]",87.3199999332428,10000,fresh checkpoint / reused public benchmark
+Handwritten sandal detector,agent-directed,results/manual-edit.json,holdout,81.88,81.88,0.0,"[-0.12, 0.1]",86.82,5000,fresh checkpoint / reused public benchmark
+Handwritten sandal detector,agent-directed,results/manual-edit.json,official test,81.13,81.21000000000001,0.0800000000000125,"[0.0, 0.16]",86.64,10000,fresh checkpoint / reused public benchmark
+Richer tools / 50 batches,agent-directed,results/rich-retry.json,holdout,83.0,83.38,0.37999999999999545,"[-0.2, 0.9405000000000019]",87.24,5000,fresh checkpoint / reused public benchmark
+Richer tools / 50 batches,agent-directed,results/rich-retry.json,official test,82.42,83.05,0.6299999999999955,"[0.22999999999999998, 1.02]",86.53,10000,fresh checkpoint / reused public benchmark
+200-batch run,agent-directed,results/long-run.json,holdout,82.06,82.72,0.6599999999999966,"[-0.02, 1.3599999999999999]",86.58,5000,fresh checkpoint / reused public benchmark
+200-batch run,agent-directed,results/long-run.json,official test,81.78999999999999,81.65,-0.13999999999998636,"[-0.66, 0.36]",86.39,10000,fresh checkpoint / reused public benchmark
+50-iteration run,agent-directed,results/iteration-run.json,holdout,82.8,83.12,0.3200000000000074,"[-0.2, 0.84]",87.42,5000,fresh checkpoint / reused public benchmark
+50-iteration run,agent-directed,results/iteration-run.json,official test,82.75,82.86,0.10999999999999943,"[-0.27, 0.49]",86.91,10000,fresh checkpoint / reused public benchmark
+Eight-hour run,agent-directed,results/overnight-run.json,holdout,83.2,83.89999999999999,0.6999999999999886,"[0.14, 1.26]",87.1,5000,fresh checkpoint / reused public benchmark
+Eight-hour run,agent-directed,results/overnight-run.json,official test,82.17999999999999,82.83,0.6500000000000057,"[0.25, 1.04]",86.32,10000,fresh checkpoint / reused public benchmark
+Numerical-feature follow-up,agent-directed,results/feature-run.json,holdout,83.9,83.72,-0.18000000000000682,"[-0.5, 0.14]",,5000,exploratory; reused evaluation sets
+Numerical-feature follow-up,agent-directed,results/feature-run.json,official test,82.83,82.72,-0.10999999999999943,"[-0.37, 0.14]",,10000,exploratory; reused evaluation sets
+Circuit follow-up,agent-directed,results/circuit-run.json,holdout,83.89999999999999,83.74000000000001,-0.15999999999998238,"[-0.38, 0.06]",,5000,exploratory; reused evaluation sets
+Circuit follow-up,agent-directed,results/circuit-run.json,official test,82.83,82.83,0.0,"[-0.14, 0.14]",,10000,exploratory; reused evaluation sets
+Known-success prompt,agent-directed,results/cnn-reproduction.json,holdout,83.2,83.44,0.23999999999999488,"[-0.4, 0.88]",87.1,5000,exploratory; reused evaluation sets
+Known-success prompt,agent-directed,results/cnn-reproduction.json,official test,82.17999999999999,82.85,0.6700000000000017,"[0.21975000000000022, 1.13]",86.32,10000,exploratory; reused evaluation sets

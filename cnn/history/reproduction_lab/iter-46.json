@@ -1,0 +1,10 @@
+{
+  "iteration": 46,
+  "selected": "iter-45.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round46.py",
+  "source_hash": "7e0596d0e09f208432db29183c845587ae9fea57e3b29574558c66f142984481",
+  "interpretation": "The top/dress correction was a small gain and interacted with shirt recall. Remove precisely its contribution in the current head coordinates, propagating the original bias delta through the already accepted apparel spectral transform. This audits the correction after the later readout changes rather than simply subtracting an incorrect raw bias. Development paired result {\"rescued\": 229, \"regressed\": 288, \"gain\": -0.11800000071525574}. Practice paired result {\"rescued\": 18, \"regressed\": 30, \"gain\": -0.30000001192092896}. Rejected.",
+  "ledger_hash": "86435e3b7c3485dfc6d045e27d13ec5a0504de0ca2d06f1616dab4a8463cc224"
+}

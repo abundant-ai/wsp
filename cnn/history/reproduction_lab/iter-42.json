@@ -1,0 +1,10 @@
+{
+  "iteration": 42,
+  "selected": "iter-41.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round42.py",
+  "source_hash": "2167d4cc390d2c2e24e211cdecae3554043784c6b6c65ae735dda81637a11920",
+  "interpretation": "The retained authored channel has yielded small gains from torso seams, leg gaps and collar openings, but its garment responses are usually zero or very small. Double its current readout coefficients as one coordinated edit to test whether these rare cues can resolve more close decisions. Keep the detector and all original feature paths unchanged. Development paired result {\"rescued\": 49, \"regressed\": 51, \"gain\": -0.003999999724328518}. Practice paired result {\"rescued\": 6, \"regressed\": 3, \"gain\": 0.07500000298023224}. Rejected.",
+  "ledger_hash": "881cd1b8b0048e4fb501df31bfa3e5cd918ff789072dc6a1f3387a0118a81395"
+}

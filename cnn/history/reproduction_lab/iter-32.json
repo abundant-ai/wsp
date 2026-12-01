@@ -1,0 +1,10 @@
+{
+  "iteration": 32,
+  "selected": "iter-31.pt",
+  "hash": "dfb3ca720eec70b0d3646ed0269889c370942f7622bb0a79f83d06b3d92d3fa5",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round32.py",
+  "source_hash": "c4db8042733dfa1860233726a13a94ef17f8ed49c5412d6f7c9210105da4f64c",
+  "interpretation": "The native first-layer texture feature 5 helped slightly when strengthened, unlike the synthetic broad edge sum. Route this existing feature directly through the authored conv2 channel using a centered unit coefficient and small threshold, then add a modest torso texture readout for shirts versus pullovers. This tests an unmixed native cue at the cost of the current seam feature. Development paired result {\"rescued\": 829, \"regressed\": 1179, \"gain\": -0.7000000476837158}. Practice paired result {\"rescued\": 64, \"regressed\": 89, \"gain\": -0.625}. Rejected.",
+  "ledger_hash": "0b080d7f33209d675f1490f576071c8277c0fdbe448502af8fe62ceaa1c64ad7"
+}

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-23T23:53:05.090170</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #f6f4ef"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.36 578.664 
+L 1088.64 578.664 
+Q 1097.856 578.664 1097.856 573.48 
+L 1097.856 518.4 
+Q 1097.856 513.216 1088.64 513.216 
+L 63.36 513.216 
+Q 54.144 513.216 54.144 518.4 
+L 54.144 573.48 
+Q 54.144 578.664 63.36 578.664 
+z
+" clip-path="url(#p9265544ad8)" style="fill: #e4eeec"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 74.88 237.816 
+L 1077.12 237.816 
+" clip-path="url(#p9265544ad8)" style="fill: none; stroke: #d8dfda; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 74.88 292.896 
+L 1077.12 292.896 
+" clip-path="url(#p9265544ad8)" style="fill: none; stroke: #d8dfda; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 74.88 347.976 
+L 1077.12 347.976 
+" clip-path="url(#p9265544ad8)" style="fill: none; stroke: #d8dfda; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 74.88 403.056 
+L 1077.12 403.056 
+" clip-path="url(#p9265544ad8)" style="fill: none; stroke: #d8dfda; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 74.88 458.136 
+L 1077.12 458.136 
+" clip-path="url(#p9265544ad8)" style="fill: none; stroke: #d8dfda; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4f78a8" x="74.88" y="167.983594" transform="rotate(-0 74.88 167.983594)">Implemented change</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="432" y="169.898437" transform="rotate(-0 432 169.898437)">Measured outcome</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bb5348" x="789.12" y="169.898437" transform="rotate(-0 789.12 169.898437)">Limit of the evidence</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="74.88" y="221.631562" transform="rotate(-0 74.88 221.631562)">CNN calibration + features</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="432" y="220.372187" transform="rotate(-0 432 220.372187)">Small gains; no epoch-15 parity</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="789.12" y="220.372187" transform="rotate(-0 789.12 220.372187)">One-seed adaptive runs; reused tests</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="74.88" y="275.452187" transform="rotate(-0 74.88 275.452187)">Car controller in existing units</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="432" y="276.711562" transform="rotate(-0 432 276.711562)">Nominal 0% → 100% success</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="789.12" y="275.452187" transform="rotate(-0 789.12 275.452187)">Fails the leftward-velocity variant</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="74.88" y="330.532187" transform="rotate(-0 74.88 330.532187)">Qwen completion interventions</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="432" y="330.532187" transform="rotate(-0 432 330.532187)">Higher task scores, fewer cutoffs</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="789.12" y="330.532187" transform="rotate(-0 789.12 330.532187)">Not proof of new reasoning algorithms</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="74.88" y="385.612187" transform="rotate(-0 74.88 385.612187)">Fresh Gemma weight edits</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="432" y="385.612187" transform="rotate(-0 432 385.612187)">No convincing broad improvement</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="789.12" y="386.871562" transform="rotate(-0 789.12 386.871562)">Nine candidates do not exhaust WSP</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="74.88" y="440.692187" transform="rotate(-0 74.88 440.692187)">CNN + labeled feature memory</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="432" y="440.692187" transform="rotate(-0 432 440.692187)">Larger classification improvement</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="789.12" y="440.692187" transform="rotate(-0 789.12 440.692187)">Extra inference system; not weight-only</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="74.88" y="505.707188" transform="rotate(-0 74.88 505.707188)">A defensible narrative</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="391.68" y="503.253125" transform="rotate(-0 391.68 503.253125)">Specific behaviors became editable; general improvement remains unresolved.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="84.096" y="540.407125" transform="rotate(-0 84.096 540.407125)">No SOTA claim. No controlled prompt-superiority claim. No inference that a few failed candidates make a task impossible.</text>
+   </g>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="63.36" y="34.992" transform="rotate(-0 63.36 34.992)">14 / AN EVIDENCE MAP</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162c39" x="63.36" y="69.984" transform="rotate(-0 63.36 69.984)">What the blog can claim—and what remains unresolved</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596b74" x="63.36" y="101.088" transform="rotate(-0 63.36 101.088)">Keep the measured outcome, proposed mechanism and scope of generalization separate.</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596b74" x="63.36" y="603.288" transform="rotate(-0 63.36 603.288)">Numbers in this brief come from saved frozen results. Mechanistic explanations are labeled interpretations where causality is incomplete.</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #596b74" x="63.36" y="625.32" transform="rotate(-0 63.36 625.32)">SOURCE  All source hashes and numerical exports: data.json; complete experiment notes: NOTES.txt</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #596b74" x="1088.64" y="625.32" transform="rotate(-0 1088.64 625.32)">14</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9265544ad8">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

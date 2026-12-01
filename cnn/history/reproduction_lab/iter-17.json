@@ -1,0 +1,10 @@
+{
+  "iteration": 17,
+  "selected": "iter-16.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 284,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round17.py",
+  "source_hash": "e006de65b3e17af13441453d724069b6558273f78f5dcfa9c0ed3fd489b88213",
+  "interpretation": "Ablations show every first-layer channel is useful, so none is safely spare. In contrast, conv2 channels 3 and 14 have 0.989 activation correlation and both are broad intensity detectors. Average their head readouts, preserving the summed coefficient exactly, to remove reliance on the small difference between these nearly redundant representations. Development paired result {\"rescued\": 93, \"regressed\": 109, \"gain\": -0.03199999779462814}. Practice paired result {\"rescued\": 8, \"regressed\": 10, \"gain\": -0.05000000074505806}. Rejected.",
+  "ledger_hash": "0ec9affa54efbb62929e63e864e3ef8fc42e35e65d9186cd19217059ed09496f"
+}

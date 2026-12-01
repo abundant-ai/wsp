@@ -1,0 +1,13 @@
+from lab import *
+check_open()
+report={'cap':.5,'derivation':'Ideal unit-valued center darkness1 +above brightness0.5 +right edge0.5 -below brightness0 -threshold1.5 gives0.5. This is a physical-response prior, not a mathematical bound on the learned edge proxies. One fixed per-cell cap; no coefficient sweep or edited logits.','datasets':{}}
+for name,cache,control,candidate in [('practice','i42-edge-cavity-practice','i42-edge-cavity-practice','i45-original-layer-heel-practice'),('development','i54-original-cavity-feature-development','i45-original-layer-cavity-control-development','i45-original-layer-heel-development')]:
+    a=cached(cache);before=diag(control);after=diag(candidate);y=a['y'];op=before['z'].argmax(1);np=after['z'].argmax(1);cells=a['b'][:,4,3:,3:];v=cells.sum((1,2));bounded=cells.clamp_max(.5).sum((1,2));removed=v-bounded
+    masks={'readout_rescued':(op!=y)&(np==y),'readout_regressed':(op==y)&(np!=y),'correct_sneaker':(y==7)&(op==7),'missed_boot':(y==9)&(op==7)};groups={}
+    for label,mask in masks.items():
+        groups[label]={'count':int(mask.sum()),'original_mean':float(v[mask].mean()),'capped_mean':float(bounded[mask].mean()),'removed_mean':float(removed[mask].mean()),'cap_changes_count':int((removed[mask]>0).sum()),'removed_quartiles':removed[mask].quantile(torch.tensor([.25,.5,.75])).tolist()}
+        if label.startswith('readout_'):groups[label].update(ids=a['ids'][mask].tolist(),original=v[mask].tolist(),capped=bounded[mask].tolist())
+    report['datasets'][name]=groups
+write('diagnostics/i57e-heel-amplitude-cap.json',report);print('HEEL_AMPLITUDE_CAP',json.dumps(report))
+p=Path('analysis-ledger.json');rows=read(p) if p.exists() else [];rows.append({'name':'i57e-heel-amplitude-cap-diagnosis','source':__file__,'source_hash':sha(__file__),'inputs':{**{n:sha('cache/'+n+'.pt') for n in ['i42-edge-cavity-practice','i54-original-cavity-feature-development']},**{n:sha('diagnostics/'+n+'.pt') for n in ['i45-original-layer-cavity-control-development','i45-original-layer-heel-development','i45-original-layer-heel-practice']}},'new_model_evaluations':0,'cached_score_operations':'Fixed physically motivated per-cell clipping statistics on prior groups, without computing edited logits or classification accuracy.'});write(p,rows)
+r=read('research-state.json');r.update(updated_unix=time.time(),next='Inspect57e per-cell0.5 heel cap. Exact implementation uses two second-layer copies ReLU(u)-ReLU(u-0.5), which commutes with max pooling. It would cost the measured B3/B14 consolidation49 plus replaced pocket4; do not ignore that cost or sweep clipping levels. Only author if useful signal is preserved and false overshoots reduced.');write('research-state.json',r)

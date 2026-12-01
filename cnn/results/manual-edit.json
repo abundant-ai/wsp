@@ -1,0 +1,237 @@
+{
+  "seed": 101,
+  "starting_epoch": 3,
+  "reference_epoch": 15,
+  "method": "Assistant-authored direct patch: enclosed-dark-region detector for sandals",
+  "freeze": {
+    "chosen": "04-sandal-openings.pt",
+    "sha256": "cdf56d14929cb3f027ed19c47c0602d9242a3b00ddd6e5d5d9029cea39495e3c",
+    "reason": "Best measured practice accuracy; explicit sandal-opening computation. Do not retune after scoring.",
+    "forward_batches_used": 20,
+    "practice_accuracy_pct": 81.65
+  },
+  "checkpoint_hashes": {
+    "initial": "6a3273b0a72bad2e8e8fd844d6af2740ebc5c7362f86864edaca0037060c55bc",
+    "manual": "cdf56d14929cb3f027ed19c47c0602d9242a3b00ddd6e5d5d9029cea39495e3c",
+    "final_reference": "6cd0ef0b3521e3e865a3c18e75a03f1adc4d28b656b9449081bb5ca4d891ef2f"
+  },
+  "probe_ledger": [
+    {
+      "name": "baseline",
+      "checkpoint": "initial.pt",
+      "sha256": "6a3273b0a72bad2e8e8fd844d6af2740ebc5c7362f86864edaca0037060c55bc",
+      "hypothesis_sha256": "01b66c0e4e82bf021d08b2b0daa2a534104b01f5c07d7af7c1198ad2ae46061c",
+      "forward_batches": 4,
+      "examples": 2000,
+      "status": "complete",
+      "accuracy_pct": 81.5,
+      "cross_entropy": 0.49013009667396545
+    },
+    {
+      "name": "detectors",
+      "checkpoint": "01-detectors.pt",
+      "sha256": "420687e7f43130cff4986a690a71954f50463b7aba749a714cb46012161f09aa",
+      "hypothesis_sha256": "5d2dcec687c5349d7d62effc34cb443511360bcba895db5bc18937d6fa6061c9",
+      "forward_batches": 4,
+      "examples": 2000,
+      "status": "complete",
+      "accuracy_pct": 81.5,
+      "cross_entropy": 0.49013009667396545
+    },
+    {
+      "name": "seam-readout",
+      "checkpoint": "02-seam-readout.pt",
+      "sha256": "565fe3bd6e082a2d34b61d7b3be968457d3ee17e98b5afcf92a996a1a810bc6d",
+      "hypothesis_sha256": "49f133b830a9a383a0948c2505fb742cf80507ab389bd75325581a60316971c9",
+      "forward_batches": 4,
+      "examples": 2000,
+      "status": "complete",
+      "accuracy_pct": 81.2,
+      "cross_entropy": 0.4974653720855713
+    },
+    {
+      "name": "collar-stability",
+      "checkpoint": "03-collar-stability.pt",
+      "sha256": "d7098ec32437fb0d14d8c1f2644446562c040967836f563c39132231302c3686",
+      "hypothesis_sha256": "c16dcff62753bd1feccc939dab9d4eb8cd172dc9a581d676c9972d0d6329681e",
+      "forward_batches": 4,
+      "examples": 2000,
+      "status": "complete",
+      "accuracy_pct": 80.4,
+      "cross_entropy": 0.5060754418373108
+    },
+    {
+      "name": "sandal-openings",
+      "checkpoint": "04-sandal-openings.pt",
+      "sha256": "cdf56d14929cb3f027ed19c47c0602d9242a3b00ddd6e5d5d9029cea39495e3c",
+      "hypothesis_sha256": "f06c921e006f0a357e906bc766ee57b2adff1fc27484f1ebc0bf13172252ad7f",
+      "forward_batches": 4,
+      "examples": 2000,
+      "status": "complete",
+      "accuracy_pct": 81.65,
+      "cross_entropy": 0.4863499701023102
+    }
+  ],
+  "causal_check": {
+    "conv1_activations_unchanged": true,
+    "other_15_conv2_channels_unchanged": true,
+    "baseline_channel_0_always_zero_on_practice": true,
+    "max_logit_decomposition_error": 3.039836883544922e-06,
+    "fixed_practice_examples": 4,
+    "regressed_practice_examples": 1
+  },
+  "splits": {
+    "unused_selection": {
+      "examples": 5000,
+      "before_accuracy_pct": 81.88,
+      "after_accuracy_pct": 81.88,
+      "gain_pp": 0.0,
+      "paired_bootstrap_95_ci_pp": [
+        -0.12,
+        0.1
+      ],
+      "fixed": 4,
+      "regressed": 4,
+      "per_class": [
+        {
+          "class_id": 0,
+          "before_accuracy_pct": 76.4,
+          "after_accuracy_pct": 76.4
+        },
+        {
+          "class_id": 1,
+          "before_accuracy_pct": 95.39999999999999,
+          "after_accuracy_pct": 95.39999999999999
+        },
+        {
+          "class_id": 2,
+          "before_accuracy_pct": 67.0,
+          "after_accuracy_pct": 67.0
+        },
+        {
+          "class_id": 3,
+          "before_accuracy_pct": 84.0,
+          "after_accuracy_pct": 84.0
+        },
+        {
+          "class_id": 4,
+          "before_accuracy_pct": 70.39999999999999,
+          "after_accuracy_pct": 70.39999999999999
+        },
+        {
+          "class_id": 5,
+          "before_accuracy_pct": 92.80000000000001,
+          "after_accuracy_pct": 93.60000000000001
+        },
+        {
+          "class_id": 6,
+          "before_accuracy_pct": 56.99999999999999,
+          "after_accuracy_pct": 56.99999999999999
+        },
+        {
+          "class_id": 7,
+          "before_accuracy_pct": 87.8,
+          "after_accuracy_pct": 87.4
+        },
+        {
+          "class_id": 8,
+          "before_accuracy_pct": 92.60000000000001,
+          "after_accuracy_pct": 92.2
+        },
+        {
+          "class_id": 9,
+          "before_accuracy_pct": 95.39999999999999,
+          "after_accuracy_pct": 95.39999999999999
+        }
+      ],
+      "final_reference_accuracy_pct": 86.82,
+      "remaining_gap_pp": 4.939999999999998,
+      "gap_closed_pct": 0.0,
+      "initial_channel0_active_examples": 0
+    },
+    "official_test": {
+      "examples": 10000,
+      "before_accuracy_pct": 81.13,
+      "after_accuracy_pct": 81.21000000000001,
+      "gain_pp": 0.08,
+      "paired_bootstrap_95_ci_pp": [
+        0.0,
+        0.16
+      ],
+      "fixed": 12,
+      "regressed": 4,
+      "per_class": [
+        {
+          "class_id": 0,
+          "before_accuracy_pct": 73.8,
+          "after_accuracy_pct": 73.8
+        },
+        {
+          "class_id": 1,
+          "before_accuracy_pct": 95.1,
+          "after_accuracy_pct": 95.1
+        },
+        {
+          "class_id": 2,
+          "before_accuracy_pct": 66.60000000000001,
+          "after_accuracy_pct": 66.60000000000001
+        },
+        {
+          "class_id": 3,
+          "before_accuracy_pct": 84.0,
+          "after_accuracy_pct": 84.0
+        },
+        {
+          "class_id": 4,
+          "before_accuracy_pct": 68.4,
+          "after_accuracy_pct": 68.4
+        },
+        {
+          "class_id": 5,
+          "before_accuracy_pct": 91.10000000000001,
+          "after_accuracy_pct": 92.30000000000001
+        },
+        {
+          "class_id": 6,
+          "before_accuracy_pct": 54.0,
+          "after_accuracy_pct": 54.0
+        },
+        {
+          "class_id": 7,
+          "before_accuracy_pct": 90.3,
+          "after_accuracy_pct": 89.9
+        },
+        {
+          "class_id": 8,
+          "before_accuracy_pct": 93.30000000000001,
+          "after_accuracy_pct": 93.30000000000001
+        },
+        {
+          "class_id": 9,
+          "before_accuracy_pct": 94.69999999999999,
+          "after_accuracy_pct": 94.69999999999999
+        }
+      ],
+      "final_reference_accuracy_pct": 86.64,
+      "remaining_gap_pp": 5.429999999999993,
+      "gap_closed_pct": 1.451905626134527,
+      "initial_channel0_active_examples": 0
+    }
+  },
+  "changed_parameters": {
+    "conv1.weight": 0,
+    "conv1.bias": 0,
+    "conv2.weight": 72,
+    "conv2.bias": 1,
+    "head.weight": 250,
+    "head.bias": 0
+  },
+  "total_parameters": 5258,
+  "limitations": [
+    "One fresh checkpoint/seed; not a multi-seed capability claim.",
+    "Prior aggregate benchmark results were known; new final weights were withheld from editor.",
+    "Practice improvements guided manual decisions; no optimizer, sweep, gradients, or refit.",
+    "The official test set is a previously used public benchmark.",
+    "All manual candidates were frozen before this evaluation; no holdout-driven retuning."
+  ]
+}

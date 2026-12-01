@@ -1,0 +1,10 @@
+{
+  "iteration": 9,
+  "selected": "iter-08.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round09.py",
+  "source_hash": "c230ca2cedcd83ee84389a954a3e8efec120b5ad8057220501a98ab16d6bc6ff",
+  "interpretation": "Several apparel classes have darker errors than correct examples, while positive early-layer biases generate substantial background responses. Increase first-layer input gain by 20%, with reciprocal head gain to preserve the homogeneous signal scale. This directly tests reduced relative influence of fixed convolution biases, without changing architecture or normalizing inputs. Development paired result {\"rescued\": 310, \"regressed\": 438, \"gain\": -0.25599998235702515}. Practice paired result {\"rescued\": 31, \"regressed\": 37, \"gain\": -0.15000000596046448}. Rejected.",
+  "ledger_hash": "d946e4f5231fd2a276fcbc42069684a7d3394ce4f27d402984ecc9c2d6bc9b48"
+}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/wsp-overnight/artifacts/overnight-run/editor/65b-gap-readout-error-mechanism.py", line 7, in <module>
+    assert float((a['z'][:,1]-control['z'][:,1]-delta).abs().max())<3e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

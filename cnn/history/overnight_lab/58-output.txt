@@ -1,0 +1,8 @@
+{"iteration": 58, "base": "iter-57.pt", "used": 0}
+PARITY_TENSOR_CHANGE {"old_kernel": [[-0.1694200187921524, -0.09907937794923782, 0.34747186303138733], [0.11174129694700241, 0.0010034111328423023, -0.03565116971731186], [0.44117113947868347, -0.06285089254379272, -0.32567694783210754]], "new_kernel": [[-0.24754849076271057, -0.08096513152122498, 0.3943215012550354], [0.038045063614845276, 0.0010034111328423023, 0.038045063614845276], [0.3943215012550354, -0.08096513152122498, -0.24754849076271057]], "dc_difference": 2.9802322387695312e-08, "old_moments": [-0.0263291597366333, -0.39734867215156555], "new_moments": [0.0, 0.0], "removed_norm_fraction": 0.2426159828901291}
+{"probe": "i58-diagonal-parity-practice", "accuracy": 84.475, "ce": 0.44688, "used": 8, "class_accuracy": [80.0, 96.2, 71.5, 86.2, 76.8, 94.0, 54.2, 92.2, 97.5, 96.0], "confirm_accuracy": 84.367}
+PRACTICE_PAIRED {'rescued': 17, 'regressed': 16, 'gain': 0.02500000037252903}
+{"probe": "i58-diagonal-parity-development", "accuracy": 83.832, "ce": 0.45874, "used": 106, "class_accuracy": [81.1, 96.2, 73.6, 86.2, 75.2, 92.6, 51.4, 91.1, 95.6, 95.2], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 219, 'regressed': 233, 'gain': -0.02800000086426735}
+DEVELOPMENT_CLASS_CHANGES {"rescues": [34, 8, 12, 6, 88, 8, 35, 11, 15, 2], "regressions": [6, 6, 68, 48, 1, 9, 79, 6, 1, 9]}
+{"saved": "iter-58.pt", "selected": "iter-57.pt", "batches": 106, "interpretation": "One180-degree parity projection on first-layer diagonal-gap5. Confirmation 84.3667->84.3667; development 83.8600->83.8320. No stale first-layer activation cache used."}

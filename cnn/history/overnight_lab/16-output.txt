@@ -1,0 +1,6 @@
+{"iteration": 16, "base": "iter-15.pt", "used": 0}
+{"probe": "i16-clothing-offset-practice", "accuracy": 84.35, "ce": 0.44829, "used": 8, "class_accuracy": [78.2, 96.0, 73.0, 86.8, 75.5, 92.0, 55.2, 92.8, 97.2, 96.8], "confirm_accuracy": 84.167}
+PRACTICE_PAIRED {'rescued': 37, 'regressed': 29, 'gain': 0.20000000298023224}
+{"probe": "i16-clothing-offset-development", "accuracy": 83.726, "ce": 0.46015, "used": 106, "class_accuracy": [80.3, 96.2, 74.7, 87.1, 73.4, 91.1, 52.4, 90.6, 95.4, 95.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 448, 'regressed': 330, 'gain': 0.23600000143051147}
+{"saved": "iter-16.pt", "selected": "i16-clothing-offset-control.pt", "batches": 106, "interpretation": "Manually specified pullover +0.25 / dress -0.25 calibration control. Confirmation 83.9667 -> 84.1667; development 83.4900 -> 83.7260. Require improved confirmation and no contrary development change before retaining it."}

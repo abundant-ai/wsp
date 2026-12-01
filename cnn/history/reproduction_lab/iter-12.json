@@ -1,0 +1,10 @@
+{
+  "iteration": 12,
+  "selected": "iter-11.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round12.py",
+  "source_hash": "4df67ccd3d5e08965ae9f8c9305ac398fd49107ba4ad0177ab44704f03ad6aee",
+  "interpretation": "Clipping weak conv2 responses strongly hurt shirts. Test the complementary mechanism: raise original conv2 biases by 0.25 and subtract the exact constant head contribution, preserving every already-active local response while exposing some previously clipped subthreshold information. Exclude the seam channel. Development paired result {\"rescued\": 252, \"regressed\": 340, \"gain\": -0.17599999904632568}. Practice paired result {\"rescued\": 23, \"regressed\": 38, \"gain\": -0.375}. Rejected.",
+  "ledger_hash": "bce4674220f7f4f4fd54f119a503ec3eea89ac0fa88420cedf813ca9177a6de5"
+}

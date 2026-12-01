@@ -1,0 +1,100 @@
+[
+  {
+    "number": 1,
+    "file": "01_research_arc",
+    "title": "What did direct weight editing actually improve?",
+    "caption": "These are separate experiments, not a matched ranking of architectures or tasks.",
+    "source": "results/overnight-run.json; mit-car-run.json; qwen-gsm8k.json; qwen-gym.json; gemma-mixed.json"
+  },
+  {
+    "number": 2,
+    "file": "02_pipeline",
+    "title": "The working pipeline: inspect \u2192 intervene \u2192 verify",
+    "caption": "Early search/refit controls and the later memory prototype had different permissions; they are labeled separately.",
+    "source": "README.md; *_lab/PROTOCOL files; frozen result JSONs"
+  },
+  {
+    "number": 3,
+    "file": "03_cnn_edit_surface",
+    "title": "The CNN was small enough to inspect, but still hard to repair",
+    "caption": "Architecture stayed fixed in weight-only arms. The memory-assisted system is shown separately.",
+    "source": "experiment.py; manual_lab; rich_lab; feature_lab; circuit_lab"
+  },
+  {
+    "number": 4,
+    "file": "04_cnn_parity",
+    "title": "Early-checkpoint edits recovered only a small part of the gap",
+    "caption": "485 feedback evaluations per checkpoint in the structured-search arm; no reference weights or predictions used by either arm.",
+    "source": "results/parity-study.json \u2192 summary; README.md \u2192 Earlier-checkpoint parity study"
+  },
+  {
+    "number": 5,
+    "file": "05_cnn_gain_intervals",
+    "title": "CNN gains were small and inconsistent across follow-ups",
+    "caption": "Intervals describe example uncertainty, not variation across agents or training seeds. Rows are not a budget ablation.",
+    "source": "results/{manual-edit,rich-retry,long-run,iteration-run,overnight-run,feature-run,circuit-run,cnn-reproduction}.json"
+  },
+  {
+    "number": 6,
+    "file": "06_budget_trajectories",
+    "title": "More investigation did not create a smooth improvement curve",
+    "caption": "Different seeds, feedback sets and protocols prevent interpreting the two panels as a controlled compute-scaling comparison.",
+    "source": "results/long-run.json \u2192 splits; iteration-run.json \u2192 splits; corresponding audit JSONs"
+  },
+  {
+    "number": 7,
+    "file": "07_overnight_gap",
+    "title": "The overnight run: a measurable gain, far from parity",
+    "caption": "Holdout n=5,000; gain CI [+0.14,+1.26] pp. Hosting lasted 7.84 hours; editor probe elapsed time totaled about 290 seconds.",
+    "source": "results/overnight-run.json; README.md \u2192 Eight-hour GPU study; overnight_lab/RESULT.txt"
+  },
+  {
+    "number": 8,
+    "file": "08_memory_control",
+    "title": "The larger CNN gain came from additional inference memory",
+    "caption": "Evaluation sets had been used previously. This is exploratory, and its added memory/compute prevents a like-for-like weight-only claim.",
+    "source": "results/causal-run.json; causal_lab/RESULT.txt; causal_lab/conditional_memory.py"
+  },
+  {
+    "number": 9,
+    "file": "09_car_transfer",
+    "title": "The car reproduction worked\u2014and exposed a transfer boundary",
+    "caption": "One completion per prompt. Nominal episodes share one starting scene; this is not 1,024 distinct environments or a prompt-superiority test.",
+    "source": "results/mit-car-run.json \u2192 verification.evaluations and controller; car_lab/RESULT.txt"
+  },
+  {
+    "number": 10,
+    "file": "10_qwen_gsm8k",
+    "title": "Qwen improved sharply\u2014but the nonthinking control matters",
+    "caption": "Nonthinking used different prescribed sampling settings, so it is a protocol control, not an isolated thinking-switch intervention.",
+    "source": "results/qwen-gsm8k.json; saved sealed traces; qwen_lab/programs/RESULT.txt"
+  },
+  {
+    "number": 11,
+    "file": "11_qwen_mechanisms",
+    "title": "The successful Qwen edits targeted answer-generation behavior",
+    "caption": "Both patches used original-model weights and fit statistics, with no SGD, constrained solver, learned adapter or final inference hooks.",
+    "source": "qwen_lab/programs/RESULT.txt; gym_lab/programs/RESULT.txt; frozen patch hashes in result JSONs"
+  },
+  {
+    "number": 12,
+    "file": "12_gym_transfer",
+    "title": "A useful editing procedure did not make the old patch transferable",
+    "caption": "Fresh instances from two public generator families; not the full suite or proof that the task templates were unseen in pretraining.",
+    "source": "results/qwen-gym.json \u2192 protocols; saved primary sealed traces; gym_lab/PROTOCOL.txt"
+  },
+  {
+    "number": 13,
+    "file": "13_gemma_controls",
+    "title": "Gemma: the larger gain did not reappear",
+    "caption": "Two setup-exposed items excluded. Only corrected single-BOS native inputs count; earlier duplicate-BOS runs are superseded.",
+    "source": "results/gemma-mixed.json; gemma-mixed-audit.json; gemma-mixed-batch-audit.json"
+  },
+  {
+    "number": 14,
+    "file": "14_claims_and_limits",
+    "title": "What the blog can claim\u2014and what remains unresolved",
+    "caption": "Numbers in this brief come from saved frozen results. Mechanistic explanations are labeled interpretations where causality is incomplete.",
+    "source": "All source hashes and numerical exports: data.json; complete experiment notes: NOTES.txt"
+  }
+]

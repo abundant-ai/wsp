@@ -1,0 +1,62 @@
+{
+  "name": "phase_amplify_l23_fit32_4k",
+  "activation_hook": {
+    "layer": 23,
+    "scale": -1
+  },
+  "engine": "eager prefix_cache=False",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 4096,
+    "seed": 0
+  },
+  "seconds": 376.2496817111969,
+  "n": 32,
+  "cut_share": 0.8438,
+  "loop_share": 0.0,
+  "loop_share_of_cut": 0.0,
+  "loop_onset_median": null,
+  "dup_frac_mean": 0.0233,
+  "tokens_mean": 4019.8,
+  "tokens_median": 4096.0,
+  "tokens_p90": 4096.0,
+  "acc": 0.125,
+  "acc_terminated": 0.8,
+  "n_terminated": 5,
+  "answered_share": 0.1562,
+  "by_task": {
+    "basic_arithmetic": {
+      "n": 16,
+      "cut_share": 0.6875,
+      "loop_share": 0.0,
+      "loop_share_of_cut": 0.0,
+      "loop_onset_median": null,
+      "dup_frac_mean": 0.0232,
+      "tokens_mean": 3943.7,
+      "tokens_median": 4096.0,
+      "tokens_p90": 4096.0,
+      "acc": 0.25,
+      "acc_terminated": 0.8,
+      "n_terminated": 5,
+      "answered_share": 0.3125
+    },
+    "color_cube_rotation": {
+      "n": 16,
+      "cut_share": 1.0,
+      "loop_share": 0.0,
+      "loop_share_of_cut": 0.0,
+      "loop_onset_median": null,
+      "dup_frac_mean": 0.0235,
+      "tokens_mean": 4096.0,
+      "tokens_median": 4096.0,
+      "tokens_p90": 4096.0,
+      "acc": 0.0,
+      "acc_terminated": null,
+      "n_terminated": 0,
+      "answered_share": 0.0
+    }
+  }
+}

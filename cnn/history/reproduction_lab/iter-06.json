@@ -1,0 +1,10 @@
+{
+  "iteration": 6,
+  "selected": "i06-central_seam_feature.pt",
+  "hash": "c61e01807f6d78efb45b2b3542efd0f05f776a6747af5e303811eefdf7c0b23b",
+  "batches": 220,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round06.py",
+  "source_hash": "8c9bb949f259ac9a3ed28d389b3bccd45dec286491a61dfcc492b447c2c457f4",
+  "interpretation": "The error montage includes open-front shirts/coats confused with pullovers. Conv2 channel 4 has negligible mean activity. Repurpose this existing channel as a fixed vertical dark-seam detector built from the positive intensity channel 3, with modest center-torso readout favoring shirt/coat over pullover. This is a hand-authored feature, not learned from examples. Development paired result {\"rescued\": 53, \"regressed\": 21, \"gain\": 0.06399999558925629}. Practice paired result {\"rescued\": 3, \"regressed\": 2, \"gain\": 0.02500000037252903}. Accepted.",
+  "ledger_hash": "c1f073669c065f87be61c4cc1748112d1b1b05a9c2cca028bbce241c4b52ca71"
+}

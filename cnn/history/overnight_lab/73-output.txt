@@ -1,0 +1,8 @@
+{"iteration": 73, "base": "iter-72.pt", "used": 0}
+{"probe": "i73-relative-neck-reference-development", "accuracy": 83.882, "ce": 0.45763, "used": 98, "class_accuracy": [81.0, 96.2, 73.9, 86.9, 74.8, 92.9, 51.4, 91.6, 95.2, 94.9], "confirm_accuracy": null}
+{"probe": "i73-relative-neck-practice", "accuracy": 84.325, "ce": 0.44597, "used": 106, "class_accuracy": [78.0, 96.2, 72.0, 87.0, 76.0, 94.2, 55.0, 92.8, 97.0, 95.0], "confirm_accuracy": 84.3}
+PRACTICE_PAIRED {'rescued': 2, 'regressed': 5, 'gain': -0.07500000298023224}
+{"probe": "i73-relative-neck-development", "accuracy": 83.868, "ce": 0.45802, "used": 204, "class_accuracy": [80.1, 96.2, 74.0, 87.0, 74.8, 92.9, 52.1, 91.6, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 39, 'regressed': 46, 'gain': -0.014000000432133675}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-73.pt", "selected": "iter-72.pt", "batches": 204, "interpretation": "One relative neck-contrast feature with predeclared mean-logit preservation. Confirmation 84.4333->84.3000; development 83.8820->83.8680. Raw intermediate not eligible; all probes use compatible59 first-layer activation caches."}

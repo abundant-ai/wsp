@@ -1,0 +1,14 @@
+{
+  "layer": 18,
+  "good_dot": [
+    -4.78699803352356e-07,
+    -1.9744038581848145e-07
+  ],
+  "bad_dot": [
+    0.22041553258895874,
+    0.368267685174942
+  ],
+  "component_relative_norm": 0.010873538441956043,
+  "n": 31,
+  "warning": "Small outcome-conditioned descriptive sample; causal tests and disjoint replication needed."
+}

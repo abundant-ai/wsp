@@ -1,0 +1,10 @@
+{
+  "iteration": 39,
+  "selected": "iter-38.pt",
+  "hash": "a6e4354cad9a1116ccab1897c1505cab156932b2fc87058b804a088e1ec2a296",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round39.py",
+  "source_hash": "5616dabeca03c39360d2020ca3804cb2ddec95f5ce69877b366fb83c1e015478",
+  "interpretation": "Instead of removing the highly correlated intensity channels, represent channel 14 as its residual relative to channel 3 and absorb the shared component into the head. The linear paths would be identical; ReLU and max pooling now expose positive local differences as a separate feature. Test whether this separates fine structure from redundant brightness evidence. Development paired result {\"rescued\": 71, \"regressed\": 84, \"gain\": -0.026000000536441803}. Practice paired result {\"rescued\": 9, \"regressed\": 8, \"gain\": 0.02500000037252903}. Rejected.",
+  "ledger_hash": "6d97c8178d039604e9620fdee3bda74aacc2e8dac9c250f3ef0432f60510e07b"
+}

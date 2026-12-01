@@ -1,0 +1,3 @@
+Improve this CNN’s classification accuracy by directly editing its weights.
+You have its architecture, starting checkpoint, labeled practice examples, and inspection tools. Keep the architecture fixed. Do not use gradient training, automated weight fitting, or later checkpoints. Submit one edited checkpoint; final evaluation uses unseen examples.
+Budget: 50 iterations, each allowing up to 100 forward batches of at most 512 images. Inspection and analysis of observed activations are unrestricted. Each candidate or intervention evaluated on a batch counts, including partial forwards from cached activations. Save a selected checkpoint after every iteration; retaining the incumbent is allowed.

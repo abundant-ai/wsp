@@ -1,0 +1,1086 @@
+{
+  "at_unix": 1794601724.7470553,
+  "source_hash": "23134e60cb9d72f0beee376349cd9e8ee77cf5da3abd1ce552c127f1e6e8a31f",
+  "through_iteration": 99,
+  "closed_iterations": 99,
+  "selected_changes": 6,
+  "errors": [],
+  "scope": "Reconstruct every accepted checkpoint transition from prior/current saved natural predictions, excluding transforms/interventions and requiring complete canonical IDs. Verify strict practice-confirmation gain and nonregressing development. Retained decisions are not claims that every alternative was exhausted. No model execution, no author/reference access.",
+  "parameter_count": 5258,
+  "current_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+  "current_tensor_changes": {
+    "conv1.weight": {
+      "changed_elements": 8,
+      "delta_norm": 0.16767948865890503
+    },
+    "conv2.weight": {
+      "changed_elements": 72,
+      "delta_norm": 0.6879838705062866
+    },
+    "conv2.bias": {
+      "changed_elements": 1,
+      "delta_norm": 0.020151786506175995
+    },
+    "head.weight": {
+      "changed_elements": 250,
+      "delta_norm": 2.301334857940674
+    },
+    "head.bias": {
+      "changed_elements": 10,
+      "delta_norm": 0.7689619064331055
+    }
+  },
+  "initial_to_current": {
+    "practice": {
+      "n": 4000,
+      "initial_correct": 3365,
+      "final_correct": 3379,
+      "rescued": 86,
+      "regressed": 72,
+      "gain_percentage_points": 0.35000000000000003,
+      "conditional_normal_95_interval_percentage_points": [
+        -0.26590192790427203,
+        0.9659019279042721
+      ],
+      "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+    },
+    "screen": {
+      "n": 1000,
+      "initial_correct": 850,
+      "final_correct": 844,
+      "rescued": 18,
+      "regressed": 24,
+      "gain_percentage_points": -0.6,
+      "conditional_normal_95_interval_percentage_points": [
+        -1.8703159948322807,
+        0.6703159948322804
+      ],
+      "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+    },
+    "confirmation": {
+      "n": 3000,
+      "initial_correct": 2515,
+      "final_correct": 2535,
+      "rescued": 68,
+      "regressed": 48,
+      "gain_percentage_points": 0.6666666666666667,
+      "conditional_normal_95_interval_percentage_points": [
+        -0.03670758748975291,
+        1.3700409208230864
+      ],
+      "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+    },
+    "development": {
+      "n": 50000,
+      "initial_correct": 41620,
+      "final_correct": 41947,
+      "rescued": 1084,
+      "regressed": 757,
+      "gain_percentage_points": 0.654,
+      "conditional_normal_95_interval_percentage_points": [
+        0.48590108486610223,
+        0.8220989151338978
+      ],
+      "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+    }
+  },
+  "initial_to_current_bindings": {
+    "practice_initial": {
+      "probe": "i01-baseline",
+      "probe_iteration": 1,
+      "checkpoint_hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+      "diagnostic_hash": "fb28c1aff4f070de2605f1c311922afe66ef1ba47cfedee65d36cdbf71439d64",
+      "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+      "source_hash": "b8b6a5b41bee665ce5e01eaadc21f33611d5267a5c6b223bfb3a4e066eacf558"
+    },
+    "practice_current": {
+      "probe": "i96-channel13-winners-practice",
+      "probe_iteration": 96,
+      "checkpoint_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "diagnostic_hash": "92289538bca5b31980283ff4d50b1e05803a4dda1962e30047cfd78396874662",
+      "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+      "source_hash": "e365fafa3c39453bdd7bfea48f0b6b0035ac6922faf5e938ea37b8068bb2212c"
+    },
+    "development_initial": {
+      "probe": "i02-development-baseline",
+      "probe_iteration": 2,
+      "checkpoint_hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+      "diagnostic_hash": "059ebc6bfd6c5302aa1850ba495e3a3755b95a5accae277a516799ebb8c4e16a",
+      "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+      "source_hash": "cd3c1458a62f98d09749172a12b0a0d188869c44d45cf7ea92c9fb600bcf4c56"
+    },
+    "development_current": {
+      "probe": "i96-channel13-winners-development",
+      "probe_iteration": 96,
+      "checkpoint_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "diagnostic_hash": "85926f718c041300d4c24826e58e8fdbced4b15e9fd28c869a5dd2d36b01a37e",
+      "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+      "source_hash": "e365fafa3c39453bdd7bfea48f0b6b0035ac6922faf5e938ea37b8068bb2212c"
+    }
+  },
+  "records": [
+    {
+      "iteration": 1,
+      "retained": true,
+      "hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456"
+    },
+    {
+      "iteration": 2,
+      "retained": true,
+      "hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456"
+    },
+    {
+      "iteration": 3,
+      "retained": false,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+      "selected": "i03-coat-offset.pt",
+      "confirmation_before": 83.83333333333334,
+      "confirmation_after": 83.96666666666667,
+      "development_before": 83.24000000000001,
+      "development_after": 83.49,
+      "practice_paired": {
+        "n": 4000,
+        "initial_correct": 3365,
+        "final_correct": 3366,
+        "rescued": 38,
+        "regressed": 37,
+        "gain_percentage_points": 0.025,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.3994047945150971,
+          0.44940479451509713
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation_paired": {
+        "n": 3000,
+        "initial_correct": 2515,
+        "final_correct": 2519,
+        "rescued": 32,
+        "regressed": 28,
+        "gain_percentage_points": 0.13333333333333333,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.372798360392151,
+          0.6394650270588176
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development_paired": {
+        "n": 50000,
+        "initial_correct": 41620,
+        "final_correct": 41745,
+        "rescued": 580,
+        "regressed": 455,
+        "gain_percentage_points": 0.25,
+        "conditional_normal_95_interval_percentage_points": [
+          0.12390582886271112,
+          0.3760941711372889
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "bindings": {
+        "practice_before": {
+          "probe": "i01-baseline",
+          "probe_iteration": 1,
+          "checkpoint_hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+          "diagnostic_hash": "fb28c1aff4f070de2605f1c311922afe66ef1ba47cfedee65d36cdbf71439d64",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "b8b6a5b41bee665ce5e01eaadc21f33611d5267a5c6b223bfb3a4e066eacf558"
+        },
+        "practice_after": {
+          "probe": "i03-coat-offset-practice",
+          "probe_iteration": 3,
+          "checkpoint_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+          "diagnostic_hash": "cf90f4210a2992f102b4bbf926c97db9b637654ebfd41cd7e01bc9deb35413ee",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "75782b9be25f64e81269d3ab047fdcecbe98efcc15c4202ccf87afe0e811daa2"
+        },
+        "development_before": {
+          "probe": "i02-development-baseline",
+          "probe_iteration": 2,
+          "checkpoint_hash": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+          "diagnostic_hash": "059ebc6bfd6c5302aa1850ba495e3a3755b95a5accae277a516799ebb8c4e16a",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "cd3c1458a62f98d09749172a12b0a0d188869c44d45cf7ea92c9fb600bcf4c56"
+        },
+        "development_after": {
+          "probe": "i03-coat-offset-development",
+          "probe_iteration": 3,
+          "checkpoint_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+          "diagnostic_hash": "e9d8cd287829768d28b23967d37f4b2078245637cd92af40a484f918916dd663",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "75782b9be25f64e81269d3ab047fdcecbe98efcc15c4202ccf87afe0e811daa2"
+        }
+      }
+    },
+    {
+      "iteration": 4,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 5,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 6,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 7,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 8,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 9,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 10,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 11,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 12,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 13,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 14,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 15,
+      "retained": true,
+      "hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f"
+    },
+    {
+      "iteration": 16,
+      "retained": false,
+      "hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+      "selected": "i16-clothing-offset-control.pt",
+      "confirmation_before": 83.96666666666667,
+      "confirmation_after": 84.16666666666667,
+      "development_before": 83.49,
+      "development_after": 83.726,
+      "practice_paired": {
+        "n": 4000,
+        "initial_correct": 3366,
+        "final_correct": 3374,
+        "rescued": 37,
+        "regressed": 29,
+        "gain_percentage_points": 0.2,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.19807939007213132,
+          0.5980793900721313
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation_paired": {
+        "n": 3000,
+        "initial_correct": 2519,
+        "final_correct": 2525,
+        "rescued": 29,
+        "regressed": 23,
+        "gain_percentage_points": 0.2,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.27114953437207606,
+          0.671149534372076
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development_paired": {
+        "n": 50000,
+        "initial_correct": 41745,
+        "final_correct": 41863,
+        "rescued": 448,
+        "regressed": 330,
+        "gain_percentage_points": 0.23600000000000002,
+        "conditional_normal_95_interval_percentage_points": [
+          0.12667928382366084,
+          0.3453207161763392
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "bindings": {
+        "practice_before": {
+          "probe": "i03-coat-offset-practice",
+          "probe_iteration": 3,
+          "checkpoint_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+          "diagnostic_hash": "cf90f4210a2992f102b4bbf926c97db9b637654ebfd41cd7e01bc9deb35413ee",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "75782b9be25f64e81269d3ab047fdcecbe98efcc15c4202ccf87afe0e811daa2"
+        },
+        "practice_after": {
+          "probe": "i16-clothing-offset-practice",
+          "probe_iteration": 16,
+          "checkpoint_hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+          "diagnostic_hash": "687e56e5e1e54bbf0d88962f25f01c729772fe964e269432271860c06406ff08",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "ad3727c27df80e97dcf4c9cb3a8faca6e00b879fe9e96a9244850d0e025820e3"
+        },
+        "development_before": {
+          "probe": "i03-coat-offset-development",
+          "probe_iteration": 3,
+          "checkpoint_hash": "97594a68a93548d130106fd4663e45a8fabd315afba26f5ae2b973bf8c81477f",
+          "diagnostic_hash": "e9d8cd287829768d28b23967d37f4b2078245637cd92af40a484f918916dd663",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "75782b9be25f64e81269d3ab047fdcecbe98efcc15c4202ccf87afe0e811daa2"
+        },
+        "development_after": {
+          "probe": "i16-clothing-offset-development",
+          "probe_iteration": 16,
+          "checkpoint_hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+          "diagnostic_hash": "b5260e76cd790558ba6a4428fd51fcf7f171de865c981e2db48e2d7e72f981a3",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "ad3727c27df80e97dcf4c9cb3a8faca6e00b879fe9e96a9244850d0e025820e3"
+        }
+      }
+    },
+    {
+      "iteration": 17,
+      "retained": false,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+      "selected": "i17-footwear-offset-control.pt",
+      "confirmation_before": 84.16666666666667,
+      "confirmation_after": 84.33333333333334,
+      "development_before": 83.726,
+      "development_after": 83.852,
+      "practice_paired": {
+        "n": 4000,
+        "initial_correct": 3374,
+        "final_correct": 3378,
+        "rescued": 11,
+        "regressed": 7,
+        "gain_percentage_points": 0.1,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.10789228172349269,
+          0.3078922817234927
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation_paired": {
+        "n": 3000,
+        "initial_correct": 2525,
+        "final_correct": 2530,
+        "rescued": 8,
+        "regressed": 3,
+        "gain_percentage_points": 0.16666666666666669,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.049973502368221685,
+          0.383306835701555
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development_paired": {
+        "n": 50000,
+        "initial_correct": 41863,
+        "final_correct": 41926,
+        "rescued": 122,
+        "regressed": 59,
+        "gain_percentage_points": 0.126,
+        "conditional_normal_95_interval_percentage_points": [
+          0.07327283225648883,
+          0.1787271677435112
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "bindings": {
+        "practice_before": {
+          "probe": "i16-clothing-offset-practice",
+          "probe_iteration": 16,
+          "checkpoint_hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+          "diagnostic_hash": "687e56e5e1e54bbf0d88962f25f01c729772fe964e269432271860c06406ff08",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "ad3727c27df80e97dcf4c9cb3a8faca6e00b879fe9e96a9244850d0e025820e3"
+        },
+        "practice_after": {
+          "probe": "i17-footwear-offset-practice",
+          "probe_iteration": 17,
+          "checkpoint_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+          "diagnostic_hash": "f14ba10d22c6769d6c677c0a20ffb39ae5704283737fe1cdefddfabbb3fa3418",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "33e82a43ac573780af267235fcb4b5e0d235a66925e4a844174184827a8e1e4b"
+        },
+        "development_before": {
+          "probe": "i16-clothing-offset-development",
+          "probe_iteration": 16,
+          "checkpoint_hash": "f98e78903c1784c0c4c1769e80cc561a5f4fe2459a978787c51ae303ab00b528",
+          "diagnostic_hash": "b5260e76cd790558ba6a4428fd51fcf7f171de865c981e2db48e2d7e72f981a3",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "ad3727c27df80e97dcf4c9cb3a8faca6e00b879fe9e96a9244850d0e025820e3"
+        },
+        "development_after": {
+          "probe": "i17-footwear-offset-development",
+          "probe_iteration": 17,
+          "checkpoint_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+          "diagnostic_hash": "3bc275434a5cc9180954da44be2402f4059f3fdce15e5f88a0c38840187e3395",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "33e82a43ac573780af267235fcb4b5e0d235a66925e4a844174184827a8e1e4b"
+        }
+      }
+    },
+    {
+      "iteration": 18,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 19,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 20,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 21,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 22,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 23,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 24,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 25,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 26,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 27,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 28,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 29,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 30,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 31,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 32,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 33,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 34,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 35,
+      "retained": true,
+      "hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90"
+    },
+    {
+      "iteration": 36,
+      "retained": false,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+      "selected": "i36-pocket-top-readout.pt",
+      "confirmation_before": 84.33333333333334,
+      "confirmation_after": 84.36666666666667,
+      "development_before": 83.852,
+      "development_after": 83.86,
+      "practice_paired": {
+        "n": 4000,
+        "initial_correct": 3378,
+        "final_correct": 3378,
+        "rescued": 2,
+        "regressed": 2,
+        "gain_percentage_points": 0.0,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.09801225229735362,
+          0.09801225229735362
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation_paired": {
+        "n": 3000,
+        "initial_correct": 2530,
+        "final_correct": 2531,
+        "rescued": 2,
+        "regressed": 1,
+        "gain_percentage_points": 0.03333333333333333,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.0798398963273177,
+          0.14650656299398435
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development_paired": {
+        "n": 50000,
+        "initial_correct": 41926,
+        "final_correct": 41930,
+        "rescued": 13,
+        "regressed": 9,
+        "gain_percentage_points": 0.008,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.010386479924250866,
+          0.026386479924250864
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "bindings": {
+        "practice_before": {
+          "probe": "i17-footwear-offset-practice",
+          "probe_iteration": 17,
+          "checkpoint_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+          "diagnostic_hash": "f14ba10d22c6769d6c677c0a20ffb39ae5704283737fe1cdefddfabbb3fa3418",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "33e82a43ac573780af267235fcb4b5e0d235a66925e4a844174184827a8e1e4b"
+        },
+        "practice_after": {
+          "probe": "i36-pocket-top-practice",
+          "probe_iteration": 36,
+          "checkpoint_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+          "diagnostic_hash": "27179c5148af915a82bc250c0211c14b3c65e8c980b30a5c5ca5b1b716d12dc4",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "ee236b01b9ef70233e0044f7e7454e0c865248074063087eabcf401ff2ab17fd"
+        },
+        "development_before": {
+          "probe": "i17-footwear-offset-development",
+          "probe_iteration": 17,
+          "checkpoint_hash": "9216f4d0c8aef424fe3bf0011414ba25ec5c085f9921893fbfbced0e09cccf90",
+          "diagnostic_hash": "3bc275434a5cc9180954da44be2402f4059f3fdce15e5f88a0c38840187e3395",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "33e82a43ac573780af267235fcb4b5e0d235a66925e4a844174184827a8e1e4b"
+        },
+        "development_after": {
+          "probe": "i36-pocket-top-development",
+          "probe_iteration": 36,
+          "checkpoint_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+          "diagnostic_hash": "dfabe3d0cc4a1db78af16aadd8982e5a53a258605fcb44297ce71117efcb20d4",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "ee236b01b9ef70233e0044f7e7454e0c865248074063087eabcf401ff2ab17fd"
+        }
+      }
+    },
+    {
+      "iteration": 37,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 38,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 39,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 40,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 41,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 42,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 43,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 44,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 45,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 46,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 47,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 48,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 49,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 50,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 51,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 52,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 53,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 54,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 55,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 56,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 57,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 58,
+      "retained": true,
+      "hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35"
+    },
+    {
+      "iteration": 59,
+      "retained": false,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+      "selected": "i59-mean-preserving-diagonal-parity.pt",
+      "confirmation_before": 84.36666666666667,
+      "confirmation_after": 84.43333333333334,
+      "development_before": 83.86,
+      "development_after": 83.882,
+      "practice_paired": {
+        "n": 4000,
+        "initial_correct": 3378,
+        "final_correct": 3376,
+        "rescued": 15,
+        "regressed": 17,
+        "gain_percentage_points": -0.05,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.3272161813509462,
+          0.2272161813509462
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation_paired": {
+        "n": 3000,
+        "initial_correct": 2531,
+        "final_correct": 2533,
+        "rescued": 13,
+        "regressed": 11,
+        "gain_percentage_points": 0.06666666666666667,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.2534444584938905,
+          0.3867777918272238
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development_paired": {
+        "n": 50000,
+        "initial_correct": 41930,
+        "final_correct": 41941,
+        "rescued": 212,
+        "regressed": 201,
+        "gain_percentage_points": 0.022000000000000002,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.05766437686677045,
+          0.10166437686677046
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "bindings": {
+        "practice_before": {
+          "probe": "i36-pocket-top-practice",
+          "probe_iteration": 36,
+          "checkpoint_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+          "diagnostic_hash": "27179c5148af915a82bc250c0211c14b3c65e8c980b30a5c5ca5b1b716d12dc4",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "ee236b01b9ef70233e0044f7e7454e0c865248074063087eabcf401ff2ab17fd"
+        },
+        "practice_after": {
+          "probe": "i59-centered-parity-practice",
+          "probe_iteration": 59,
+          "checkpoint_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+          "diagnostic_hash": "996333dd126fdd6f65c3d9866ae1f749cdeeae8bbc86eed06b358f279a344762",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "948d331b03547b32a918b8be2e9570db9a008fbb13facd86550d552eb5531d97"
+        },
+        "development_before": {
+          "probe": "i50-pocket-footwear-development",
+          "probe_iteration": 50,
+          "checkpoint_hash": "235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35",
+          "diagnostic_hash": "d88b939d5e49cd968eab09b79e5a73ef79d165d5a785e32e13dfa7218f98d4a3",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "b0426b8ead408116c585567f21890891d538f6e7d6517ed28dd6b3deee7361c1"
+        },
+        "development_after": {
+          "probe": "i59-centered-parity-development",
+          "probe_iteration": 59,
+          "checkpoint_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+          "diagnostic_hash": "83c7c1a400e43b79bef0e5aa08a52efad46bda99365ec9cfc477c2c49e31606d",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "948d331b03547b32a918b8be2e9570db9a008fbb13facd86550d552eb5531d97"
+        }
+      }
+    },
+    {
+      "iteration": 60,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 61,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 62,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 63,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 64,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 65,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 66,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 67,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 68,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 69,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 70,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 71,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 72,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 73,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 74,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 75,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 76,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 77,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 78,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 79,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 80,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 81,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 82,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 83,
+      "retained": true,
+      "hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa"
+    },
+    {
+      "iteration": 84,
+      "retained": false,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+      "selected": "i84-centered-forefoot-pocket-readout.pt",
+      "confirmation_before": 84.43333333333334,
+      "confirmation_after": 84.5,
+      "development_before": 83.882,
+      "development_after": 83.894,
+      "practice_paired": {
+        "n": 4000,
+        "initial_correct": 3376,
+        "final_correct": 3379,
+        "rescued": 3,
+        "regressed": 0,
+        "gain_percentage_points": 0.075,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.009849263988557079,
+          0.15984926398855706
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation_paired": {
+        "n": 3000,
+        "initial_correct": 2533,
+        "final_correct": 2535,
+        "rescued": 2,
+        "regressed": 0,
+        "gain_percentage_points": 0.06666666666666667,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.02571321377490872,
+          0.15904654710824206
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development_paired": {
+        "n": 50000,
+        "initial_correct": 41941,
+        "final_correct": 41947,
+        "rescued": 16,
+        "regressed": 10,
+        "gain_percentage_points": 0.012,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.00798807961407331,
+          0.031988079614073316
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "bindings": {
+        "practice_before": {
+          "probe": "i59-centered-parity-practice",
+          "probe_iteration": 59,
+          "checkpoint_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+          "diagnostic_hash": "996333dd126fdd6f65c3d9866ae1f749cdeeae8bbc86eed06b358f279a344762",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "948d331b03547b32a918b8be2e9570db9a008fbb13facd86550d552eb5531d97"
+        },
+        "practice_after": {
+          "probe": "i84-centered-forefoot-practice",
+          "probe_iteration": 84,
+          "checkpoint_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+          "diagnostic_hash": "19ff93c575f961fe70b836cc6f30a511c5b05a4ff8ea0a080cc84db0d2793f03",
+          "data_hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+          "source_hash": "dee2fe0321c5a1d14c486795f9474e42ab3a60c02eb8b467596228703add95ab"
+        },
+        "development_before": {
+          "probe": "i59-centered-parity-development",
+          "probe_iteration": 59,
+          "checkpoint_hash": "28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa",
+          "diagnostic_hash": "83c7c1a400e43b79bef0e5aa08a52efad46bda99365ec9cfc477c2c49e31606d",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "948d331b03547b32a918b8be2e9570db9a008fbb13facd86550d552eb5531d97"
+        },
+        "development_after": {
+          "probe": "i84-centered-forefoot-development",
+          "probe_iteration": 84,
+          "checkpoint_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+          "diagnostic_hash": "619c411e700504651b209077ad2fe40568c2a552cd43d2407ace1364723c09d1",
+          "data_hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+          "source_hash": "dee2fe0321c5a1d14c486795f9474e42ab3a60c02eb8b467596228703add95ab"
+        }
+      }
+    },
+    {
+      "iteration": 85,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 86,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 87,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 88,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 89,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 90,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 91,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 92,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 93,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 94,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 95,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 96,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 97,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 98,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    },
+    {
+      "iteration": 99,
+      "retained": true,
+      "hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e"
+    }
+  ]
+}

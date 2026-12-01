@@ -1,0 +1,4 @@
+{"iteration": 24, "base": "iter-23.pt", "used": 0}
+{"probe": "i24-current-consolidation-development", "accuracy": 83.79, "ce": 0.45962, "used": 98, "class_accuracy": [80.2, 96.2, 74.5, 87.5, 73.7, 92.2, 52.0, 91.1, 95.3, 95.2], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 127, 'regressed': 158, 'gain': -0.06199999898672104}
+{"saved": "iter-24.pt", "selected": "iter-23.pt", "batches": 98, "interpretation": "Confirm the consolidation-only branch under the current offsets, using its already logged practice observations. Confirmation 84.3333 -> 84.3667; development 83.8520 -> 83.7900. The fine texture detector still responds to logos and zigzags, so no redundant texture readout was tested."}

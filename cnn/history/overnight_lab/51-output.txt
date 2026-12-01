@@ -1,0 +1,7 @@
+{"iteration": 51, "base": "iter-50.pt", "used": 0}
+{"probe": "i51-monotone-brightness-practice", "accuracy": 84.525, "ce": 0.44603, "used": 8, "class_accuracy": [79.0, 96.2, 73.0, 87.0, 75.5, 94.0, 54.8, 92.5, 97.2, 96.0], "confirm_accuracy": 84.367}
+PRACTICE_PAIRED {'rescued': 4, 'regressed': 1, 'gain': 0.07500000298023224}
+BRIGHTNESS_FILTER_CHANGE {"old_dc": 2.4823997020721436, "new_dc": 2.4823999404907227, "old_min": -0.08195426315069199, "new_min": 0.0, "a3_mean_change": -0.001467857975512743, "a3_rms_change": 0.016122950240969658, "other_first_channels_max_change": 0.0}
+{"probe": "i51-monotone-brightness-development", "accuracy": 83.858, "ce": 0.45818, "used": 106, "class_accuracy": [80.6, 96.2, 74.8, 87.2, 73.2, 92.7, 52.3, 91.1, 95.3, 95.2], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 46, 'regressed': 47, 'gain': -0.001999999862164259}
+{"saved": "iter-51.pt", "selected": "iter-50.pt", "batches": 106, "interpretation": "Nonnegative projection of one brightness-like first-layer filter with preserved DC gain. Confirmation 84.3667 -> 84.3667; development 83.8600 -> 83.8580. No activation cache from the old first layer was used for model execution."}

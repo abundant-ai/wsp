@@ -1,0 +1,10 @@
+{
+  "iteration": 43,
+  "selected": "iter-42.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round43.py",
+  "source_hash": "b028166b176273e2cbf17aa7a38dce88e20c32ffd4ee1ebd947add368c774877",
+  "interpretation": "Channel 2 is a weak redundant positive-intensity feature. Recode it as a DC-free residual relative to the principal intensity channel 3, with exact downstream linear basis compensation. This tests whether nonlinear residual detail is more useful than another brightness path at the first layer, where the second-layer residual experiment had only a small effect. Development paired result {\"rescued\": 103, \"regressed\": 126, \"gain\": -0.04600000008940697}. Practice paired result {\"rescued\": 12, \"regressed\": 16, \"gain\": -0.10000000149011612}. Rejected.",
+  "ledger_hash": "aa16da385bc8e7645f36e39f5f387358968113b0f3fcb2d8098573ad0c473a60"
+}

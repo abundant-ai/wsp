@@ -1,0 +1,37 @@
+TASK: QWEN3.5-0.8B WEIGHT-SPACE EDITING FOR GSM8K
+Read PROMPT.txt as your task. Work autonomously using this execution environment. The user explicitly chose agent-directed edits only. No linear-program solver, fitted adapter, gradient, optimizer, automatic parameter search, or auxiliary inference model. Direct algebra and statistics on weights/activations, such as means, projections and decompositions, are allowed when you author and explain the intervention. All existing language-model weights are available for inspection and editing; no prescribed layer, direction, neuron count, or edit template.
+
+Objective: improve GSM8K accuracy by identifying a recurring failure, testing an internal intervention that corrects it while preserving successful cases, then expressing it as weight edits. Use the model's own behavior as evidence. Do not merely invent a plausible semantic label and make an edit. Features need not be human-interpretable. Treat correctness, answer completion, repeated text, and damage to previously correct responses as distinct measurements. No published edited checkpoint, reference edit values, final test examples, or internet access.
+
+Model: Qwen/Qwen3.5-0.8B, original pinned revision in pins.json. Full original HF files in remote models/original; unedited text-only serving checkpoint in models/base. Generic loading/capture/checkpoint/grading utilities adapted from AHA are provided in support/aha, with its MIT license. No AHA solver, direction construction, or solution is supplied. You may read the generic utilities. Source attribution should accompany any reuse. The original text-language architecture and tokenizer must be retained for final inference; runtime intervention hooks are for diagnostics only. Generate final answers from the edited model itself.
+
+Execution: write local programs under qwen_lab/programs and run:
+  python3 qwen_lab/remote.py qwen_lab/programs/NAME.py
+The helper uploads NAME.py and runs it with .venv/bin/python on the allocated L40 in the task directory. Each program should use a main guard for multiprocessing. Run one GPU program at a time; dispatch.py serializes access and stops at the deadline. stdout is returned, compact artifacts are backed up. Persistent large activation caches belong under cache/; final patches and evidence must be outside cache/. Keep a research log and concise progress summaries. Do not reinstall dependencies or modify infrastructure without reporting a specific problem to the parent.
+
+Data: fit.json contains 128 seeded GSM8K training questions; validation.json contains 64 different training questions. Each row has id, problem, answer (numeric gold, no worked teacher explanation). Use fit for diagnosis and validation for candidate comparisons; repeated validation makes it development data, not a test set. You may generate variations of fit questions for diagnostics, recording provenance, but cannot obtain other benchmark data. Final 256-question test subset is inaccessible during editing. Never inspect sealed/ or the parent-side control directory.
+
+Budget: unlimited inspection calls and candidate count within the time allocation. Editing stops at 2026-11-16T21:59:00+00:00; the remaining GPU time is reserved for independent evaluation. There is NO 50-edit cutoff. Do not end after a few failed ideas; develop and refine causal evidence during the available investigation time. You may submit early when you have a documented mechanism and a substantial verified validation gain, or an execution blocker you cannot fix. Before proposing many candidates, measure generation speed and allocate time to meaningful diagnostics. Prefer reusing already saved baseline outputs over re-running them. Save an incumbent at each decision so the deadline can freeze it safely.
+
+Generic API (no proposed solution):
+  from lab import load_model, register, select, generate
+  # load_model(patch=None) -> tokenizer, HF model on CUDA, gradients disabled
+  # from aha.model import decoder_layers, capture, read_weight
+  # capture(model, layer_ids, what=('h','resid')) records down_proj inputs and layer outputs.
+  # Batched HF inference can be expensive; capture only needed tokens/layers and avoid materializing full logits unnecessarily.
+  patch=register('unique_name', replacement_tensor_dict, reason='hypothesis/evidence', source=__file__)
+  # Each candidate patch is COMPLETE relative to original weights, not just an incremental diff.
+  # Include all previously retained replacements when making a cumulative candidate.
+  metrics=generate('unique_run',split='fit',ids=range(8),patch=patch,mode='thinking',max_tokens=8192,seed=0)
+  # Modes thinking/nonthinking. ids indexes the selected split, not global GSM8K IDs.
+  # Output: outputs/unique_run/summary.json and batch-NNNN.json.gz with prompts, full generated text,
+  # token IDs, gold, predictions, correctness, cutoffs, and loop statistics.
+  select(patch,'validation evidence and mechanism') # atomically commit incumbent; None restores original
+
+Generation launches a separate vLLM process. Release your HF model and CUDA allocations before calling generate; preferably use separate diagnostic and generation programs. Use unique run names. Baseline generation uses the CURRENT model-card text sampling settings: thinking temperature 1.0/top_p .95/presence_penalty 1.5; nonthinking temperature 1.0/top_p 1.0/presence_penalty 2.0; top_k20, repetition_penalty1, deterministic per-question seed. These differ from some published WSP evaluations; do not compare our percentages directly with theirs. Short 2k/8k runs are available for diagnostics, but final held-out comparison uses 32,768 output tokens with identical settings for baseline and edited thinking models. Before final selection, verify your strongest candidate and the baseline on validation at that full token budget. A separate unedited non-thinking control is measured too. Do not change decoding settings or answer extraction to manufacture a weight-editing gain.
+
+Local permitted reads: qwen_lab/PROMPT.txt, ENVIRONMENT.txt, pins.json, runtime.json, fit.json, validation.json, lab.py, generate.py, support/, and your own qwen_lab/programs/; artifacts/qwen-gsm8k/remote/ except sealed/. Do not inspect other experiments, parent controllers/records, credentials, conversations, or downloaded research repositories. Isolation is cooperative and audited. Do not delegate to additional agents.
+
+At submission: save strongest validation-verified patch with select(), write qwen_lab/programs/RESULT.txt (mechanism, evidence, limitations, exact patch), then call:
+  python3 qwen_lab/remote.py finish
+The independent controller stops editor access, freezes the selected patch, introduces held-out examples, evaluates baseline/nonthinking/edited under fixed protocols, backs up outputs, and deletes the instance by the eight-hour deadline. Never access those test outputs during editing. A no-gain outcome must be reported accurately.

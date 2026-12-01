@@ -1,0 +1,10 @@
+{
+  "iteration": 16,
+  "selected": "iter-15.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round16.py",
+  "source_hash": "81cac2d3db0846e139e4d596c367f129279cf2629d793cc3c2e59cdbdb8d0a33",
+  "interpretation": "Different classifier row lengths can create unequal effective margins. Partially equalize class-centered readout norms using the square root of the weight-only norm ratio; exclude the hand-authored seam from norm estimation and transform biases consistently. This tests angular evidence versus norm-driven class preference without fitting any data. Development paired result {\"rescued\": 745, \"regressed\": 858, \"gain\": -0.22599999606609344}. Practice paired result {\"rescued\": 52, \"regressed\": 73, \"gain\": -0.5249999761581421}. Rejected.",
+  "ledger_hash": "4a2c887b5a1ab4e0e3dbf83aefabb3f30511c288fede66acb3831c7800cf09c7"
+}

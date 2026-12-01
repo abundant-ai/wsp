@@ -1,0 +1,32 @@
+Publication checks, 2026-12-01
+
+Passed:
+- Recomputed all final language-model counts from full recorded text/token batches.
+- Verified original/edit prompt and ID alignment, token lengths, all53 Qwen GSM
+  rescues originally cut off, and all final Gemma no-op token sequences identical.
+- Re-ran saved CNN checkpoints on all5,000 reserved holdout and10,000 official
+  examples on CPU: all eight headline counts match the archive exactly.
+- Replayed accepted fresh-agent CNN formulas: max weight difference3.8743e-7
+  under local Torch2.15 CPU, with SVD/library differences. Not bit-exact.
+- Nine CNN contract tests and four car edit-parser tests passed.
+- Both car agent replies reconstruct archived checkpoints bit-exact.
+- Car motor-output formula matches all1,000 synthetic checks exactly, with
+  all inputs except position/velocity irrelevant to those motor outputs.
+- CPU simulator smoke: original0/8 successes, neutral8/8, mean78 steps for neutral.
+  This smoke is additional publication validation, not a repeat of1,024 episodes.
+- Gym fixed-edit recipe matches the complete archived tensor hash.
+- Qwen GSM recipe matches the complete archived tensor hash using the official
+  pinned matrix and original recorded normalization scalar.
+- Gemma formula reproduces both edited rows exactly from authorized original rows.
+- All exported Python source files compile.
+
+Scope:
+No new agent discovery run or full language-model GPU evaluation was performed.
+Recorded CUDA version/batching/decoding details remain necessary for comparison.
+Historical program files may require omitted activation caches and lab harnesses;
+portable entry points are documented in each README.
+
+Publication excludes credentials, private provider/SSH records, base language-model
+checkpoints and large activation caches. Content-pattern checks covered exported
+text and decompressed response batches; this is not a guarantee about all possible
+sensitive strings. File checksums preserve the curated export's byte identities.

@@ -1,0 +1,986 @@
+{
+  "11:5521": {
+    "positive_readout": [
+      {
+        "token": " COVID",
+        "score": 0.04539027810096741
+      },
+      {
+        "token": " Covid",
+        "score": 0.04415403679013252
+      },
+      {
+        "token": " pandemia",
+        "score": 0.043057166039943695
+      },
+      {
+        "token": " covid",
+        "score": 0.04281316325068474
+      },
+      {
+        "token": "Covid",
+        "score": 0.04203648865222931
+      },
+      {
+        "token": " pandemi",
+        "score": 0.04172704368829727
+      },
+      {
+        "token": " TikTok",
+        "score": 0.04093439131975174
+      },
+      {
+        "token": "covid",
+        "score": 0.04050559550523758
+      },
+      {
+        "token": " \ucf54\ub85c\ub098",
+        "score": 0.039943043142557144
+      },
+      {
+        "token": " Brexit",
+        "score": 0.039486609399318695
+      },
+      {
+        "token": " \ud83d\udc47",
+        "score": 0.039017580449581146
+      },
+      {
+        "token": "\ud83e\udd32",
+        "score": 0.03872073441743851
+      },
+      {
+        "token": "COVID",
+        "score": 0.03848467394709587
+      },
+      {
+        "token": " microbiome",
+        "score": 0.038384851068258286
+      },
+      {
+        "token": "\u200b\u200b\u200b\u200b",
+        "score": 0.0381169393658638
+      },
+      {
+        "token": " Uygh",
+        "score": 0.03748698532581329
+      }
+    ],
+    "negative_readout": [
+      {
+        "token": "'^",
+        "score": -0.03271084651350975
+      },
+      {
+        "token": " '*",
+        "score": -0.026706770062446594
+      },
+      {
+        "token": "'*",
+        "score": -0.025834407657384872
+      },
+      {
+        "token": " '^",
+        "score": -0.025348272174596786
+      },
+      {
+        "token": "^[",
+        "score": -0.02505447342991829
+      },
+      {
+        "token": " *",
+        "score": -0.024144358932971954
+      },
+      {
+        "token": "Jl",
+        "score": -0.02388228103518486
+      },
+      {
+        "token": ",'",
+        "score": -0.02386557310819626
+      },
+      {
+        "token": "^",
+        "score": -0.023403450846672058
+      },
+      {
+        "token": " \u09ac\u09c1\u099d\u09bf\u09a4\u09c7",
+        "score": -0.022552767768502235
+      },
+      {
+        "token": "*",
+        "score": -0.022445842623710632
+      },
+      {
+        "token": "'&",
+        "score": -0.022051114588975906
+      },
+      {
+        "token": "\u03b0",
+        "score": -0.022000817582011223
+      },
+      {
+        "token": "<!",
+        "score": -0.021971771493554115
+      },
+      {
+        "token": " ^",
+        "score": -0.021400734782218933
+      },
+      {
+        "token": " '&",
+        "score": -0.02132156305015087
+      }
+    ],
+    "activations": [
+      {
+        "id": "gsm8k_train_162",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.388671875,
+        "at": "?",
+        "context": " price of $3 each. How much did Daniel spend on all the games in his collection?\nReason step by"
+      },
+      {
+        "id": "gsm8k_train_5015",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.3671875,
+        "at": "?",
+        "context": " Jack now cycle back to the store together, how many miles in total have they cycled today?\nReason step by"
+      },
+      {
+        "id": "gsm8k_train_5058",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.359375,
+        "at": " altogether",
+        "context": " the number of trees planted by the 5th graders. How many trees did they plant altogether?\nReason step"
+      },
+      {
+        "id": "gsm8k_train_5362",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.353515625,
+        "at": " all",
+        "context": " Norwich. If Euston had 130 carriages, how many carriages are there in all?\nReason step"
+      },
+      {
+        "id": "gsm8k_train_162",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.34765625,
+        "at": " cost",
+        "context": " is $133 \\times 7 = 931$.\nThe total cost of the games with"
+      },
+      {
+        "id": "gsm8k_train_4454",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.33984375,
+        "at": " =",
+        "context": " = l_1 \\times w_1 = 30 \\times 12 = 360"
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_13",
+        "task": "basic_arithmetic",
+        "correct": true,
+        "activation": 0.337890625,
+        "at": " -",
+        "context": " to right:\n   -3 + -5 = -8\n   -8 + -1 = -9"
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_29",
+        "task": "basic_arithmetic",
+        "correct": true,
+        "activation": 0.326171875,
+        "at": " -",
+        "context": "model\n1.  -3 * -2 = 6\n2.  2 - 6 = -"
+      },
+      {
+        "id": "fit_color_cube_rotation_easy_30",
+        "task": "color_cube_rotation",
+        "correct": false,
+        "activation": 0.322265625,
+        "at": "Rotation",
+        "context": " side which was before at the back is now at the top.\n3.  **Rotation to bring the left"
+      },
+      {
+        "id": "gsm8k_train_5058",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.3125,
+        "at": "?",
+        "context": " number of trees planted by the 5th graders. How many trees did they plant altogether?\nReason step by"
+      },
+      {
+        "id": "gsm8k_train_2104",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.3125,
+        "at": " ",
+        "context": "ating:** He grates cheese for 5 minutes per omelet. He needs to make 5 omelets,"
+      },
+      {
+        "id": "gsm8k_train_5107",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.306640625,
+        "at": "2",
+        "context": "12:\n$x = \\frac{1500}{0.12}$\n$x"
+      },
+      {
+        "id": "gsm8k_train_5015",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.302734375,
+        "at": " total",
+        "context": " miles.\nThen he cycles to Peter, which is 50 miles.\nThe total distance cycled is $"
+      },
+      {
+        "id": "gsm8k_train_5362",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.298828125,
+        "at": "?",
+        "context": ". If Euston had 130 carriages, how many carriages are there in all?\nReason step by"
+      },
+      {
+        "id": "gsm8k_train_4454",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.29296875,
+        "at": " =",
+        "context": " = l_2 \\times w_2 = 20 \\times 12 = 240"
+      },
+      {
+        "id": "gsm8k_train_2104",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.29296875,
+        "at": "?",
+        "context": " of five omelets, how long will he spend preparing for and cooking the five omelets?\nReason step by"
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_23",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 0.283203125,
+        "at": " -",
+        "context": "<bos><start_of_turn>user\nCalculate -( -( -3 - -6 ) ) +"
+      },
+      {
+        "id": "gsm8k_train_1023",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.28125,
+        "at": "?",
+        "context": ", and 2 bricks deep.  How many bricks does Cooper need to complete his fence?\nReason step by"
+      },
+      {
+        "id": "gsm8k_train_263",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.27734375,
+        "at": " total",
+        "context": " * 5 apples/tree = 60 apples.\n3. **Calculate the total earnings:** 6"
+      },
+      {
+        "id": "gsm8k_train_3718",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.2734375,
+        "at": " park",
+        "context": ".<end_of_turn>\n<start_of_turn>model\nLet $C$ be the initial cost to open the amusement park. We are given"
+      },
+      {
+        "id": "gsm8k_train_5388",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 0.26953125,
+        "at": "5",
+        "context": "$50 = 20 + 25 + S_l$\n$50 = 4"
+      },
+      {
+        "id": "fit_color_cube_rotation_easy_15",
+        "task": "color_cube_rotation",
+        "correct": false,
+        "activation": 0.265625,
+        "at": "Rotation",
+        "context": " left side is now the top. The other sides remain unchanged.\n\n3.  **Rotation to bring the bottom"
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_8",
+        "task": "basic_arithmetic",
+        "correct": true,
+        "activation": 0.263671875,
+        "at": " *",
+        "context": " for cube rotation give only the color.<end_of_turn>\n<start_of_turn>model\n1.  -8 * -1 = "
+      },
+      {
+        "id": "gsm8k_train_7367",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 0.26171875,
+        "at": " spider",
+        "context": " the problem step-by-step:\n\n1. **Find the breeding interval:** The spider plant produces 2"
+      }
+    ]
+  },
+  "18:6413": {
+    "positive_readout": [
+      {
+        "token": "\u0938\u094d\u0924",
+        "score": 0.01982659101486206
+      },
+      {
+        "token": "\u0d31\u0d3e",
+        "score": 0.019699856638908386
+      },
+      {
+        "token": " total",
+        "score": 0.01902429759502411
+      },
+      {
+        "token": "\u00e1z",
+        "score": 0.01842430792748928
+      },
+      {
+        "token": "\u00e1s",
+        "score": 0.018270399421453476
+      },
+      {
+        "token": " modal",
+        "score": 0.018046434968709946
+      },
+      {
+        "token": "\u03ac\u03bb",
+        "score": 0.017821552231907845
+      },
+      {
+        "token": " bye",
+        "score": 0.017663544043898582
+      },
+      {
+        "token": "Modal",
+        "score": 0.017639942467212677
+      },
+      {
+        "token": " \u09aa\u09c1\u0981",
+        "score": 0.01757758855819702
+      },
+      {
+        "token": "\u0103m",
+        "score": 0.017568744719028473
+      },
+      {
+        "token": " \uac70\uc9c0",
+        "score": 0.01755153015255928
+      },
+      {
+        "token": " b\u1eadt",
+        "score": 0.017376475036144257
+      },
+      {
+        "token": "\u05d6",
+        "score": 0.017293762415647507
+      },
+      {
+        "token": "arc",
+        "score": 0.017227474600076675
+      },
+      {
+        "token": "\u10db\u10d3",
+        "score": 0.017162127420306206
+      }
+    ],
+    "negative_readout": [
+      {
+        "token": "SpriteCollision",
+        "score": -0.029023759067058563
+      },
+      {
+        "token": " vattabbam",
+        "score": -0.028312429785728455
+      },
+      {
+        "token": "\u0cbe\u0c97\u0cbf\u0ca4\u0ccd\u0ca4\u0cc1",
+        "score": -0.028218630701303482
+      },
+      {
+        "token": " \u0938\u0942\u0924\u094d\u0930\u0915\u0943\u092e\u093f",
+        "score": -0.027708088979125023
+      },
+      {
+        "token": " \u0924\u0942\u0924\u0915",
+        "score": -0.027383117005228996
+      },
+      {
+        "token": " hotiti",
+        "score": -0.027274679392576218
+      },
+      {
+        "token": " pavattati",
+        "score": -0.027073748409748077
+      },
+      {
+        "token": " dissanti",
+        "score": -0.027035634964704514
+      },
+      {
+        "token": "RatingDiff",
+        "score": -0.026820383965969086
+      },
+      {
+        "token": "<unused1039>",
+        "score": -0.02680431678891182
+      },
+      {
+        "token": "<unused1019>",
+        "score": -0.026724915951490402
+      },
+      {
+        "token": " vakkh",
+        "score": -0.02621104195713997
+      },
+      {
+        "token": " \u0baa\u0bbe\u0bb0\u0ba9\u0bcd\u0bb9\u0bc0",
+        "score": -0.026192927733063698
+      },
+      {
+        "token": " kahelaro",
+        "score": -0.02615179494023323
+      },
+      {
+        "token": "assaytype",
+        "score": -0.026107029989361763
+      },
+      {
+        "token": "\u0d3e\u0d30\u0d4b\u0d17\u0d4d\u0d2f\u0d15\u0d47\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d02",
+        "score": -0.026091884821653366
+      }
+    ],
+    "activations": [
+      {
+        "id": "fit_basic_arithmetic_easy_26",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 6.53125,
+        "at": " ",
+        "context": " -18 + 4634 = 4616\nFINAL: 4616"
+      },
+      {
+        "id": "gsm8k_train_5149",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 6.28125,
+        "at": " $",
+        "context": " - 30 = 64$.\nThe number of angelfish remaining is $76 - "
+      },
+      {
+        "id": "gsm8k_train_5149",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 6.0,
+        "at": " ",
+        "context": "4 = 34$.\n\nThe total number of fish remaining is $64 + 28 + "
+      },
+      {
+        "id": "gsm8k_train_2881",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.90625,
+        "at": " ",
+        "context": " pond, so $F = 50$.\nWe are also given that there were 3 times as many"
+      },
+      {
+        "id": "gsm8k_train_162",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.75,
+        "at": "2",
+        "context": "133$.\nThe number of games with a price of $3 each is $266 - "
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_26",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 5.6875,
+        "at": "4",
+        "context": "18 + 4634 = 4616\nFINAL: 4616"
+      },
+      {
+        "id": "gsm8k_train_5743",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.5,
+        "at": "1",
+        "context": "5$.\nTherefore, the new plan costs $195.\n\nFINAL: 195"
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_10",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 5.46875,
+        "at": "8",
+        "context": " give only the color.<end_of_turn>\n<start_of_turn>model\n1. Calculate -62 + -89: -6"
+      },
+      {
+        "id": "gsm8k_train_1423",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.46875,
+        "at": "(",
+        "context": " the number of countries Zack traveled to:\n$Z = 2P = 2(9) = "
+      },
+      {
+        "id": "gsm8k_train_2104",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 5.46875,
+        "at": " ",
+        "context": "lets = 25 minutes.\n\n4. **Assembly and Cooking Time:** He spends 1 minute assembling and"
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_10",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 5.4375,
+        "at": " *",
+        "context": "1\n3. Multiply the result by 26: -12231 * 26 ="
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_21",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 5.34375,
+        "at": " -",
+        "context": " result by -5: 18 * -5 = -90\nFINAL: -90"
+      },
+      {
+        "id": "gsm8k_train_263",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.3125,
+        "at": " $",
+        "context": "60 apples * $0.5/apple = $30.\n\nFINAL: $30."
+      },
+      {
+        "id": "gsm8k_train_263",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.3125,
+        "at": " ",
+        "context": " apples/tree = 60 apples.\n3. **Calculate the total earnings:** 60 apples *"
+      },
+      {
+        "id": "gsm8k_train_5058",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.3125,
+        "at": "(",
+        "context": " trees as the 4th graders, so $y = 2x = 2(30) ="
+      },
+      {
+        "id": "gsm8k_train_1423",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.3125,
+        "at": " ",
+        "context": "G$.\nWe are given that George traveled to 6 countries, so $G = 6$.\n\nWe"
+      },
+      {
+        "id": "gsm8k_train_2104",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 5.3125,
+        "at": " ",
+        "context": " takes 4 minutes. So, the total time for chopping onions is 2 onions * 4 minutes/onion"
+      },
+      {
+        "id": "gsm8k_train_162",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.28125,
+        "at": " ",
+        "context": "6$.\nThe number of games bought for $7 each is $50\\%$ of 266,"
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_23",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 5.1875,
+        "at": " ",
+        "context": ": -987 * -10 = 9870\nFINAL: 9870"
+      },
+      {
+        "id": "gsm8k_train_5743",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.1875,
+        "at": "1",
+        "context": " + 65 = 195$.\nTherefore, the new plan costs $195.\n\n"
+      },
+      {
+        "id": "gsm8k_train_5058",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.09375,
+        "at": " ",
+        "context": " = 30$.\nThe 5th graders planted twice as many trees as the 4th graders,"
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_4",
+        "task": "basic_arithmetic",
+        "correct": true,
+        "activation": 5.0625,
+        "at": "4",
+        "context": "; for cube rotation give only the color.<end_of_turn>\n<start_of_turn>model\n1.  -46 + -6"
+      },
+      {
+        "id": "gsm8k_train_2881",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 5.0,
+        "at": " ",
+        "context": "We are given that there were 50 fish in the pond, so $F = 50$.\n"
+      },
+      {
+        "id": "gsm8k_train_4454",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 5.0,
+        "at": " ",
+        "context": "A_1 = l_1 \\times w_1 = 30 \\times 12 = "
+      }
+    ]
+  },
+  "23:4661": {
+    "positive_readout": [
+      {
+        "token": "<unused2197>",
+        "score": 0.04766223952174187
+      },
+      {
+        "token": "<unused2140>",
+        "score": 0.046914782375097275
+      },
+      {
+        "token": "<unused1947>",
+        "score": 0.04558873921632767
+      },
+      {
+        "token": " messageFields",
+        "score": 0.04482562839984894
+      },
+      {
+        "token": "<unused846>",
+        "score": 0.04175974801182747
+      },
+      {
+        "token": "<unused1045>",
+        "score": 0.04172731935977936
+      },
+      {
+        "token": "<unused848>",
+        "score": 0.04166971892118454
+      },
+      {
+        "token": "<unused2222>",
+        "score": 0.04163879156112671
+      },
+      {
+        "token": "<unused855>",
+        "score": 0.0408523790538311
+      },
+      {
+        "token": "<unused793>",
+        "score": 0.04063907265663147
+      },
+      {
+        "token": "\u0627\u0631\u062f\u0648\u0634\u0627\u0639\u0631\u06cc",
+        "score": 0.04029058665037155
+      },
+      {
+        "token": "<unused1951>",
+        "score": 0.04024001583456993
+      },
+      {
+        "token": "<unused2169>",
+        "score": 0.040158238261938095
+      },
+      {
+        "token": "<unused2204>",
+        "score": 0.03977160528302193
+      },
+      {
+        "token": "<unused820>",
+        "score": 0.039763063192367554
+      },
+      {
+        "token": "<unused1972>",
+        "score": 0.039588943123817444
+      }
+    ],
+    "negative_readout": [
+      {
+        "token": " ",
+        "score": -0.13288584351539612
+      },
+      {
+        "token": " \u0662",
+        "score": -0.07960623502731323
+      },
+      {
+        "token": " \u0661",
+        "score": -0.07863911986351013
+      },
+      {
+        "token": " nineteen",
+        "score": -0.07814580947160721
+      },
+      {
+        "token": " eighty",
+        "score": -0.07505511492490768
+      },
+      {
+        "token": " twenty",
+        "score": -0.0749615952372551
+      },
+      {
+        "token": " seventy",
+        "score": -0.07445276528596878
+      },
+      {
+        "token": " \u0663",
+        "score": -0.07407207787036896
+      },
+      {
+        "token": " forty",
+        "score": -0.07254108786582947
+      },
+      {
+        "token": "2",
+        "score": -0.07231695204973221
+      },
+      {
+        "token": " fourteen",
+        "score": -0.07202872633934021
+      },
+      {
+        "token": " thirty",
+        "score": -0.07196395099163055
+      },
+      {
+        "token": " twelve",
+        "score": -0.07195970416069031
+      },
+      {
+        "token": " ninety",
+        "score": -0.07149165123701096
+      },
+      {
+        "token": " thirteen",
+        "score": -0.07147516310214996
+      },
+      {
+        "token": "1",
+        "score": -0.07128099352121353
+      }
+    ],
+    "activations": [
+      {
+        "id": "gsm8k_train_162",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 4.40625,
+        "at": "1",
+        "context": " a price of $3 each is $266 - 133 = 133$.\n"
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_9",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 4.34375,
+        "at": "1",
+        "context": " -6 + 9 = 3\n2. 8 + 3 = 11\n3."
+      },
+      {
+        "id": "fit_color_cube_rotation_medium_28",
+        "task": "color_cube_rotation",
+        "correct": false,
+        "activation": 4.28125,
+        "at": "\n",
+        "context": " Gold top, magenta right, indigo front, yellow left, white back, violet bottom.\n4.  Rotate"
+      },
+      {
+        "id": "gsm8k_train_5362",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 4.125,
+        "at": "1",
+        "context": "00$, we have $C = 100 + 20 = 120$.\n"
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_9",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 3.9375,
+        "at": "1",
+        "context": " + 3 = 11\n3. 11 - 0 = 11\nFINAL:"
+      },
+      {
+        "id": "gsm8k_train_5362",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 3.8125,
+        "at": "0",
+        "context": "We are given that Norwich had 100 carriages, so $N = 100$.\nWe"
+      },
+      {
+        "id": "gsm8k_train_5107",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.8125,
+        "at": "1",
+        "context": "$\nThe original borrowed amount was $12500.\n\nFINAL: 12500"
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_4",
+        "task": "basic_arithmetic",
+        "correct": true,
+        "activation": 3.796875,
+        "at": "1",
+        "context": "  -109 - 14 = -123\n\nFINAL: -123"
+      },
+      {
+        "id": "gsm8k_train_5107",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.734375,
+        "at": "1",
+        "context": "\n$x = 12500$\nThe original borrowed amount was $12500"
+      },
+      {
+        "id": "gsm8k_train_3718",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.640625,
+        "at": "0",
+        "context": " the initial cost to open the amusement park. We are given that $C = 100,00"
+      },
+      {
+        "id": "gsm8k_train_5058",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.59375,
+        "at": "2",
+        "context": " 60 + 150 = 240$.\n\nFinal: 240\n\n"
+      },
+      {
+        "id": "gsm8k_train_162",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.515625,
+        "at": "2",
+        "context": ".\nThe number of remaining games is $346 - 80 = 266$.\n"
+      },
+      {
+        "id": "fit_basic_arithmetic_easy_21",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 3.5,
+        "at": "1",
+        "context": "model\n1. Calculate the sum inside the parentheses: 9 + 9 = 18\n2."
+      },
+      {
+        "id": "gsm8k_train_5149",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.46875,
+        "at": "2",
+        "context": " = 72$.\nThe number of Oscar fish remaining is $58 - 24 = 3"
+      },
+      {
+        "id": "gsm8k_train_5149",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.453125,
+        "at": "1",
+        "context": "28 + 106 = 92 + 106 = 198$.\n\n"
+      },
+      {
+        "id": "fit_color_cube_rotation_medium_22",
+        "task": "color_cube_rotation",
+        "correct": false,
+        "activation": 3.34375,
+        "at": "\n",
+        "context": " the left side at the top. This means the gray side is now at the top.\n4.  Rotate"
+      },
+      {
+        "id": "gsm8k_train_5015",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 3.28125,
+        "at": "}{",
+        "context": " 2t_1$, which means $t_1 = \\frac{50}{2} = "
+      },
+      {
+        "id": "fit_color_cube_rotation_medium_19",
+        "task": "color_cube_rotation",
+        "correct": false,
+        "activation": 3.25,
+        "at": "\n",
+        "context": " oriented so that the left face is at the top. The left side is now orange.\n4.  Rotate"
+      },
+      {
+        "id": "gsm8k_train_1023",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 3.15625,
+        "at": " ",
+        "context": " $l = 20$ bricks, the height of each brick be $h = 5$ bricks,"
+      },
+      {
+        "id": "gsm8k_train_5743",
+        "task": "gsm8k",
+        "correct": true,
+        "activation": 3.140625,
+        "at": "5",
+        "context": " plan was $150 a month, so $C_{old} = 150$.\nThe"
+      },
+      {
+        "id": "fit_color_cube_rotation_medium_2",
+        "task": "color_cube_rotation",
+        "correct": true,
+        "activation": 3.078125,
+        "at": "\n",
+        "context": " Orange top, Red right, Magenta front, Yellow left, Silver back, Pink bottom.\n4.  The"
+      },
+      {
+        "id": "gsm8k_train_4454",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 3.078125,
+        "at": "8",
+        "context": " + 480 = 840$ square feet.\n\nFinal: 840\n\nFINAL"
+      },
+      {
+        "id": "gsm8k_train_2104",
+        "task": "gsm8k",
+        "correct": false,
+        "activation": 3.0625,
+        "at": " ",
+        "context": " Time:** He spends 1 minute assembling and cooking the omelets, so that's 1 minute * "
+      },
+      {
+        "id": "fit_basic_arithmetic_medium_10",
+        "task": "basic_arithmetic",
+        "correct": false,
+        "activation": 3.03125,
+        "at": "1",
+        "context": " -12231\n3. Multiply the result by 26: -12231"
+      }
+    ]
+  }
+}

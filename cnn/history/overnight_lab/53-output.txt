@@ -1,0 +1,7 @@
+{"iteration": 53, "base": "iter-52.pt", "used": 0}
+MEAN_PREACTIVATION_MAX_ERROR 1.7881393432617188e-07
+{"probe": "i53-phase-consolidation-practice", "accuracy": 84.35, "ce": 0.44777, "used": 8, "class_accuracy": [78.8, 96.2, 72.5, 86.5, 75.2, 94.0, 54.5, 92.5, 97.2, 96.0], "confirm_accuracy": 84.1}
+PRACTICE_PAIRED {'rescued': 6, 'regressed': 10, 'gain': -0.10000000149011612}
+{"probe": "i53-phase-consolidation-development", "accuracy": 83.804, "ce": 0.45965, "used": 106, "class_accuracy": [80.6, 96.1, 74.4, 87.0, 73.4, 92.4, 52.4, 90.9, 95.4, 95.4], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 107, 'regressed': 135, 'gain': -0.0560000017285347}
+{"saved": "iter-53.pt", "selected": "iter-52.pt", "batches": 106, "interpretation": "Weight-centroid-derived brightness consolidation with fixed kernel support and mean-preactivation preservation. Confirmation 84.3667->84.1000; development 83.8600->83.8040. No fitted or swept displacement."}

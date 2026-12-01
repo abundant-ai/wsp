@@ -1,0 +1,7 @@
+{"iteration": 59, "base": "iter-58.pt", "used": 0}
+{"probe": "i59-centered-parity-practice", "accuracy": 84.4, "ce": 0.44588, "used": 8, "class_accuracy": [79.0, 96.2, 72.0, 87.0, 76.0, 94.2, 54.8, 92.8, 97.0, 95.0], "confirm_accuracy": 84.433}
+PRACTICE_PAIRED {'rescued': 15, 'regressed': 17, 'gain': -0.05000000074505806}
+{"probe": "i59-centered-parity-development", "accuracy": 83.882, "ce": 0.45773, "used": 106, "class_accuracy": [80.7, 96.2, 74.0, 87.0, 74.8, 92.9, 51.6, 91.6, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 212, 'regressed': 201, 'gain': 0.02199999988079071}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-59.pt", "selected": "i59-mean-preserving-diagonal-parity.pt", "batches": 106, "interpretation": "Diagonal parity with exact unconditional mean-logit preservation. Confirmation 84.3667->84.4333; development 83.8600->83.8820. New first-layer caches58 used; no fit or normalization sweep."}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "manifest_files_verified": 72,
+  "manifest_bytes_verified": 99651284,
+  "all_candidates_strict_architecture": 20,
+  "selected_formula_bit_exact": true,
+  "selected_parameter_count": 5258,
+  "selected_changed_parameters": 87,
+  "cpu_patch_comparison_examples": 514,
+  "cpu_max_logit_error": 1.9073486328125e-06,
+  "cpu_prediction_disagreements": 0,
+  "saved_final_metrics_recomputed": true,
+  "edited_checkpoint_sha256": "000280621153c3ef730e7dc7e1b94a8df146fd65750f81cd26cbd63b374d9bfb"
+}

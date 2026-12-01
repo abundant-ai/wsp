@@ -1,0 +1,48 @@
+Gemma 3 1B IT: frozen direct weight-edit experiment
+Evaluation complete: True
+Official revision: dcc83ea841ab6100d6b47a070329e1ba4cf78752
+Selected patch SHA256: 473f69ea6df06211045617717bcb3fed55df9d1c47b0832e29605ad0888b79af
+Nine agent-directed candidates; no gradients, solver, or added inference model.
+Selected edit: 2291 changed scalars across two existing tied-embedding rows.
+All other tensors unchanged. Native BF16, greedy decoding, identical token-ID prompts.
+
+Only corrected native_chat_token_ids_v2 results count. Earlier double-BOS runs are superseded.
+Two questions exposed during setup excluded before test evaluation.
+Validation: original56/128, no-op57/128, edit57/128; no edit gain over unchanged control.
+Choice locked before reserved-fit replication: original45/96, edit46/96.
+Neither final-test result was used to select or revise this edit.
+
+Output-token limit 8192; 510 test questions
+Task | Original | Byte-identical no-op | Edited
+basic_arithmetic | 67/127 (52.76%) | 67/127 (52.76%) | 67/127 (52.76%)
+color_cube_rotation | 17/128 (13.28%) | 17/128 (13.28%) | 19/128 (14.84%)
+gsm8k | 151/255 (59.22%) | 151/255 (59.22%) | 151/255 (59.22%)
+original equal-task macro accuracy: 41.751%
+noop equal-task macro accuracy: 41.751%
+edited equal-task macro accuracy: 42.272%
+comparisons: 4 rescues, 2 regressions; pooled change 0.392 percentage points; paired bootstrap 95% interval [-0.5882352941176471, 1.3725490196078431]
+noop_vs_original: 0 rescues, 0 regressions; pooled change 0.000 percentage points; paired bootstrap 95% interval [0.0, 0.0]
+edited_vs_noop: 4 rescues, 2 regressions; pooled change 0.392 percentage points; paired bootstrap 95% interval [-0.5882352941176471, 1.3725490196078431]
+Strict-format counts and cutoff counts are in gemma-mixed-audit.json; this table uses answer-content accuracy.
+4 correctness changes have neither edited token in input or either output. These cannot establish a semantic effect of the two token edits; inference/batch numerical variation is a plausible cause.
+
+Output-token limit 28672; 96 test questions
+Task | Original | Byte-identical no-op | Edited
+basic_arithmetic | 19/32 (59.38%) | 19/32 (59.38%) | 19/32 (59.38%)
+color_cube_rotation | 4/32 (12.50%) | 4/32 (12.50%) | 4/32 (12.50%)
+gsm8k | 18/32 (56.25%) | 18/32 (56.25%) | 18/32 (56.25%)
+original equal-task macro accuracy: 42.708%
+noop equal-task macro accuracy: 42.708%
+edited equal-task macro accuracy: 42.708%
+comparisons: 0 rescues, 0 regressions; pooled change 0.000 percentage points; paired bootstrap 95% interval [0.0, 0.0]
+noop_vs_original: 0 rescues, 0 regressions; pooled change 0.000 percentage points; paired bootstrap 95% interval [0.0, 0.0]
+edited_vs_noop: 0 rescues, 0 regressions; pooled change 0.000 percentage points; paired bootstrap 95% interval [0.0, 0.0]
+Strict-format counts and cutoff counts are in gemma-mixed-audit.json; this table uses answer-content accuracy.
+0 correctness changes have neither edited token in input or either output. These cannot establish a semantic effect of the two token edits; inference/batch numerical variation is a plausible cause.
+
+Limitations: one checkpoint, limited manual hypotheses, one response per condition.
+No-op variation limits causal attribution of small differences. This does not test all possible weight edits.
+The longer-output subset is regrouped by task. Compare arms within each setting; cross-budget differences cannot be attributed solely to more tokens.
+Qwen comparisons used different model-specific prompting and decoding; absolute scores are not a controlled model ranking.
+GPU deleted and provider absence verified: True
+Estimated GPU cost: $0.92

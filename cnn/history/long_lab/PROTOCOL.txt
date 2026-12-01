@@ -1,0 +1,38 @@
+LONG-HORIZON WEIGHT-EDITING RUN
+
+Task: PROMPT.txt. Tools expose arrays and measurements, not a supplied diagnosis.
+Fresh training seed 303, split seed 3303. Fixed epoch-3 starting model and epoch-15
+reference. 50,000 training examples, 2,000 editor practice examples, 2,000 reserved
+confirmation examples and 5,000 final holdout examples. The remaining 1,000 examples
+from the feedback partition are unused. Official test is secondary and previously
+used publicly. The same assistant retains prior conversation context.
+
+200 GPU forward batches of at most 512 images. Every model execution during editing
+is charged, including interventions and repeated probes. No cached-logit candidate
+scoring outside the probe. Analysis of already observed outcomes/activations is free.
+Practice is balanced and grouped by class: first 50 examples/class form the 500-image
+screen; the remaining 150/class form the 1,500-image confirmation set. Both are editor
+feedback and may influence edits. Neither is the final reserved confirmation set.
+
+Use explicit manually authored Python tensor operations; no backpropagation,
+optimizer, automatic numerical search, regression/refitting, or final weights.
+Multiple independently specified candidates may be executed together, but there is
+no fitness-driven code that generates/updates candidate parameters or selects them.
+The assistant inspects results and explicitly chooses subsequent changes.
+
+Save immutable selected checkpoints at exactly 25, 50, 100 and 200 batches. Choose
+primarily by the larger practice-confirmation split when available; screening gains
+alone are insufficient to replace a confirmed incumbent. All milestone files are
+scored on hidden data only AFTER the entire 200-batch run, with no later edits or
+reselection. Report the complete trajectory, even if a later checkpoint is worse.
+
+Architecture: conv(1,8,3)-ReLU-maxpool2-conv(8,16,3)-ReLU-maxpool2-flatten400-linear10.
+Input pixels float32 [0,1]. See model.py for exact computation; AXES and connections()
+document tensor coordinates. state(), Patch(), render_channel() and probe() provide
+inspection, explicit changes, reversible named checkpoints, and activation feedback.
+run(...,split='screen'/'confirm'/'all') requests standard practice subsets.
+candidate(name,base,edit_function,hypothesis,source) records an explicit patch and probes
+it. mark(budget,checkpoint,reason) preserves a checkpoint at a milestone.
+
+This is a cooperative auditable experiment, not a hardened security sandbox. Store
+all patch programs, hypotheses, feedback, hashes and runtime artifacts for audit.

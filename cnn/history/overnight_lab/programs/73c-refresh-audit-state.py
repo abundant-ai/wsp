@@ -1,0 +1,7 @@
+from lab import *
+check_open()
+a=read('diagnostics/weight-formula-audit.json');p=read('diagnostics/prefix-audit.json');b=read('diagnostics/analysis-binding-audit.json')
+assert not a['errors'] and not p['errors'] and not b['errors']
+r=read('research-state.json');r['audits'].update(formula_candidates=a['verified_candidates'],formula_errors=a['errors'],prefix_through=p['through_iteration'],probes=p['probes'],image_evaluations=p['image_evaluations'],prefix_errors=p['errors'],analysis_binding_rows=b['analysis_rows'],analysis_binding_errors=b['errors'],analysis_binding_scope='Through73b; sources and declared hashes only, not semantic proof.',compact_inputs='Portable exact mean inputs through73 source-bound and formula-replayed. Local CPU replay also matches all59 candidates under torch2.15.0+cpu versus remote2.12.1+cu130.')
+r.update(updated_unix=time.time(),next='Audits pass through73. Local CPU replay confirms all59 candidate formulas without model execution. 74-brightness-saturation-controls.py is authored locally but not yet executed: two fixed diagnostic interventions, midpoint-clipped brightness3 versus half gain, with no cap/gain search. Saturation would require a second first-layer ReLU; do not ignore brightness2 consolidation cost37. Current59 remains incumbent. Finish latest cache hash verification before continuing new cache work.')
+write('research-state.json',r);print('AUDIT_STATE_REFRESHED',r['iteration'],r['audits'])

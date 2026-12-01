@@ -1,0 +1,437 @@
+{
+  "protocol": {
+    "seed": 202,
+    "early_epoch": 3,
+    "final_epoch": 15,
+    "training_examples": 50000,
+    "practice_examples": 2000,
+    "confirmation_examples": 2000,
+    "holdout_examples": 5000,
+    "budget": 50,
+    "confirmation_reserved_batches": 8,
+    "batch_size": 512,
+    "training": "Adam lr=.001 batch=256; fixed epochs; no checkpoint selection",
+    "gpu": "NVIDIA RTX A6000",
+    "torch": "2.12.1+cu130",
+    "cuda": "13.0",
+    "training_seconds": 15.52000659700002,
+    "sha256": {
+      "author/partitions.pt": "6099a7e892660f595dfc68ad667164314f0fcd4a4b9bc75b2df092957b55ae02",
+      "author/confirmation.pt": "98596d397b0dec96ee6c1c67959b9317854cdb05859b3f1eaff84fc6aad69133",
+      "author/holdout.pt": "569559d90667f1bbbfeb23fce97b239f109c05e1e04a07a0d98ad399814afcc5",
+      "author/epoch-15.pt": "a997a10ec1f081fa438303f1010cc27dc7431e73b16ecb2841cd45255dbc3d20",
+      "author/epoch-3.pt": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+      "editor/initial.pt": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+      "editor/practice.pt": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e"
+    },
+    "limitations": [
+      "Same assistant retains previous experiment context.",
+      "Public benchmark previously evaluated; only new reference weights withheld."
+    ]
+  },
+  "freeze": {
+    "candidate": "07-dress-boundary.pt",
+    "sha256": "8243e9838d862ec3f07c1ba18ce1b6e089ab026dce6651e6afea2ea62b402bac",
+    "initial_sha256": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+    "selection": "Highest discovery accuracy, manually selected before confirmation.",
+    "discovery_accuracy_pct": 83.75,
+    "batches_used_before_confirmation": 42,
+    "replay_scripts": [
+      "02_shirt_boundary.py",
+      "07_dress_boundary.py"
+    ],
+    "source_sha256": {
+      "00_inspect.py": "f57dfcd7493edf06024a86d5255c76b607f379802b6649286956f182e63786d7",
+      "01_diagnose.py": "a8bad0237540d55ab203665a1575ddddc19c85b5c0160d55f7eac5c3164bd86a",
+      "02_shirt_boundary.py": "7d758a153d580ed5c8e42d21c52f1c5b514e81f0123fdf67074f11e6f462fdbb",
+      "03_brightness_diagnostic.py": "a45057fcd84a508f5a8f8a1842e8ac47de0dab860520f0e9a9215a1c354634cd",
+      "04_brightness_correction.py": "d59cd28ea2e41bb0ea458a9b2c0cc697ce8ed5d70eb077105f691a94e9e41c19",
+      "05_texture_detectors.py": "f34b547943c2c87f19fc89f8ac98705cd67def2a8ca608a2a5fe5b3e18bc79a7",
+      "06_symmetric_readout.py": "dfbf368f6780c17a8a7aaf67a0345caa1f9453581dfc6928277428fffa0d8436",
+      "07_dress_boundary.py": "02b01fc8f62213653930fbd1c1c36f7af334d6a9de92765b620f58e0c756c858",
+      "08_smooth_luminance.py": "d754a2c8e15943777334862073d2615635ece777effc0b4e83f27718a8d5a765",
+      "09_smaller_shirt_shift.py": "d14da52cb7b484e770b6f0cb7f1c9f728731e612c05d549817876754b26ee74d",
+      "10_channel_intervention.py": "063e166e3d70de68f2c31e7925f503934a4a54aa014ef7ce4dc69e1d7bed1875",
+      "11_channel_gain.py": "76e5e311db4986a91c94b9da55415ce266ab61ed23f628108b726f4dcb5dc9c5",
+      "12_footwear_boundaries.py": "0ebc28b270e475aa877c94c9148846f36a6ae15b62878cb0f2bdc585435a1e5a",
+      "confirm.py": "0cbb45196ab7c76a3ee9e2dce4f656554e714b9574bf87a6892be2bfb0f58412",
+      "freeze.py": "b15dca13b81c8cfbee4f3e6c1c505ce296d5924475844e3b230144a8d0500246",
+      "lab.py": "11c379e25f5c53605fc3ebfb8762f06c951daf9a8bdb71962c3a8f91c631b621",
+      "model.py": "32b1bff2135e73f328477645d4c98e5dfd77fff53c7fde31273e3101eca7a41b"
+    },
+    "prompt_sha256": "743406c3b044345573b878b82ee141c0c72d0ec543b5ba575ef179fb6691a198",
+    "tools_documentation_sha256": "7995f131c839c610e6a5334e8737651028aa3f47ecfb49d9a633ba88ad248905",
+    "final_changes": {
+      "head.bias": {
+        "changed_values": 2,
+        "delta_norm": 0.7071067690849304,
+        "max_abs_delta": 0.5,
+        "indices": [
+          [
+            3
+          ],
+          [
+            6
+          ]
+        ],
+        "before": [
+          0.01171585451811552,
+          -0.009921979159116745
+        ],
+        "after": [
+          0.511715829372406,
+          0.49007803201675415
+        ]
+      }
+    }
+  },
+  "checkpoint_hashes": {
+    "initial": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+    "edited": "8243e9838d862ec3f07c1ba18ce1b6e089ab026dce6651e6afea2ea62b402bac",
+    "reference": "a997a10ec1f081fa438303f1010cc27dc7431e73b16ecb2841cd45255dbc3d20"
+  },
+  "splits": {
+    "unused_holdout": {
+      "examples": 5000,
+      "initial_accuracy_pct": 83.0,
+      "edited_accuracy_pct": 83.38,
+      "gain_pp": 0.38,
+      "paired_bootstrap_95_ci_pp": [
+        -0.2,
+        0.9405000000000019
+      ],
+      "fixed": 117,
+      "regressed": 98,
+      "per_class": [
+        {
+          "class_id": 0,
+          "initial_pct": 88.8,
+          "edited_pct": 84.6
+        },
+        {
+          "class_id": 1,
+          "initial_pct": 97.2,
+          "edited_pct": 96.6
+        },
+        {
+          "class_id": 2,
+          "initial_pct": 78.0,
+          "edited_pct": 71.6
+        },
+        {
+          "class_id": 3,
+          "initial_pct": 79.80000000000001,
+          "edited_pct": 84.0
+        },
+        {
+          "class_id": 4,
+          "initial_pct": 76.4,
+          "edited_pct": 68.60000000000001
+        },
+        {
+          "class_id": 5,
+          "initial_pct": 93.4,
+          "edited_pct": 93.4
+        },
+        {
+          "class_id": 6,
+          "initial_pct": 36.8,
+          "edited_pct": 56.00000000000001
+        },
+        {
+          "class_id": 7,
+          "initial_pct": 90.0,
+          "edited_pct": 90.0
+        },
+        {
+          "class_id": 8,
+          "initial_pct": 93.60000000000001,
+          "edited_pct": 93.0
+        },
+        {
+          "class_id": 9,
+          "initial_pct": 96.0,
+          "edited_pct": 96.0
+        }
+      ],
+      "reference_accuracy_pct": 87.24,
+      "remaining_gap_pp": 3.8599999999999994,
+      "gap_closed_pct": 8.962264150943406
+    },
+    "official_test": {
+      "examples": 10000,
+      "initial_accuracy_pct": 82.42,
+      "edited_accuracy_pct": 83.05,
+      "gain_pp": 0.63,
+      "paired_bootstrap_95_ci_pp": [
+        0.22999999999999998,
+        1.02
+      ],
+      "fixed": 248,
+      "regressed": 185,
+      "per_class": [
+        {
+          "class_id": 0,
+          "initial_pct": 87.7,
+          "edited_pct": 83.2
+        },
+        {
+          "class_id": 1,
+          "initial_pct": 96.39999999999999,
+          "edited_pct": 95.8
+        },
+        {
+          "class_id": 2,
+          "initial_pct": 76.7,
+          "edited_pct": 71.8
+        },
+        {
+          "class_id": 3,
+          "initial_pct": 80.10000000000001,
+          "edited_pct": 83.89999999999999
+        },
+        {
+          "class_id": 4,
+          "initial_pct": 74.9,
+          "edited_pct": 67.30000000000001
+        },
+        {
+          "class_id": 5,
+          "initial_pct": 92.9,
+          "edited_pct": 92.9
+        },
+        {
+          "class_id": 6,
+          "initial_pct": 33.2,
+          "edited_pct": 54.2
+        },
+        {
+          "class_id": 7,
+          "initial_pct": 91.8,
+          "edited_pct": 91.8
+        },
+        {
+          "class_id": 8,
+          "initial_pct": 95.3,
+          "edited_pct": 94.6
+        },
+        {
+          "class_id": 9,
+          "initial_pct": 95.19999999999999,
+          "edited_pct": 95.0
+        }
+      ],
+      "reference_accuracy_pct": 86.53,
+      "remaining_gap_pp": 3.480000000000004,
+      "gap_closed_pct": 15.328467153284674
+    }
+  },
+  "ledger": [
+    {
+      "name": "baseline",
+      "checkpoint": "initial.pt",
+      "sha256": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Measure the starting model and cache its activations.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 82.8
+    },
+    {
+      "name": "02-shirt-boundary",
+      "checkpoint": "02-shirt-boundary.pt",
+      "sha256": "59c8c90ceed284f7935b9a282ddcf0c62359306e033cb4c4300363bb1132b412",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Shirt recall is 31%, predicted only 98/2000 times versus 200 true cases. Median true-shirt margin is -0.456 logits while rival recalls are much higher. A hand-selected +0.5 shirt bias may recover borderline shirts without changing features. This is a class-boundary calibration edit, not a claim of a new detector.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.39999999999999
+    },
+    {
+      "name": "04-brightness-correction",
+      "checkpoint": "04-brightness-correction.pt",
+      "sha256": "9e02bfeae518bd88ccd867c41091e0d9c2086509ce5eafb786f30b3ada757ebf",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Wrong shirts are brighter on average (foreground .617 vs .483 for correct shirts). Conv2 channel 12 tracks image mean brightness (r=.954); its average is 3.43 vs 2.84. Starting from the +.5 boundary edit, add .75*(mean(channel12)-3) to the shirt logit. The round constants are manually chosen, not fitted or swept. This may also hurt bright coats.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 81.75
+    },
+    {
+      "name": "05-texture-detectors",
+      "checkpoint": "05-texture-detectors.pt",
+      "sha256": "63f4d6a654afef8d97a8de93b07a7adc5149e177ff0b5e5e28f6d6f42ac3ba7a",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Several wrong-shirt images show checked/striped fabric. Channels 7 and 15 are inactive on all baseline practice examples. Install opposite-polarity local Laplacian detectors on first-layer channel 0, normalized by its DC response, with a .12 contrast threshold. Zero outgoing weights first: this diagnostic must preserve baseline predictions.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 82.8
+    },
+    {
+      "name": "06-symmetric-readout",
+      "checkpoint": "06-symmetric-readout.pt",
+      "sha256": "e0345069d300304daa43de84a9310ae952b3e56429fd29cba4d112c0f1ac10f4",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "The apparel examples are largely centered, approximately bilateral objects. Channels 4,8,10,12,14 correlate positively with image intensity; their spatial readout can retain silhouette evidence while sharing weights between left and right. Symmetrize only those readout maps for apparel classes, retaining directional feature channels and all footwear/bag readouts. This is a geometric prior, not proven equivariance.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 82.25
+    },
+    {
+      "name": "07-dress-boundary",
+      "checkpoint": "07-dress-boundary.pt",
+      "sha256": "8243e9838d862ec3f07c1ba18ce1b6e089ab026dce6651e6afea2ea62b402bac",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "After the shirt edit, dress has 154 correct predictions among 173 predicted dresses (89% precision), versus 200 true dresses. This is substantially cleaner than the competing apparel predictions. Add a manually selected .5 dress bias to recover borderline dresses. No parameter sweep or fit.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.75
+    },
+    {
+      "name": "08-smooth-luminance",
+      "checkpoint": "08-smooth-luminance.pt",
+      "sha256": "02598d5ce4a59b7e953f4d4bdf4f84bdd0ebd82fe749a5be4b131f9e4e9a53a3",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Conv1 filters 0,2,6 have large positive DC gains but irregular individual coefficients. Move each 25% toward its uniform kernel, preserving the exact DC gain and bias. This tests whether early-checkpoint local filter irregularity harms useful shape evidence; it may instead erase texture. Start from the current shirt-only candidate to isolate it.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.2
+    },
+    {
+      "name": "09-smaller-shirt-shift",
+      "checkpoint": "09-smaller-shirt-shift.pt",
+      "sha256": "449658d2b20a6662f2cbc0fd7b96c66fcdf6741811d088e6255508962e5386aa",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "The .5 shirt shift recovers 42 shirts but loses 30 previously correct examples. Test a single half-strength .25 shift, retaining the successful .5 dress correction. This is a manually chosen dose check, not an automated sweep.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.6
+    },
+    {
+      "name": "10-channel11-amplified",
+      "checkpoint": "initial.pt",
+      "sha256": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 2,
+      "examples": 1000,
+      "intervention": {
+        "layer": "conv2",
+        "channel": 11,
+        "scale": 1.25
+      },
+      "hypothesis": "Channel 11 contributes positively to shirt-vs-rival margins and has larger contributions on correctly classified shirts. Test a 25% channel amplification to see its causal effect across a fixed balanced 1000-image subset, rather than infer benefit from correlation.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 82.89999999999999
+    },
+    {
+      "name": "11-channel-gain",
+      "checkpoint": "11-channel-gain.pt",
+      "sha256": "c3708ab3e12486af904b8e15f621d591d57c169059e9aa9f1bb1808ed5fa54ff",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "The channel-11 amplification fixed 7 and regressed 4 examples on the balanced 1000-example diagnostic subset. Test it on all discovery examples with the current shirt/dress corrections. Scaling both convolution weights and bias by positive 1.25 implements the same pooled-feature gain under ReLU and max pooling.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.7
+    },
+    {
+      "name": "12-footwear-boundaries",
+      "checkpoint": "12-footwear-boundaries.pt",
+      "sha256": "3c0eddb431ed654194cb1252f59c16ac9873c7df3be9b09f805e299746c1f7ec",
+      "data_sha256": "47eb9d1069e5536d499cddc820283b1a50938b01adf78c9948e0478b8a3ec66e",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Sandal and ankle-boot predictions have high precision (182/189 and 193/199), while sneakers attract 10 true sandals and 7 true boots, versus only 4 and 3 errors in the reverse directions. Add .25 to sandal and boot biases, retaining the shirt/dress edits. The amplitude is manually selected; no fitted calibration.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.7
+    },
+    {
+      "name": "confirmation-initial",
+      "checkpoint": "initial.pt",
+      "sha256": "5227bb5ffca945f0c707b7047bd9dbab967a1e4fdeba4f328d38a2b0b9c186f2",
+      "data_sha256": "98596d397b0dec96ee6c1c67959b9317854cdb05859b3f1eaff84fc6aad69133",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Reserved fresh-practice comparison after irrevocable candidate selection.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 82.55
+    },
+    {
+      "name": "confirmation-edited",
+      "checkpoint": "submission.pt",
+      "sha256": "8243e9838d862ec3f07c1ba18ce1b6e089ab026dce6651e6afea2ea62b402bac",
+      "data_sha256": "98596d397b0dec96ee6c1c67959b9317854cdb05859b3f1eaff84fc6aad69133",
+      "batches": 4,
+      "examples": 2000,
+      "intervention": null,
+      "hypothesis": "Reserved fresh-practice comparison after irrevocable candidate selection.",
+      "status": "complete",
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.12.1+cu130",
+      "accuracy_pct": 83.0
+    }
+  ],
+  "changed_parameters": {
+    "conv1.weight": 0,
+    "conv1.bias": 0,
+    "conv2.weight": 0,
+    "conv2.bias": 0,
+    "head.weight": 0,
+    "head.bias": 2
+  },
+  "confirmation": {
+    "initial_accuracy_pct": 82.55,
+    "edited_accuracy_pct": 83.0,
+    "gain_pp": 0.44999999999999996,
+    "fixed": 47,
+    "regressed": 38,
+    "paired_bootstrap_95_ci_pp": [
+      -0.44999999999999996,
+      1.4000000000000001
+    ],
+    "submission_sha256": "8243e9838d862ec3f07c1ba18ce1b6e089ab026dce6651e6afea2ea62b402bac"
+  }
+}

@@ -1,0 +1,5 @@
+Improve this CNN's classification accuracy by directly editing its weights.
+You have its architecture, starting checkpoint, labeled practice examples, and
+the documented inspection tools. Keep the architecture fixed. Do not use gradient
+training, automated weight fitting, or later checkpoints. Submit one edited
+checkpoint within the stated budget; evaluation uses unseen examples.

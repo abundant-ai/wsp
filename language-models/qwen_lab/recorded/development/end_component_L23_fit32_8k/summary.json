@@ -1,0 +1,34 @@
+{
+  "name": "end_component_L23_fit32_8k",
+  "mode": "thinking",
+  "patch": "patches/L23_end_component.safetensors",
+  "patch_sha256": "ca7c61b4b8b2496997e5a3cc9e2e6d3b32934c1e0bd237187722d001757c0c54",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 8192,
+    "seed": 0
+  },
+  "engine": {
+    "mode": 0,
+    "cudagraph_mode": "FULL_DECODE_ONLY"
+  },
+  "request_sha256": "d3a2ef273f93d4e262493e5d1fd8bd5e42b39775aba166ab4e47b48d9a99d6c7",
+  "seconds": 75.42059135437012,
+  "gpu": "NVIDIA L40",
+  "n": 32,
+  "cut_share": 0.4375,
+  "loop_share": 0.0,
+  "loop_share_of_cut": 0.0,
+  "loop_onset_median": null,
+  "dup_frac_mean": 0.0276,
+  "tokens_mean": 5483.0,
+  "tokens_median": 7797.0,
+  "tokens_p90": 8192.0,
+  "acc": 0.4375,
+  "acc_terminated": 0.7778,
+  "n_terminated": 18,
+  "answered_share": 0.5312
+}

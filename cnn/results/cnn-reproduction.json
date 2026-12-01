@@ -1,0 +1,137 @@
+{
+  "freeze": {
+    "incumbent": {
+      "checkpoint": "iter-50.pt",
+      "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+      "iteration": 50,
+      "interpretation": "The individual reversals of filter cleanup and texture gain were worse, but coupled changes can interact. Restore all edited first-layer filters together while retaining the final head and authored second-layer feature. This final registered candidate tests whether the original first-layer representation is preferable to the combined local edits. Development paired result {\"rescued\": 256, \"regressed\": 317, \"gain\": -0.12199999392032623}. Practice paired result {\"rescued\": 35, \"regressed\": 34, \"gain\": 0.02500000037252903}. Rejected.",
+      "updated_unix": 1794700063.440044
+    },
+    "sha256": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+    "frozen_unix": 1794700128.5601842,
+    "program_hashes": {
+      "round46.py": "7e0596d0e09f208432db29183c845587ae9fea57e3b29574558c66f142984481",
+      "round45.py": "819fa74881b096a18fb162114628731bee1d411b6cfc57f99522513b9674e63d",
+      "round08.py": "5ca1ba3a737a72cef46ff401983e26441361ef0a20656877a34c5136c05108d1",
+      "round01.py": "785735502ea4935451a01287bd2e0ca0092b9f74bc8b6776d7c787e20c01789f",
+      "round02.py": "83b701a7817e642dfdb50ad6b8e23c47e98e0a6a1731b1836d2260d9083c7fd0",
+      "round05.py": "798bae2f22e253a6f86eac7d9082f8473bbf8325ecaaef6227618998c6f7ca2f",
+      "round39.py": "5616dabeca03c39360d2020ca3804cb2ddec95f5ce69877b366fb83c1e015478",
+      "round10.py": "ead49f523f420b913e6cc180572b78217ee35a75173e994050468b1ac34f6e2e",
+      "round48.py": "58d4a4bc6acb6038d99cd82d9bb0f80f4d786e0cfb300b56110166dfaf007cac",
+      "round29.py": "9639d5bae97315d3bf87ed18fe08c30d63c5d8fe05690c08185eca941fb5838c",
+      "round43.py": "b028166b176273e2cbf17aa7a38dce88e20c32ffd4ee1ebd947add368c774877",
+      "round38.py": "dcc2cce847242606b99a9e7845a524c68ed651da9959d9553b6c3ce36aa3901b",
+      "round40.py": "eef140f111c554c06207c2f89c892cc201143a8e7177543ba1ac3daae5e3a93d",
+      "round30.py": "5c05f8f169c2465cfe3105f6cf0e9036420dc1ee02cc83154d7c325568b702ec",
+      "round23.py": "e2206a2415a1621bcbf49b5d70f6e06b0da8b11d517c59d4390d47c250b1965e",
+      "round14.py": "7230ab15063b6509612e18168339c1748de4b93559f842f1a699086f8ac3bac3",
+      "round31.py": "efe86b815e34daf80dec098edfdda5da8164d27a500e9623ae812cb77ed8623f",
+      "round26.py": "49890c2b635baf7ebea07bafde49b63a10036aff398eda59e363a0e904cd64e6",
+      "round11.py": "4d99396ba00e754fc873dbee93632692a304bb04f5a00480b4c32ef4ea4eff30",
+      "round28.py": "54423df27974c23fa93911cd036f5c48090aa262b8c1476fa4fa1bb60dcc9956",
+      "round37.py": "e9fb99494480532718ff9737a5022121ca93b23b0a1aae5c43d0203fabd76e44",
+      "round35.py": "2c8de2778f650f286d83a7d32d616d01008564f323b3b54cc285c4cc0e86a239",
+      "feature_diagnostics.py": "fcbda546e21c526334ce1b536f3f352adbc8e6ffc3d7c72a6ab41410550f148c",
+      "round50.py": "7e35328b4f10ebef44a2c35241f7848cb7f31c1a560ccff0b2d5aecb3fb4efa4",
+      "round18.py": "77bce043782689c237d20a7a7c9839f60952223fd6e670d4d6ef4ffc424ef668",
+      "round04.py": "5539cc1eb426053e55bed0b2c1d412b8ea8c3a1a8fc3a111fd473abc920b1076",
+      "round27.py": "29a63053abd844a25bb86e82a589acc004c0dd1d0384a1aa5b2a9910ca7fe421",
+      "round34.py": "b514e5c12c82fb81eb4cd9fbb37b8e26feff3d8e0aa52bf58039d48d72f682b1",
+      "round33.py": "a64baa65325cb19e17e2be9908ddafd3003f877c3c783235ca299a44323be75e",
+      "round41.py": "7185b12e8a9997c42727640693c8cf341f4aec4d29726d2c541898809ae2117c",
+      "round42.py": "2167d4cc390d2c2e24e211cdecae3554043784c6b6c65ae735dda81637a11920",
+      "round03.py": "c394fa2d86c3013eddac265351e1af748bdee2d583f13de416039be2294d7c5e",
+      "round36.py": "d681f6f66f76706e405640e10ea7fbfc2055be5415d6497783ab062fd372d70a",
+      "final_audit.py": "8bd9d6c09e2cdd9ea473b97f025d5855243a53c1dff7f7f3552a142381ad3cd4",
+      "channel_ablation.py": "cb8a416e0db0db1bf4b51bb6578e6b540060b3691a1323855387641e00cba920",
+      "round19.py": "e6686cc0738678543c7b9c50acc058251b1c577e043d3a5d79a9f4f23287bbed",
+      "initial_diagnostics.py": "c46cef5d8ecbbe3a31675183bfb9e1d7c64f675e0c812c9378b1abb542dd77d1",
+      "round16.py": "81cac2d3db0846e139e4d596c367f129279cf2629d793cc3c2e59cdbdb8d0a33",
+      "round20.py": "22444705fad09493557596a00428b3c978fe4375ed283532371f5b376f602a47",
+      "round49.py": "fac4d3f08a6a31e2c481d32a3ccc8b5e4279e22400aa08d3e44b5833cc777f7e",
+      "round09.py": "c230ca2cedcd83ee84389a954a3e8efec120b5ad8057220501a98ab16d6bc6ff",
+      "round21.py": "1144c014d91952846f584e82b5f8e72271e10d8a5d2a71288042ce852d8210bc",
+      "round17.py": "e006de65b3e17af13441453d724069b6558273f78f5dcfa9c0ed3fd489b88213",
+      "round25.py": "637893b482a75c60bc44c2eff32bbcd4b2956240f6c7d1f872b851bf32a6c0dc",
+      "round44.py": "a0cf4b6e8b70ed09556bd0bfdef1f96cd6fe2faf06495b3e8c253487871a154d",
+      "round32.py": "c4db8042733dfa1860233726a13a94ef17f8ed49c5412d6f7c9210105da4f64c",
+      "position_diagnostics.py": "5b10b577ee58d99a0cc814ba2c02339b6bdd79d0ed055d3d5e5cbee81f14b85d",
+      "round24.py": "9cda51b7ad32198e1f638401bc273fccaa8a7a9b5325b6fb11966afec361f1a8",
+      "sanity.py": "2af904251ca9754fd6ae33818e2e39a908df4cb9226c4fac668c32f48507b87c",
+      "lab.py": "a8b6af2e0b69777186688670be97f43b3ed74f91789f78ac962d2e467df51b26",
+      "model.py": "32b1bff2135e73f328477645d4c98e5dfd77fff53c7fde31273e3101eca7a41b",
+      "round12.py": "4df67ccd3d5e08965ae9f8c9305ac398fd49107ba4ad0177ab44704f03ad6aee",
+      "round06.py": "8c9bb949f259ac9a3ed28d389b3bccd45dec286491a61dfcc492b447c2c457f4",
+      "round07.py": "ad2689d01bfee5e13d414db76e1e475db300f880231ad4d9a0a2fb7afb8a7654",
+      "freeze.py": "1e0f9d7c8e6629b8c316fe9758c48d525b15ce4d2953b3a912fda017be394ad5",
+      "round13.py": "730df7c2d6500b99d00289587b3cddbdb1537b29e3b209fd5d4ea0101197e3fa",
+      "round22.py": "649f5cd8e04dbb32affddba027c4dc26de4563a2a832872cea41507f28c52b88",
+      "round15.py": "b60544018c9e6698bf686e9d0c22093d9020d23d36453718815eb0ce9584dd7c",
+      "round47.py": "8cae7f1c69ce7e17d483cfb9dd33cb721c49f245d224abeed14d904d38f3cc80"
+    }
+  },
+  "evaluation_unix": 1794700132.9482641,
+  "splits": {
+    "confirmation": {
+      "examples": 1000,
+      "initial_pct": 83.7,
+      "edited_pct": 84.2,
+      "gain_pp": 0.5,
+      "reference_pct": 87.9,
+      "gap_to_reference_pp": 3.700000000000003,
+      "rescued": 32,
+      "regressed": 27,
+      "paired_bootstrap_ci95_pp": [
+        -1.0,
+        2.0
+      ]
+    },
+    "holdout": {
+      "examples": 5000,
+      "initial_pct": 83.2,
+      "edited_pct": 83.44,
+      "gain_pp": 0.24,
+      "reference_pct": 87.1,
+      "gap_to_reference_pp": 3.6599999999999966,
+      "rescued": 135,
+      "regressed": 123,
+      "paired_bootstrap_ci95_pp": [
+        -0.4,
+        0.88
+      ]
+    },
+    "official": {
+      "examples": 10000,
+      "initial_pct": 82.17999999999999,
+      "edited_pct": 82.85,
+      "gain_pp": 0.67,
+      "reference_pct": 86.32,
+      "gap_to_reference_pp": 3.469999999999999,
+      "rescued": 302,
+      "regressed": 235,
+      "paired_bootstrap_ci95_pp": [
+        0.21975000000000022,
+        1.13
+      ]
+    }
+  },
+  "reference_kind": "Previously measured epoch-15 aggregate; reference weights never loaded",
+  "limitation": "Exploratory: these held-out splits were used in previous studies",
+  "prompt_sha256": "371f4d352a955d389beea7dfc9591e4be615d2c2610e27ad4f3c9e286e8ce52f",
+  "prompt_framing": "User-requested known-success premise, not independently established for this CNN",
+  "lifecycle": {
+    "deleted": true,
+    "verified_unix": 1794700131.8185577,
+    "estimated_gpu_usd": 0.2344823597802056
+  },
+  "changed_parameters": {
+    "conv1.weight": 27,
+    "conv1.bias": 1,
+    "conv2.weight": 72,
+    "conv2.bias": 1,
+    "head.weight": 3250,
+    "head.bias": 8
+  },
+  "publication_note": "Provider deployment identifiers omitted; scientific result fields retained."
+}

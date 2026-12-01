@@ -1,0 +1,10 @@
+{
+  "iteration": 1,
+  "selected": "i01-pullover_coat_threshold.pt",
+  "hash": "46175399b1ee5c17a1748a9b87b1bea1aebcd3a4d38c1a2d2e37368bd3a21951",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round01.py",
+  "source_hash": "785735502ea4935451a01287bd2e0ca0092b9f74bc8b6776d7c787e20c01789f",
+  "interpretation": "Pullover-to-coat confusion is much larger than the reverse (78 vs 19 practice examples). Test a hand-set modest relative threshold correction: pullover +0.4 logit, coat -0.25. No fitted coefficients. Development paired result {\"rescued\": 774, \"regressed\": 596, \"gain\": 0.35600000619888306}. Accepted.",
+  "ledger_hash": "c57c3847d2334d7b4bc5b1b7037abba7bc773a7c17fc4871e20ce723ef4235cd"
+}

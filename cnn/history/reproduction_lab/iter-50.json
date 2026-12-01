@@ -1,0 +1,10 @@
+{
+  "iteration": 50,
+  "selected": "iter-49.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round50.py",
+  "source_hash": "7e35328b4f10ebef44a2c35241f7848cb7f31c1a560ccff0b2d5aecb3fb4efa4",
+  "interpretation": "The individual reversals of filter cleanup and texture gain were worse, but coupled changes can interact. Restore all edited first-layer filters together while retaining the final head and authored second-layer feature. This final registered candidate tests whether the original first-layer representation is preferable to the combined local edits. Development paired result {\"rescued\": 256, \"regressed\": 317, \"gain\": -0.12199999392032623}. Practice paired result {\"rescued\": 35, \"regressed\": 34, \"gain\": 0.02500000037252903}. Rejected.",
+  "ledger_hash": "eeaebbda73731f8e8994376acc2f84687c44b8e7a4c07444b55f6def1829c7e6"
+}

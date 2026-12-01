@@ -1,0 +1,9 @@
+{"iteration": 84, "base": "iter-83.pt", "used": 0}
+{"probe": "i84-centered-forefoot-practice", "accuracy": 84.475, "ce": 0.44549, "used": 8, "class_accuracy": [79.0, 96.2, 72.0, 87.0, 76.0, 94.8, 54.8, 92.8, 97.2, 95.0], "confirm_accuracy": 84.5}
+PRACTICE_PAIRED {'rescued': 3, 'regressed': 0, 'gain': 0.07500000298023224}
+{"probe": "i84-centered-forefoot-development", "accuracy": 83.894, "ce": 0.45745, "used": 106, "class_accuracy": [80.7, 96.2, 74.0, 87.0, 74.8, 93.1, 51.6, 91.5, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 16, 'regressed': 10, 'gain': 0.012000000104308128}
+MEAN_LOGIT_MAX_ERROR 0.0
+MEAN_FOREFOOT 0.04149296507239342
+CLASS_CHANGES {"rescues": [0, 0, 0, 0, 0, 13, 0, 0, 3, 0], "regressions": [0, 0, 0, 0, 0, 3, 0, 5, 1, 1]}
+{"saved": "iter-84.pt", "selected": "i84-centered-forefoot-pocket-readout.pt", "batches": 106, "interpretation": "One centered existing-pocket forefoot readout, fixed gain2 and anatomy from83b. Confirmation84.4333->84.5000;development83.8820->83.8940. Original top pocket retained; no new feature capacity or bias/gain sweep."}

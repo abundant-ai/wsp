@@ -1,0 +1,11 @@
+{"iteration": 45, "base": "iter-44.pt", "used": 0}
+{"probe": "i45-original-layer-heel-practice", "accuracy": 84.5, "ce": 0.44591, "used": 8, "class_accuracy": [78.2, 96.0, 73.0, 86.8, 75.5, 94.0, 55.2, 92.2, 97.2, 96.8], "confirm_accuracy": 84.367}
+PRACTICE_TOTAL {'rescued': 5, 'regressed': 3, 'gain': 0.05000000074505806}
+PRACTICE_READOUT_ONLY {'rescued': 3, 'regressed': 1, 'gain': 0.05000000074505806}
+{"probe": "i45-original-layer-cavity-control-development", "accuracy": 83.852, "ce": 0.45807, "used": 106, "class_accuracy": [80.3, 96.2, 74.7, 87.1, 73.4, 92.6, 52.4, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+{"probe": "i45-original-layer-heel-development", "accuracy": 83.856, "ce": 0.45801, "used": 204, "class_accuracy": [80.3, 96.2, 74.7, 87.1, 73.4, 92.8, 52.4, 90.7, 95.3, 95.5], "confirm_accuracy": null}
+DEVELOPMENT_BRANCH_COST {'rescued': 9, 'regressed': 13, 'gain': -0.007999999448657036}
+DEVELOPMENT_READOUT_ONLY {'rescued': 19, 'regressed': 17, 'gain': 0.003999999724328518}
+DEVELOPMENT_TOTAL {'rescued': 28, 'regressed': 30, 'gain': -0.003999999724328518}
+CHANGED_CLASSES {"practice": {"changed": 8, "rescues_by_class": [0, 0, 0, 0, 0, 0, 2, 0, 0, 3], "regressions_by_class": [2, 0, 0, 0, 0, 0, 0, 1, 0, 0]}, "development": {"changed": 68, "rescues_by_class": [0, 0, 0, 3, 0, 9, 6, 0, 0, 10], "regressions_by_class": [13, 0, 0, 0, 0, 0, 0, 17, 0, 0]}, "development_readout": {"changed": 38, "rescues_by_class": [0, 0, 0, 0, 0, 9, 0, 0, 0, 10], "regressions_by_class": [0, 0, 0, 0, 0, 0, 0, 17, 0, 0]}}
+{"saved": "iter-45.pt", "selected": "iter-44.pt", "batches": 204, "interpretation": "Unchanged heel readout transferred to the original-first-layer circuit. Confirmation 84.3667 -> 84.3667; development 83.8600 -> 83.8560. Known stripe confound measured with a disconnected control. No gain or location sweep."}

@@ -1,0 +1,6 @@
+{"iteration": 6, "base": "iter-05.pt", "used": 0}
+{"probe": "i06-trouser-gap-practice", "accuracy": 84.1, "ce": 0.44982, "used": 8, "class_accuracy": [76.0, 96.2, 67.0, 88.8, 76.5, 92.0, 57.8, 92.8, 97.2, 96.8], "confirm_accuracy": 83.867}
+PRACTICE_PAIRED {'rescued': 3, 'regressed': 5, 'gain': -0.05000000074505806}
+{"probe": "i06-trouser-gap-development", "accuracy": 83.472, "ce": 0.46158, "used": 106, "class_accuracy": [79.3, 96.8, 68.4, 88.3, 74.0, 91.1, 54.8, 90.6, 95.5, 95.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 48, 'regressed': 57, 'gain': -0.018000001087784767}
+{"saved": "iter-06.pt", "selected": "iter-05.pt", "batches": 106, "interpretation": "Manual inner-leg readout tested after direct activation inspection. Confirmation 83.9667 -> 83.8667; save only if confirmation improves. This feature remains a coarse edge-density detector, not a verified fine seam detector."}

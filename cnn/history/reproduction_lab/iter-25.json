@@ -1,0 +1,10 @@
+{
+  "iteration": 25,
+  "selected": "iter-24.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round25.py",
+  "source_hash": "637893b482a75c60bc44c2eff32bbcd4b2956240f6c7d1f872b851bf32a6c0dc",
+  "interpretation": "The negative-DC first-layer channel 4 saturates on moderate-brightness fabric. Expand its active range by adding 0.2 to its bias, with exact downstream constant compensation. Unlike the failed all-channel relaxation, this specifically retains more dark-feature variation inside brighter garments while leaving other first-layer thresholds unchanged. Development paired result {\"rescued\": 555, \"regressed\": 787, \"gain\": -0.46399998664855957}. Practice paired result {\"rescued\": 52, \"regressed\": 75, \"gain\": -0.574999988079071}. Rejected.",
+  "ledger_hash": "6bac4644b3857b3593c20b6d78c6a39df5424ea80b66af5fd9daeb540f6ec3c1"
+}

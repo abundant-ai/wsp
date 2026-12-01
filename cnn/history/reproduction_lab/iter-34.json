@@ -1,0 +1,10 @@
+{
+  "iteration": 34,
+  "selected": "iter-33.pt",
+  "hash": "9677ce485a0aa7c5c1582516e7b49f142baffa0dfdd5e9e4060e3c5bd0b4f039",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round34.py",
+  "source_hash": "b514e5c12c82fb81eb4cd9fbb37b8e26feff3d8e0aa52bf58039d48d72f682b1",
+  "interpretation": "The native texture shortcut generated too many garment false positives. Remove its uniform-intensity component analytically using the ratio of source filter DC sums and the existing intensity channel, before the authored conv2 ReLU. Keep a small positive-texture threshold and the same modest torso readout. This distinguishes contrast from raw feature brightness. Development paired result {\"rescued\": 198, \"regressed\": 254, \"gain\": -0.1120000034570694}. Practice paired result {\"rescued\": 20, \"regressed\": 20, \"gain\": 0.0}. Rejected.",
+  "ledger_hash": "58ff2e3f0353af677f06ba05189b9617b438288b37b120550ebd8a283697895a"
+}

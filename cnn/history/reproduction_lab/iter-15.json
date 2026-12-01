@@ -1,0 +1,10 @@
+{
+  "iteration": 15,
+  "selected": "i15-top_dress_threshold.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round15.py",
+  "source_hash": "b60544018c9e6698bf686e9d0c22093d9020d23d36453718815eb0ce9584dd7c",
+  "interpretation": "Top-to-dress errors outnumber dress-to-top errors, and the earlier joint shirt/top bias test was dominated by shirt false positives. Isolate the short-top versus dress threshold using a fixed +0.2 top/-0.2 dress change, preserving shirt and other logits. Development paired result {\"rescued\": 236, \"regressed\": 211, \"gain\": 0.05000000074505806}. Practice paired result {\"rescued\": 29, \"regressed\": 24, \"gain\": 0.125}. Accepted.",
+  "ledger_hash": "563e7f859839319400fa79f05e01b2fceb627519c0aa3038ea6b2e94ddfea621"
+}

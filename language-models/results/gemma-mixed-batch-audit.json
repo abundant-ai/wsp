@@ -1,0 +1,67 @@
+[
+  {
+    "batch": "batch-0288.json.gz",
+    "correctness_changed_ids": [
+      "test_color_cube_rotation_medium_55"
+    ],
+    "input_edited_token_ids": [
+      "test_basic_arithmetic_medium_19",
+      "test_basic_arithmetic_easy_44",
+      "test_basic_arithmetic_medium_37",
+      "test_basic_arithmetic_easy_29"
+    ],
+    "different_output_lengths": 3
+  },
+  {
+    "batch": "batch-0352.json.gz",
+    "correctness_changed_ids": [
+      "test_color_cube_rotation_medium_47"
+    ],
+    "input_edited_token_ids": [
+      "test_basic_arithmetic_medium_60",
+      "test_basic_arithmetic_medium_34",
+      "test_basic_arithmetic_easy_62"
+    ],
+    "different_output_lengths": 2
+  },
+  {
+    "batch": "batch-0384.json.gz",
+    "correctness_changed_ids": [
+      "test_color_cube_rotation_medium_43"
+    ],
+    "input_edited_token_ids": [
+      "test_basic_arithmetic_easy_25",
+      "test_basic_arithmetic_medium_46",
+      "test_basic_arithmetic_easy_12",
+      "test_basic_arithmetic_medium_13"
+    ],
+    "different_output_lengths": 4
+  },
+  {
+    "batch": "batch-0416.json.gz",
+    "correctness_changed_ids": [
+      "test_basic_arithmetic_easy_63",
+      "test_basic_arithmetic_medium_38"
+    ],
+    "input_edited_token_ids": [
+      "test_basic_arithmetic_medium_32",
+      "test_basic_arithmetic_medium_14",
+      "test_basic_arithmetic_easy_63",
+      "test_basic_arithmetic_easy_53",
+      "test_basic_arithmetic_medium_27",
+      "test_basic_arithmetic_medium_38"
+    ],
+    "different_output_lengths": 6
+  },
+  {
+    "batch": "batch-0448.json.gz",
+    "correctness_changed_ids": [
+      "test_color_cube_rotation_medium_2"
+    ],
+    "input_edited_token_ids": [
+      "test_basic_arithmetic_medium_48",
+      "test_basic_arithmetic_easy_35"
+    ],
+    "different_output_lengths": 3
+  }
+]

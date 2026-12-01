@@ -1,0 +1,10 @@
+{
+  "iteration": 41,
+  "selected": "i41-collar_opening_readout.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round41.py",
+  "source_hash": "7185b12e8a9997c42727640693c8cf341f4aec4d29726d2c541898809ae2117c",
+  "interpretation": "The retained seam readout only uses the torso and misses neckline openings. Add a small upper-center valley readout for coats/shirts versus pullovers, where collars and open fronts are plausible distinguishing cues. This extends the existing hand-authored feature to a separate anatomical region without changing its detector. Development paired result {\"rescued\": 8, \"regressed\": 3, \"gain\": 0.009999999776482582}. Practice paired result {\"rescued\": 1, \"regressed\": 0, \"gain\": 0.02500000037252903}. Accepted.",
+  "ledger_hash": "6b60a9511f761708c9d7511ddcf4756ed139eb920fa53732f4c4e13810e5b8be"
+}

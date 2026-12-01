@@ -1,0 +1,10 @@
+{
+  "iteration": 14,
+  "selected": "iter-13.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round14.py",
+  "source_hash": "7230ab15063b6509612e18168339c1748de4b93559f842f1a699086f8ac3bac3",
+  "interpretation": "The seam detector fires rarely on apparel, and error images show patterned shirts mistaken for plain tops/pullovers. Replace the authored channel with a fixed interior-texture detector: average opposing first-layer edge channels, subtract their black-background level, and read central torso responses as modest shirt evidence. No original active channel is removed. Development paired result {\"rescued\": 657, \"regressed\": 892, \"gain\": -0.4699999988079071}. Practice paired result {\"rescued\": 58, \"regressed\": 71, \"gain\": -0.32500001788139343}. Rejected.",
+  "ledger_hash": "06ad0f835533cdedb8196077ebf3427d1d9688583e13dcc5baa695fa1c5b07d1"
+}

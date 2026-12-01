@@ -1,0 +1,10 @@
+{
+  "iteration": 35,
+  "selected": "iter-34.pt",
+  "hash": "9677ce485a0aa7c5c1582516e7b49f142baffa0dfdd5e9e4060e3c5bd0b4f039",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round35.py",
+  "source_hash": "2c8de2778f650f286d83a7d32d616d01008564f323b3b54cc285c4cc0e86a239",
+  "interpretation": "Ablation showed the opposing first-layer edge features are important for shirts, but removing their brightness component was harmful. Strengthen both orientations together by 10%, scaling biases too so activation thresholds are unchanged. This preserves their learned intensity coupling and tests a richer edge contribution without orientation preference. Development paired result {\"rescued\": 243, \"regressed\": 334, \"gain\": -0.18199999630451202}. Practice paired result {\"rescued\": 17, \"regressed\": 25, \"gain\": -0.20000000298023224}. Rejected.",
+  "ledger_hash": "022769fb09f0b8363cc1cf9933bc5d279362bc11164548d09cec5245b7b89c71"
+}

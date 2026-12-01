@@ -1,0 +1,30 @@
+{
+  "candidate_checkpoints": 58,
+  "behavioral_candidates": 57,
+  "disconnected_detector_diagnostics": 1,
+  "patch_source_programs": [
+    "01_first_candidates.py",
+    "04_second_candidates.py",
+    "06_filter_followups.py",
+    "08_install_detectors.py",
+    "09_detector_readouts.py",
+    "10_detector_confirmation.py",
+    "11_late_candidates.py",
+    "13_final_followups.py",
+    "15_last_candidates.py"
+  ],
+  "exact_replay_all_candidates": true,
+  "milestone_prefix_hashes_verified": true,
+  "all_probes_complete_on_gpu": true,
+  "probe_calls": 105,
+  "forward_batches": 200,
+  "evaluated_examples": 100000,
+  "splits_disjoint": true,
+  "split_sizes": {
+    "train": 50000,
+    "practice": 2000,
+    "confirmation": 2000,
+    "holdout": 5000
+  },
+  "reference_weights_inspected_by_audit": false
+}

@@ -1,0 +1,121 @@
+WEIGHT-SPACE PROGRAMMING: EXPERIMENT NOTES FOR A BLOG
+Prepared 2026-11-23 from the saved experiment artifacts. No new model runs were performed to make this briefing.
+
+START HERE
+Open weight-space-programming-visual-brief.pdf. It contains 14 mostly visual panels. Every panel is also exported as an editable SVG and a high-resolution PNG in figures/. The PNGs are 2880 x 1620 pixels; SVG text remains text. Captions and source pointers appear on each panel and in figure_index.json. data.json contains the numerical inputs; cnn_results.csv contains the individual CNN comparisons. collect.py reconstructs that data from this repository; render.py regenerates the figures from data.json.
+
+The story supported by these runs is specific: we could implement some useful computations directly in existing weights. We found small CNN accuracy gains, a successful compact physical controller, and substantial improvements in Qwen's answer completion. We did not reach the CNN's longer-trained reference, establish state of the art, or produce a reliable general reasoning improvement across model families.
+
+The strongest blog structure is the progression of questions, not a single leaderboard. We changed checkpoints, seeds, data access, budgets, prompts and sometimes the kind of intervention. Those changes were part of exploration, not a factorial experiment that isolates their effects.
+
+HOW TO READ THE PIPELINE (FIGURE 02)
+1. Prepare a starting model. For CNN experiments, separate author-side gradient training produced early checkpoints and epoch-15 references. The editor was not allowed to use the reference weights to create its edit. For language models, start from a pinned public checkpoint.
+2. Inspect permitted development data. Tools exposed named tensor axes, connectivity, activations, class confusions, generated traces, readouts and interventions. Label-informed statistics were allowed in several later runs; those were not data-free experiments.
+3. Form a hypothesis, then author a tensor change. Examples included class-bias calibration, a geometric convolutional feature, removal of a numerical activation component, a controller built into hidden units, and a conditional write toward a closing-thought token.
+4. Probe the behavior. Count both rescued and regressed examples. Use controls to distinguish constant logit shifts from input-dependent effects, prototype hooks from real weight changes, and numerical effects from stable behavior.
+5. Select with development/validation evidence, freeze the checkpoint and source hashes, and evaluate reserved examples. Do not use final-test outcomes to switch to another checkpoint.
+6. Preserve the failures, source programs, checkpoints and results. Replay formulas and check shape, dtype and unchanged tensors where supported. Back up cloud artifacts and delete the GPU.
+
+Important exceptions: the initial coordinate search and structured parity searches were automated controls, not measured autonomous agent trials. Ridge head refitting was supervised fitting. The conditional-memory system added inference resources. The car editors were tool-free, one-shot agents rather than iterative investigators. Audits were cooperative experimental controls, not security-hardened proof of all runtime behavior.
+
+EXPERIMENT LEDGER
+
+A. Initial coordinate-search control
+A 5,258-parameter Fashion-MNIST CNN used a five-epoch baseline and a longer-training reference. A prewritten derivative-free search adjusted class biases and feature-channel gains, using 63 validation evaluations. Official test: 84.05% -> 84.16%; longer-trained control: 87.32%. The +0.11 percentage-point change had paired 95% interval approximately [-0.15,+0.38]. It rescued 104 examples and regressed 93. This established a runnable task and a modest automated control, not successful reasoning-led WSP or SOTA.
+Source: results/initial-control.json; README.md.
+
+B. Early-checkpoint parity study (figure 04)
+Three seeds (7,19,43), three starting epochs (1,3,5), one fixed architecture. Mean test accuracy:
+  Epoch 1: original75.21%, structured edits75.68%, supervised head refit82.50%.
+  Epoch 3: original81.34%, structured edits81.90%, supervised head refit82.98%.
+  Epoch 5: original83.24%, structured edits83.71%, supervised head refit83.34%.
+  Mean epoch-15 reference86.36%.
+Structured edits consumed485 feedback evaluations per checkpoint and closed4.2%,11.3%,15.1% of the respective gaps. The ridge refit was an explicit supervised comparator using frozen features. No arm used later weights or predictions to construct its result. These controls were not autonomous agent trials, and training/search compute and labeled-data access were not matched.
+Source: results/parity-study.json.
+
+C. Manual sandal-opening detector
+Seed101, epoch3 start. A handwritten enclosed-dark-region detector reused a previously inactive CNN channel and connected it to the sandal readout. It changed323 parameters. Official test81.13% ->81.21%; separate5,000-image holdout81.88% ->81.88%. This demonstrated a concrete programmed feature, not a robust overall accuracy improvement. The official reference was86.64%.
+Source: results/manual-edit.json; manual_lab/DECISIONS.md; manual_lab/04-sandal-openings.py.
+
+D. Richer inspection tools,50-batch retry
+Seed202. Eight behavioral candidates, one disconnected-detector diagnostic, a temporary intervention and baseline used42 batches;8 more batches confirmed the frozen choice on reserved practice examples. The winning edit changed only two output biases: dress+0.5 and shirt+0.5. Discovery82.80% ->83.75%; reserved practice confirmation82.55% ->83.00%; holdout83.00% ->83.38%; official82.42% ->83.05%. The holdout interval crossed zero; the official-test interval was[+0.23,+1.02]pp. The official epoch-15 reference was86.53%. The same assistant retained earlier context, so this does not isolate a tool or prompt effect.
+Source: results/rich-retry.json; rich_lab/PROMPT.txt; rich_lab/TOOLS.md.
+
+E.200-batch run (figure06, left)
+Fresh seed303.57 behavioral candidates plus one disconnected diagnostic;105 probes;100,000 image evaluations. Candidates were frozen at25,50,100,200 batches and scored on final sets only after the run. Holdout82.06% ->82.72% (+0.66pp); official81.79% ->81.65% (-0.14pp). Final changes affected462 parameters: filter contrast and three head biases. The larger practice check rose82.93% ->83.93%, but that improvement did not carry consistently to final sets. Do not retrospectively pick the most favorable milestone.
+Source: results/long-run.json; results/long-run-audit.json.
+
+F.50-iteration run (figure06, right)
+Fresh seed404. Up to100 forward batches of at most512 examples per iteration; no rollover. Actual use:193 candidate checkpoints,257 probes,1,958 batches,974,001 image evaluations. Iterations included diagnosis and negative controls, not just accepted edits. Holdout82.80% ->83.12%; official82.75% ->82.86%; epoch-15 official reference86.91%. The edit changed1,571 parameters. A fine-detail circuit was implemented and checked, but the aggregate generalization gain was small and uncertain. All193 formulas replayed bit-exact.
+Source: results/iteration-run.json; results/iteration-run-audit.json.
+
+G. Eight-hour study (figure07)
+Fresh seed505; editor access expanded to50,000 original training examples plus4,000 practice examples. Actual99 iterations,77 candidate checkpoints,230 probes,9,364 batches,4,753,030 editor image evaluations. Six accepted transitions occurred at iterations3,16,17,36,59,84. The final model changed341 parameters. It combined class-bias offsets, a normalized concavity feature/readouts and filter symmetrization with mean-logit preservation.
+Holdout83.20% ->83.90% (+0.70pp, CI[+0.14,+1.26]); official82.18% ->82.83% (+0.65pp, CI[+0.25,+1.04]). Holdout epoch-15 reference87.10%:3.20pp remained,17.9% of the starting gap closed. Bias-only stage17 accounted for306 of327 net development rescues and15 of20 practice-confirmation rescues. That is a sequential development attribution, not a measurement of independent held-out feature contributions.
+Hosting lasted7.84hours and cost an estimated$2.74 at the configured rate. Recorded editor-probe elapsed time totaled about290seconds, including copies/metrics; separate author training took12.6seconds. Hosting duration is not GPU kernel time and excludes agent/token cost. Data access changed, so this is not just a budget ablation against prior runs.
+Source: results/overnight-run.json; overnight_lab/RESULT.txt; README.md.
+
+H. Numerical features without semantic labels
+Start from the frozen overnight CNN.19 candidates used activation contrasts, covariance constraints, numerical-direction suppression and a coordinated convolution/readout circuit. Selected edit changed800 output weights and two biases. Practice selection84.475% ->84.925%, but holdout83.90% ->83.72% and official82.83% ->82.72%. A mean-matched bias control did not reproduce the practice effect, so there was an input-dependent computation; its accuracy benefit failed to transfer. Evaluation sets were already exposed in earlier phases.
+Source: results/feature-run.json; feature_lab/RESULT.txt.
+
+I. Conditional memory (figure08)
+A separate inference prototype used40,000 labeled activation vectors,67.7MB. When the top-two CNN margin was below1, it queried5 nearest centered-cosine neighbors and changed the prediction only if at least4 agreed. Exact input duplicates were excluded. Holdout83.90% ->85.56%; official82.83% ->84.65%. The CNN itself was unchanged. Attempts to encode the useful rule into the original architecture failed, and the valid weight-only submission retained the baseline. Calling this a WSP accuracy gain would misstate the result.
+Source: results/causal-run.json; causal_lab/RESULT.txt; causal_lab/conditional_memory.py.
+
+J. Circuit-focused follow-up
+Start from the overnight CNN again, not the memory system or unsuccessful numerical-feature edit.20 checkpoints including3 controls,75 spatial-cell probes and128 centered-connection probes. The selected challenger changed87 parameters. Replication on35,904 additional development examples showed a small net regression. Holdout83.90% ->83.74%; official82.83% ->82.83%, with26 rescues and26 regressions. Outcome: retain the starting CNN. This was another exploratory reuse of evaluation sets.
+Source: results/circuit-run.json; circuit_lab/RESULT.txt.
+
+K. Car-ramp reproduction (figure09)
+Two independent, fresh, tool-free editor conversations received the original rounded actor weights, scene/physics details, observation semantics, starting statistics and a failing trajectory. One had a neutral task paragraph; the other had the released published prompt. Each made one reply without feedback or the published repaired weights. Replies were frozen and compiled without supervisor repair.
+Neutral edit:2,417 of171,664 parameters changed. Nominal success0/1,024 ->1,024/1,024. The fresh published-prompt attempt scored0/1,024; the published repair control scored1,024/1,024. One completion per prompt does not establish which prompt is better on average.
+The successful edit built an eight-hidden-unit controller using only body x-position and x-velocity. Motor logits matched the explicit formula exactly on1,000 synthetic inputs. It survived position offsets±0.10 and initial velocity+0.20, but failed0/256 with initial velocity-0.20. The published repair also mostly failed that condition (1/256). The nominal scene starts identically; sampled actions supply episode variability.1,024 episodes are not1,024 different environments.
+The simulator was pinned, but the released evaluator/RNG mapping was absent; our evaluator was reconstructed. The published control reproduced73 mean steps and nearly identical reported return. This supports nominal reproduction, not bit-identical evaluation or general robotics-policy repair. No OCR experiment was run in this repository; OCR was a discussed analogy.
+Source: results/mit-car-run.json; car_lab/RESULT.txt; car_lab/PROTOCOL.txt.
+
+L. CNN retry with the “known success” prompt
+A fresh isolated editor started from the seed505 epoch3 checkpoint and made50 sequential candidate rounds. The user-requested prompt asserted that a published solution existed. That premise was motivational framing; success at this exact CNN parity target was not independently established. This is not a clean prompt ablation against the earlier assistant runs.
+Development83.240% ->84.008%; repeatedly used practice84.125% ->84.200%. Final holdout83.20% ->83.44%; official82.18% ->82.85%, still3.47pp below the86.32% reference. Final evaluation sets were reused and results are exploratory. The final iter-50 checkpoint is the retained incumbent, not evidence that round50's proposed reversal was accepted.
+Source: reproduction_lab/PROMPT.txt; reproduction_lab/programs/RESULT.txt; results/cnn-reproduction.json.
+
+M. Qwen3.5-0.8B on GSM8K (figures10–11)
+Pinned model revision2fc06364715b967f1860aea9cf38778875588b17.128 train fit +64 validation;256 fixed test-subset questions withheld until freeze. A fresh editor constructed the selected edit from the first32 fit questions and four successful closing traces. Two weight candidates reached full validation.
+The selected layer23 MLP down-projection edit can be written D'=D+uv^T. The detector direction v came from late unfinished activations projected away from several protected-state means. The writer u retained the component of successful-closing versus continuation residual contrast aligned with the existing closing-token readout. This changed2,737,383 matrix entries (relative Frobenius change about3.01%), preserving architecture and dtype. Temporary runtime hooks were causal diagnostics; the final run used only patched weights.
+Full test,32768-token cap: original thinking85/256 (33.20%); edited thinking120/256 (46.88%); original nonthinking123/256 (48.05%). Edit-versus-thinking gain13.67pp, paired95% interval[7.42,19.92];53 rescues,18 regressions. Every rescued original hit the token limit. Cutoffs167/256 ->102/256; nonthinking had0. Mean output length26,456 ->16,006 tokens; nonthinking4,189.
+Thinking comparison held temperature1,top-p0.95,top-k20,presence penalty1.5 fixed. Nonthinking used top-p1 and presence penalty2, so it is a different protocol control, not a pure thinking-switch intervention. One sample per question, one test subset, no full-benchmark or across-seed estimate. Ending thinking can expose existing reasoning; these data do not prove a new math algorithm.
+Source: results/qwen-gsm8k.json; qwen_lab/programs/RESULT.txt; sealed generated traces.
+
+N. Qwen on Reasoning Gym (figure12)
+Two public generator families: basic arithmetic and color-cube rotation, each with two fixed difficulty levels.480 unique instances:128 fit,64 validation,32 parent-only transfer pilot,256 sealed test. Fresh generation does not mean the task templates were unseen in pretraining. A fresh editor did not see the old GSM patch or pilot outcomes.
+Primary8192-token test: original thinking87/256; old GSM patch76/256; fresh Gym edit104/256; original nonthinking70/256. Arithmetic counts:87,72,104,61 out of128. Cube counts:0,4,0,9 out of128. Thus the previous patch regressed overall even though it completed some cube questions.
+The fresh edit changed5,008 entries in five tied embedding rows: four Wait/wait forms and the closing-thought token. It used a fit-derived additive direction for approximately-4 mean readout shift on Wait forms and+2 on closing. Input and output effects both mattered. No auxiliary solver or answer procedure was inserted.
+Fresh edit versus original:28 rescues (19 cutoffs,5 no extracted answer,4 wrong answer) and11 regressions. Overall+6.64pp, interval[1.95,11.33]. A predetermined balanced64-question subset at32768 tokens scored28/64 ->36/64; cube1/32 ->6/32. This longer result matters: cube improvement was not uniformly absent, but remained weak on a small subset. Different batching/max-length configurations mean longer runs are not literal continuations of shorter traces.
+Source: results/qwen-gym.json; gym_lab/PROTOCOL.txt; gym_lab/programs/RESULT.txt; sealed traces.
+
+O. Gemma3 1B IT (figure13)
+Official native checkpoint revisiondcc83ea841ab6100d6b47a070329e1ba4cf78752. Same GSM8K and Gym task families;256 fit,128 validation,510 eligible test questions. Two setup-exposed test records were excluded before final evaluation. Diagnostic generation used48 fit questions, followed by96 disjoint fit questions after selection lock.
+Nine substantive candidates spanned token embeddings, individual MLP columns, an aligned activation projection and attention-head scaling. The selected research candidate changed2,291 values in embedding rows8072 and61983, compound negation tokens. Every other tensor was identical. Validation original56/128, edit57/128, byte-identical no-op57/128; the entire net validation gain was reproduced by no-op. Reserved-fit replication45/96 ->46/96.
+Final8192-token test: GSM151/255 unchanged; arithmetic67/127 unchanged; cube17/128 ->19/128. Overall235/510 ->237/510 (+0.392pp, interval[-0.588,+1.373]); equal-task macro41.751% ->42.272%. Four rescues and two regressions. Arithmetic's rescue and regression canceled. Four changed cube outcomes contained neither edited token in input or either output, and shared mixed batches with affected arithmetic prompts. Numerical/batching effects are a plausible explanation, not a separately isolated proof of mechanism.
+Original/no-op final outputs were token-identical. Longer28672-token balanced96-question test:41/96 in every arm, with identical correctness labels. The longer subset was regrouped by task; compare arms within each budget, not cross-budget differences as solely a token-budget effect.
+We corrected a duplicate-BOS inference-wrapper bug before final testing. All earlier double-BOS development numbers are superseded. Primary answer-content extraction was corrected before the valid native runs; strict FINAL-format results are separately saved. Gemma used greedy native decoding, unlike Qwen's sampled thinking protocol. Absolute scores across the model families are not a controlled ranking. GPU was deleted; estimated hosting$0.92, excluding agent cost.
+Source: results/gemma-mixed.json; gemma-mixed-audit.json; gemma-mixed-batch-audit.json; gemma_lab/programs/RESEARCH_LOG.txt.
+
+HOW TO STATE THE CONCLUSION
+Measured: some fixed checkpoints improved on reserved samples. Certain symbolic controllers and completion behaviors were expressible through existing weights. Larger CNN budgets did not close the epoch-15 gap. An old successful Qwen patch regressed on a different task mix. Fresh edits were not a reliable route to Gemma reasoning gains in this run.
+Interpretation: the most convincing successes repaired an identifiable behavior with a relatively compact intervention. This is consistent with, but does not prove, the hypothesis that general improvements require better causal localization and more structured edits.
+Unestablished: that WSP cannot improve distributed features; that more capable editors or other interventions would fail; that the neutral prompt is generally superior; that nominal car success is robust robotics; that our new questions were absent from pretraining; that these figures demonstrate SOTA.
+
+All paired bootstrap intervals describe resampling of observed examples conditional on frozen checkpoints. They do not capture variation across agent attempts, model seeds, selected hypotheses, or future distributions. Early CNN reserved splits were held out within their runs; later follow-ups reused them. The official Fashion-MNIST test was repeatedly used throughout the research series. Avoid presenting the series as many independent confirmatory replications.
+
+PROMPTS AND REPRODUCTION
+The minimal CNN prompt is preserved at rich_lab/PROMPT.txt. The five-paragraph “published successful solution” prompt is preserved at reproduction_lab/PROMPT.txt and qwen_lab/PROMPT.txt. Its premise is not evidence that the exact CNN/GSM8K target reproduced a published success. The car's successful prompt is reproduced in car_lab/RESULT.txt; the full packet also supplied physical semantics, geometry, a failing trajectory, and all actor weights. A short task paragraph does not mean the agent received little task information.
+
+Contextual inspiration: Rikiya Takehi, Jayden Teoh, Alex Zhang and Omar Khattab, “Sparks of Weight-Space Programming,” MIT CSAIL, November2,2026:
+https://rikiyat.github.io/blog/weight-space-programming/
+The figures in this bundle depict our saved runs, not a redraw of that publication's results. Fashion-MNIST: https://github.com/zalandoresearch/fashion-mnist .
+
+REGENERATE
+From this repository: .venv/bin/python blog_brief/collect.py
+Then: .venv/bin/python blog_brief/render.py
+The portable bundle contains data.json, so render.py can run without model weights or credentials after installing matplotlib and numpy. collect.py requires the original repository and trace artifacts. All referenced input hashes are recorded in data.json. The bundle contains no API keys, model checkpoints or raw question/answer traces.

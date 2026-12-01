@@ -1,0 +1,6 @@
+{
+  "model": "google/gemma-3-1b-it",
+  "model_revision": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+  "reasoning_gym_revision": "5aea50d292a6427f12c63c77873ec8ae945cd2c0",
+  "evaluation": "native Gemma chat; greedy; no thinking-tag requirement"
+}

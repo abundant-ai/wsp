@@ -1,0 +1,41 @@
+CIRCUIT FOLLOW-UP, 2026-11-14
+
+Objective: improve the existing5258parameter Fashion-MNIST CNN by authored,
+forward-only changes to its existing weights. Deliver one strict-loadable CNN.
+No auxiliary inference model, memory bank, gradient/backward pass, optimizer,
+regression classifier, or epoch15 checkpoint access.
+
+Execution: A6000 at last verified advertised$0.35/hour. Independent watchdog
+backs up compact artifacts every20seconds and deletes the exact instance after
+one hour; stop early after completing the experimental hypotheses.
+
+Starting checkpoint: completed overnight checkpoint c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e.
+The previous unsuccessful feature edits and successful retrieval wrapper are
+not the starting model.
+
+Development: use existing fixed discovery4096, diagnostic10000, practice4000
+splits. All have previous experimental exposure. Final evaluation datasets are
+not transferred until a candidate is frozen. Prior final-set exposure means
+results are exploratory, not a fresh confirmatory benchmark.
+
+Hypotheses:
+1. Localize source3->target5 counterfactual to coherent spatial regions and
+   existing output paths. Copy modified channel5 to occupied slot4, preserve
+   original5, route modified-minus-original through the head. Explicitly measure
+   slot4 displacement control. Check compiled inference against exact patch.
+2. Separate constant logit offsets from image-dependent connection effects;
+   inspect128 centered pathway removals, author only a few checkpoint changes.
+3. Install a handwritten opposing-edge detector for narrow central garment
+   seams in existing slot4, with label-free thresholds and scales. Include a
+   horizontal-orientation control. Test whether evidence is more selective.
+
+Selection is adaptive and exploratory. Retain complete failed candidates.
+Before final freeze compare the strongest candidate(s) on the remaining35904
+training-development examples outside this run's discovery subset. Choose using
+only development data. Freeze the chosen checkpoint, source hashes, and reason;
+then evaluate it once against the starting checkpoint on confirmation, holdout,
+and official test. Do not tune or reselect after final evaluation.
+
+Report all candidate/probe counts, actual rescue/regression counts, paired
+uncertainty, any generalization failure, and verified GPU deletion. A small or
+negative gain is not parity or evidence of a general WSP solution.

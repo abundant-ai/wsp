@@ -1,0 +1,69 @@
+Gemma cross-family weight-editing experiment, prepared before model access.
+
+Model: official google/gemma-3-1b-it, revision in pins.json. Native Gemma config,
+chat template, tokenizer and tying; no Qwen conversion or thinking tags.
+One shared edited checkpoint across GSM8K, basic_arithmetic and color_cube_rotation.
+Same questions and split assignments as the earlier experiments: fit256,
+validation128, test510. Test examples were used for Qwen previously; they are
+held out from Gemma editing, not a newly sampled benchmark. Public datasets may
+have occurred in pretraining. No claim of uncontaminated pretraining data.
+
+Same fixed prompt, extraction and greedy generation for original and edited
+Gemma: temperature0, no repetition/presence penalty, native EOS, one response.
+Primary numeric/color content scoring accepts an explicit FINAL/Answer line,
+boxed result, or bare last answer line, with markdown removed. No scanning the
+reasoning for the gold. Also report strict FINAL-line accuracy separately, so
+merely satisfying the formatting instruction cannot masquerade as new skill.
+No </think> requirement. This is a within-Gemma
+causal comparison, not a claim of prompt/sampling-matched Qwen-vs-Gemma ranking.
+Primary8192 output tokens on all510. Secondary28672 on a predetermined96 subset
+(32 per task); prompt plus output must fit Gemma's native32768 context.
+Report per-task scores and equal-task macro average, paired rescues/regressions,
+bootstrap intervals, cutoffs, formatting failures, wrong extracted answers,
+and token use. Never credit a number merely because it appears in reasoning.
+
+Agent-directed weight edits only. No SGD/backprop, learned auxiliary model,
+optimizer/solver, answer-table encoding, architecture changes or runtime hooks
+in final inference. Temporary hooks for causal diagnosis are permitted.
+Inspect failures first; do not assume Qwen's Wait/closing intervention transfers.
+Manually proposed hidden-feature edits are permitted without human-readable
+feature labels. Record hypotheses, interventions, failures and selection.
+Use validation macro accuracy across three tasks to choose one incumbent;
+retain original if there is no credible improvement. Freeze before test access.
+No edit-count or forward-pass count cap. Four-hour editing cutoff, eight-hour
+GPU hard stop including evaluation, A6000 preferred at quoted$0.35/h; verify
+provider availability and price before provisioning. Existing watchdog backs up
+and deletes instance. Do not rent a GPU before official model access succeeds.
+
+Official checkpoint access verified after user login and approval. GPU provisioning authorized;
+no Gemma results available at protocol setup.
+
+Protocol correction before any final-test access: v1 completion-string rendering
+added a duplicate BOS to Gemma native chat. All v1 metrics are superseded. Native
+v2 uses exact template token IDs, asserts received IDs, and saves them per response.
+All retained candidates must be re-evaluated against the corrected native baseline.
+V1 outputs and sources remain as diagnostic history; v2 development outputs use
+native_ prefixes and native_evidence/ paths. Final evaluator uses the v2 runner.
+
+Research comparison clarification, recorded before native candidate results:
+Freeze one non-noop candidate using development validation, and evaluate it
+against original even if development evidence is weak or negative. In that case
+label it an unsuccessful research candidate; retain the original for use. This
+avoids a tautological original-versus-original final result. Test outcomes never
+select a different edit. Replication on unused fit questions is an additional
+check, not a substitute for the sealed test.
+
+Held-out integrity correction before test inference: exclude gsm8k_test_260 and
+test_basic_arithmetic_medium_11, whose records were displayed during initial
+schema inspection. Final test510 comprises255 GSM8K,127 arithmetic,128 cube.
+Original512 records and exclusion provenance are retained locally; the GPU
+receives only the510 eligible test questions after freezing. Secondary96 unchanged
+in size, chosen deterministically from eligible questions.
+
+Inference-variation control added before any final test generation: the token
+edit rescued one validation cube whose prompt and both trajectories contain
+neither edited token. Its true arithmetic changes offset one-for-one. Include
+a byte-identical no-op checkpoint arm in both final budgets, verify its full
+weight-file hash against original, and report edited-versus-original AND
+edited-versus-noop alongside noop-versus-original. Also repeat validation with
+no-op weights. Tiny uncontrolled gains must not be described as new capability.

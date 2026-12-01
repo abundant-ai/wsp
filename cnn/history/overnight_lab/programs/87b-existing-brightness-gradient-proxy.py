@@ -1,0 +1,20 @@
+from lab import *
+check_open()
+current=state('iter-87.pt');basis=cached('i81-shape-basis');origin=state(basis['checkpoint'])
+for key in ['conv1.weight','conv1.bias']:assert torch.equal(current[key],origin[key])
+for key in ['conv2.weight','conv2.bias']:assert torch.equal(current[key][14],origin[key][14])
+gain14=(basis['b'][1,14,2,2]-basis['b'][0,14,2,2])/.8;assert gain14>0
+report={'scope':'One physically fixed proxy for the selected pocket vertical term: existing brightness-like B14 forward row difference across the same forefoot cells, divided by3 and its synthetic black-to-.8 uniform gain. The4pixel row step matches the pocket below-center displacement. Maxpool phase and gating can make this approximation fail. No regression, chosen coefficient, new classifier scores or gain/location search. Current84 retains both readouts; pure lateral87 is not realized because edgeconfounds and necklinecost remain.','gain14':float(gain14),'synthetic_feature_compatibility':'All first-layer tensors and conv2 channel14 kernel/bias exact between81 control and current84; only isolated B14 calibration reused.','datasets':{}}
+inputs={'shape_controls':sha('cache/i81-shape-basis.pt'),'current_checkpoint':sha('iter-87.pt')}
+for name in ['practice','development']:
+    a=cached('i84-centered-forefoot-'+name);parts=torch.load('diagnostics/i86-pocket-pool-decomposition-'+name+'.pt',weights_only=True);assert torch.equal(a['ids'],parts['ids'])
+    true=parts['active_vertical'][:,2:4,1:3].mean((1,2));proxy=(a['b'][:,14,3:5,1:3]-a['b'][:,14,2:4,1:3]).mean((1,2))/(3*gain14)
+    ct=true-true.mean();cp=proxy-proxy.mean();corr=float((ct*cp).sum()/(ct.norm()*cp.norm()).clamp_min(1e-12))
+    old=diag('i59-centered-parity-'+name);y=a['y'];op=old['z'].argmax(1);np=a['z'].argmax(1);rescued=(op!=y)&(np==y);regressed=(op==y)&(np!=y)
+    masks={'84_rescued_sandal':rescued&(y==5),'84_regressed_other':regressed&(y!=5),'current_missed_sandal_as_sneaker':(y==5)&(np==7),'current_false_sandal_sneaker':(y==7)&(np==5),'current_missed_sandal_as_boot':(y==5)&(np==9),'current_false_sandal_boot':(y==9)&(np==5)}
+    groups={label:{'count':int(m.sum()),'actual_mean':float(true[m].mean()) if m.any() else None,'proxy_mean':float(proxy[m].mean()) if m.any() else None,'centered_proxy_rms_error':float((cp[m]-ct[m]).square().mean().sqrt()) if m.any() else None} for label,m in masks.items()}
+    report['datasets'][name]={'actual_mean':float(true.mean()),'proxy_mean':float(proxy.mean()),'centered_correlation':corr,'actual_centered_rms':float(ct.square().mean().sqrt()),'proxy_centered_rms':float(cp.square().mean().sqrt()),'centered_proxy_rms_error':float((cp-ct).square().mean().sqrt()),'groups':groups}
+    inputs[name+'_current_cache']=sha('cache/i84-centered-forefoot-'+name+'.pt');inputs[name+'_exact_components']=sha('diagnostics/i86-pocket-pool-decomposition-'+name+'.pt');inputs[name+'_previous_logits']=sha('diagnostics/i59-centered-parity-'+name+'.pt')
+write('diagnostics/i87b-existing-brightness-gradient-proxy.json',report);print('BRIGHTNESS_GRADIENT_PROXY',json.dumps(report))
+p=Path('analysis-ledger.json');rows=read(p) if p.exists() else [];rows.append({'name':'i87b-existing-brightness-gradient-proxy','source':__file__,'source_hash':sha(__file__),'inputs':inputs,'new_model_evaluations':0,'cached_score_operations':'Fixed synthetic-calibrated brightness row difference compared with already-measured exact pocket term. Descriptive centered statistics/cohorts only; no edited logits, fitted coefficient or selection.'});write(p,rows)
+r=read('research-state.json');r.update(updated_unix=time.time(),next='Inspect87b fixed B14 brightness-gradient proxy quality before any counterterm.87 lateral-only feature amplifies singleverticaledge(.150vs.067) andbrightstripe(.172vs.081), hard sandal/sneaker cue overlaps, neckline missedtop.00527 vsfalse-topshirt.01022, so no unchanged-head lateral realization. Do not tune pure-lateral gain, threshold or location. Current84 stays through87.');write('research-state.json',r)

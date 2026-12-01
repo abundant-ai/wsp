@@ -1,0 +1,10 @@
+{"iteration": 49, "base": "iter-48.pt", "used": 0}
+{"probe": "i49-balanced-kernel-development", "accuracy": 83.822, "ce": 0.45769, "used": 98, "class_accuracy": [80.7, 96.2, 74.7, 87.3, 73.4, 92.7, 51.7, 90.9, 95.2, 95.3], "confirm_accuracy": null}
+POOLING_AVERAGE_GAP {"mean": -0.004706824664026499, "rms": 0.015600075013935566, "min": -0.30290818214416504, "max": 2.384185791015625e-06, "ratio": 0.9024072289466858}
+{"probe": "i49-balanced-merge-practice", "accuracy": 84.4, "ce": 0.44595, "used": 106, "class_accuracy": [79.5, 96.0, 72.5, 86.8, 75.2, 94.0, 54.2, 92.5, 97.2, 96.0], "confirm_accuracy": 84.233}
+PRACTICE_PAIRED {'rescued': 3, 'regressed': 5, 'gain': -0.05000000074505806}
+{"probe": "i49-balanced-merge-development", "accuracy": 83.842, "ce": 0.45799, "used": 204, "class_accuracy": [80.7, 96.2, 74.7, 87.2, 73.4, 92.6, 52.0, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 49, 'regressed': 58, 'gain': -0.018000001087784767}
+MEAN_LOGIT_PRESERVATION_MAX 4.76837158203125e-07
+ACTUAL_LOGIT_ERROR_RMS 0.022364212200045586
+{"saved": "iter-49.pt", "selected": "iter-48.pt", "batches": 204, "interpretation": "Fixed balanced brightness-kernel/readout merge. Confirmation 84.3667 -> 84.2333; development 83.8600 -> 83.8420. Averaged-kernel pooling gap and exact mean-logit restoration measured; no mixture-strength sweep."}

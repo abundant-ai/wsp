@@ -1,0 +1,9 @@
+{"iteration": 65, "base": "iter-64.pt", "used": 0}
+{"probe": "i65-opposed-gap-readout-practice", "accuracy": 84.375, "ce": 0.44586, "used": 8, "class_accuracy": [78.5, 95.5, 72.0, 87.5, 76.0, 94.2, 55.2, 92.8, 97.0, 95.0], "confirm_accuracy": 84.4}
+PRACTICE_TOTAL {'rescued': 4, 'regressed': 5, 'gain': -0.02500000037252903}
+PRACTICE_READOUT_ONLY {'rescued': 2, 'regressed': 3, 'gain': -0.02500000037252903}
+{"probe": "i65-opposed-gap-readout-development", "accuracy": 83.862, "ce": 0.45729, "used": 106, "class_accuracy": [80.4, 96.0, 74.0, 87.1, 74.8, 92.9, 51.7, 91.6, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_TOTAL {'rescued': 21, 'regressed': 31, 'gain': -0.019999999552965164}
+DEVELOPMENT_READOUT_ONLY {'rescued': 14, 'regressed': 19, 'gain': -0.009999999776482582}
+DEVELOPMENT_CLASS_CHANGES {"rescues": [0, 6, 1, 10, 0, 0, 4, 0, 0, 0], "regressions": [12, 16, 0, 3, 0, 0, 0, 0, 0, 0], "control_equivalence": {"disconnected64_hash": "2436599d568096aedaf8074d70b590dc1dfa95a8538cf2c2505306ab5dac718d", "measured61_hash": "ea051b896f6153b8d42e5bed8950896dec8a633017fd2d5cd0c6aa0889ab895d", "proof": "All tensors equal except unused conv2 output4; all head4 weights exactlyzero.", "control_diagnostic_hash": "bb97125dda65d9c42d86cfee8f4f53276566f037ee0b43098baf0fd98207ea4d"}}
+{"saved": "iter-65.pt", "selected": "iter-64.pt", "batches": 106, "interpretation": "Fixed earlier gap readout on new normalized edge coincidence. Confirmation 84.4333->84.4000; development 83.8820->83.8620. Pocket loss included; disconnected control equivalence proved by tensors. No coefficient search."}

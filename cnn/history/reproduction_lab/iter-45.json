@@ -1,0 +1,10 @@
+{
+  "iteration": 45,
+  "selected": "iter-44.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round45.py",
+  "source_hash": "819fa74881b096a18fb162114628731bee1d411b6cfc57f99522513b9674e63d",
+  "interpretation": "The texture-channel gain had mixed practice/development evidence, and later apparel spectral balancing also increased shirt recall. Restore the original channel-5 scale to test whether the texture gain is still useful or has become redundant after those head changes. Development paired result {\"rescued\": 232, \"regressed\": 298, \"gain\": -0.13199999928474426}. Practice paired result {\"rescued\": 31, \"regressed\": 26, \"gain\": 0.125}. Rejected.",
+  "ledger_hash": "4241cf9af03e9192507f7faca0990a5941ea76173ee553e5a7f43d1222ba1792"
+}

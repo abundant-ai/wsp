@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "examples": 1000,
+  "motor_logits_match_authored_eight_unit_circuit_max_error": 0.0,
+  "changing_all_other_inputs_max_motor_logit_change": 0.0,
+  "reads_observation_indices": [
+    52,
+    54
+  ],
+  "reads_semantics": [
+    "car body x-position",
+    "car body x-velocity"
+  ],
+  "formula": "a=tanh(20*relu(x)-70); b=tanh(20*relu(vx+10)-198); h=tanh(-5-5*a+5*b); repeat h=tanh(3*h) three times; motor logits=[-20,-12*h,12*h]",
+  "interpretation": "The original motor readout is replaced by this controller. Existing other-action outputs remain but are irrelevant in this scene.",
+  "limitation": "This establishes compilation of a compact state-based controller, not improved visual representation or general policy repair."
+}

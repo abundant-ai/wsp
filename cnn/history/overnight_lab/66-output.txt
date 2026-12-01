@@ -1,0 +1,9 @@
+{"iteration": 66, "base": "iter-65.pt", "used": 0}
+{"probe": "i66-positive-gap-practice", "accuracy": 84.45, "ce": 0.44627, "used": 8, "class_accuracy": [78.5, 96.8, 72.0, 87.0, 76.0, 94.2, 55.2, 92.8, 97.0, 95.0], "confirm_accuracy": 84.4}
+PRACTICE_TOTAL {'rescued': 4, 'regressed': 2, 'gain': 0.05000000074505806}
+PRACTICE_FEATURE_ONLY {'rescued': 2, 'regressed': 0, 'gain': 0.05000000074505806}
+{"probe": "i66-positive-gap-development", "accuracy": 83.876, "ce": 0.45758, "used": 106, "class_accuracy": [80.4, 96.4, 74.0, 86.9, 74.8, 92.9, 51.7, 91.6, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_TOTAL {'rescued': 19, 'regressed': 22, 'gain': -0.006000000052154064}
+DEVELOPMENT_FEATURE_ONLY {'rescued': 12, 'regressed': 10, 'gain': 0.003999999724328518}
+FEATURE_ONLY_CLASS_CHANGES {"rescues": [0, 12, 0, 0, 0, 0, 0, 0, 0, 0], "regressions": [1, 0, 0, 8, 1, 0, 0, 0, 0, 0]}
+{"saved": "iter-66.pt", "selected": "iter-65.pt", "batches": 106, "interpretation": "Component ablation removes unsupported gap-absence penalty, retaining identical positive feature gain/locations. Confirmation 84.4333->84.4000; development 83.8820->83.8760. No intermediate offset/gain search; full pocket cost included."}

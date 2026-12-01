@@ -1,0 +1,680 @@
+First investigation block, iterations 2–10:
+Start: 84.125% on all practice, 83.8333% on practice confirmation, 83.24% on development.
+2. Inspect all weights, 50,000 development activations, class errors. Coats overpredicted;
+pullovers and shirts are main weaknesses. Second-layer channel 4 is identically inactive.
+3. Single -0.5 coat logit correction: confirmation +4/3000, development +125/50000.
+Selected provisionally, despite small practice effect.
+4. Brightness reduction is not a general repair. Mirroring especially breaks footwear;
+clothing errors are more stable. Visual montages show collar, shape and texture ambiguity.
+5. Dead-channel diagnostic combines existing opposing edge channels with algebraic DC
+correction. It captures broad vertical edge density, not specifically shirt seams.
+6. Coarse edge-density trouser readout: confirmation -3 vs incumbent; development -9.
+Rejected. Separates class averages but also favors narrow dresses.
+7. Coarse dark-valley detector is inactive on hard trouser-as-dress examples. Visual
+inspection shows weak/narrow gaps, patterns and some garment overlap. No readout attempted.
+8. Algebraic uniform-field consolidation of early channel 2 into 3: development exactly
+unchanged accuracy (151 rescues, 151 regressions); confirmation -4. Not selected.
+9. Fine valley before first pooling restores a response on hard trousers. New channel
+is disconnected; logits equal consolidation-only exactly. Fine detail exists but does
+not by itself establish a useful classifier repair.
+10. Fine-gap trouser readout: feature alone 40 development rescues, 49 regressions;
+confirmation is worse. Rejected. Do not keep tuning this one readout blindly.
+
+Next line of inquiry: causal channel/spatial decomposition of dominant clothing errors.
+Keep separate the constant class-offset contribution and image-dependent shape evidence.
+Consider controlled activation ablations as diagnostics, not an automatic weight search.
+The branch sources, baseline/error caches and exact sample IDs allow revisiting feature
+semantics without redoing the same evaluations. Incumbent remains i03-coat-offset.pt,
+carried through iter-10.pt. Check current remote incumbent and deadline before continuing.
+
+Second investigation block, iterations 11–20:
+11. Targeted constant-activation patches for channels 0, 8, 15 all hurt. These channels
+carry real class information; removing dominant coat evidence is not a general repair.
+12. One-pixel shifts: left 81.85, right 82.475, up 80.30, down 80.175, vs 84.15 natural.
+Vertical shifts strongly reverse pullover/coat decisions. Head roughness is substantial.
+13. Fixed vertical head averaging with mean-logit preservation: confirmation -3,
+development -22/50000. Helps down shift, hurts up; rejected.
+14. Mean up/down activation contrast is partly shared, but strongly separates clothing
+from footwear and also garment classes. Global direction removal was not justified.
+15. Restoring unshifted top feature row recovers ~3.5 points on both shifts. Position
+sensitivity is largely top-row/collar information, not purely nuisance.
+16. Natural-error calibration control: pullover +0.25, dress -0.25. Confirmation +6,
+development +118; accepted. No feature changes.
+17. Footwear control: sandal +0.25, boot -0.25. Confirmation +5, development +63;
+accepted. Current total edit is five head biases, retaining the earlier coat -0.5.
+18. Disconnected downward-edge detector captures short sleeves, but barely responds on
+shirt-as-coat errors. Cached follow-up 18b shows stronger sleeve response on shirt-as-top
+than top-as-shirt: the cue reinforces current errors. No readout was attempted.
+19. Remove channel-1 brightness leakage and compensate conv2 algebraically. Pooling
+changes introduce positive mean residual, but candidate loses confirmation/development.
+20. Fixed unlabeled mean-residual compensation still loses both; rejected. No gain from
+this pooling reparameterization. Do not chase coefficients with a numerical sweep.
+
+Safe checkpoint through 20 is unchanged from candidate i17. Next: investigate texture,
+collar computations, or feature thresholds with a new diagnosis. Existing caches include
+all original development features and natural/shifted practice features. Reuse them for
+statistics; log new partial/full scoring honestly. Continue until fixed editing stop.
+
+Third investigation block, iterations 21–30:
+21. DC-corrected diagonal texture from existing channel 5 responds to printed fabric,
+but also logos and zigzag patterns. No initial readout; inspected high responders.
+22. One fixed interior-texture shirt readout ties confirmation, loses 1/50000 on
+development. Rejected. Cached paired-error montage shows shirts rescued and printed
+tops/pullovers/coats regressed; texture is not uniquely shirt evidence.
+23. New pre-pooling 2D second-difference microtexture filter has similar confounds.
+Its consolidation-only control slightly improves confirmation by one example.
+24. Consolidation control loses 31/50000 on development, so not retained. Cached fine
+valley analysis shows very weak central placket signal in actual clothing mistakes.
+25. New circuit: fine dark-valley response minus half normalized opposite-edge
+magnitude, with algebraic DC/bias corrections. On eight explicit synthetic patterns,
+ordinary edges fall from peak 0.30 to at most 0.00068; bright lines to zero; dark lines
+retain 0.219 and weak dark lines 0.027. This is a real selectivity improvement, not
+classification evidence. Wrapper class labels/accuracy are meaningless on those inputs.
+26. Natural-image checks confirm removal of contours. Hard trouser-as-dress lower-center
+mean is 0.063 vs 0.011 on correct dresses; clothing plackets mostly remain absent.
+27. Fixed trouser readout (three times each lower center cell) still loses: circuit
+alone 26 rescues/33 regressions on development; full branch also pays consolidation
+cost. Rejected. Pleats and ambiguous trouser/dress shapes remain confounds.
+28. Half vertical integration of edge filters 1 and 6 preserves column sums but loses
+23/50000 development and two confirmation examples. Rejected; no smoothing sweep.
+29. Shirt +0.25, despite a strong argmax-count deficit, loses 136/50000 development and
+18 confirmation examples. Rejected. Do not keep balancing predicted class counts.
+30. Current model: dim x0.75 practice 83.325%, bright x1.25 (unclipped diagnostic)
+84.325%, vs 84.45% natural. Dimming helps shirt recall but hurts coats strongly.
+Average shirt probability is 10.693% on development, true frequency 10%, while argmax
+frequency is 8.89%. Midrange shirt probabilities overstate actual frequency; higher
+0.4–0.8 probabilities understate it. No curve fitting was done or authorized.
+Zero-input logits and input-scaling residuals are in i30-brightness-reliability.json.
+They suggest shared bias terms contribute to brightness-dependent clothing decisions,
+but the affine residual varies across images and is not identical to zero-input logits.
+
+Possible next hypothesis (not evaluated): inspect a conditional brightness correction
+for coat/other-clothing bias using an explicit brightness feature and exact zero-input
+bias algebra. Do not fit reliability curves or estimated scaling coefficients, and do
+not assume brightness is harmless class-independent nuisance. Any candidate must be
+hand-authored, measured on natural confirmation and development, and causally checked.
+The incumbent remains the five-bias i17 model, copied through iter-30.pt.
+
+Audit/resumption:
+- Full source replay through 22 verified all 15 then-existing candidates and their
+cached-source selections. No model forwards were rerun by that audit.
+- Portable formula replay now verifies all 21 candidates through 29, with exact tensor
+comparison and source/base/candidate hashes. i13's needed mean activation is preserved
+under diagnostics/replay-inputs/ so bulky caches are not needed for weight replay.
+- audit_prefix.py is now portable to the frozen local backup and performs no model
+work; it can audit after freeze without weakening any editor stop safeguard.
+- remote.py now writes a live STATUS header, runner-state.json, and local snapshots of
+research-state.json and incumbent-state.json after every program. It does not control
+the watchdog or change deadlines. Verified with the read-only prefix audit.
+
+31. Added a disconnected local brightness proxy in unused conv2 channel 4 from
+conv1 brightness channel 3, canceling its bias/DC analytically. All baseline logits
+remain exactly unchanged. Central torso activation correlates 0.895 with raw torso
+brightness. Clothing development mean is 0.676909864. Bright shirts already tend to
+be called coats; dark coats tend to be called shirts.
+32. Fixed quarter-strength correction replaces part of the coat zero-input logit
+contrast with a centered brightness term. Natural confirmation loses two examples;
+development ties exactly (136 rescues, 136 regressions). Dim and bright probes both
+improve, but natural acceptance fails, so rejected. The source comment 'unlabeled'
+is imprecise: the centering mean uses the prespecified clothing label group. It is
+an activation mean, not fitted to accuracy, and the executed source is preserved.
+32b. Cached analysis of the failed shirt offset finds substantial overlap of helpful
+and harmful changes in clothing-logit contrast and number of nearby competitors.
+Practice shows no separation and development only a small one. No contrast-sharpening
+candidate is justified by this evidence.
+32c. Cached reflection structure shows channel-wise equivariance varies greatly.
+Channels 3 and 11 correlate 0.932 and 0.933 with spatially flipped reflected maps;
+some oriented channels have negative correlations. Large asymmetric head norms are
+therefore not alone evidence of a mistake. A further geometric issue is pooling:
+final cells see input centers 4.5,8.5,12.5,16.5,20.5, so naive feature flipping uses
+axis12.5 while the full 28-pixel image reflects about13.5. Investigate this phase
+before imposing a symmetric head. Current incumbent remains iter-32, the five-bias
+model from iteration17. No new model forwards were needed for analyses32b/32c.
+
+33. Exact reflection of model-visible input columns0..25 separates feature phase
+from the full-image reflection. Channels3/11 remain approximately equivariant
+(correlations0.961/0.928), while other channels change substantially. The shifted
+reflection itself sharply harms recognition, showing strong learned position use.
+34. Symmetrized only clothing head maps for channels3/11, with an unconditional
+mean-logit-preserving bias correction. Confirmation84.1000, development83.7960;
+rejected (seven confirmation and28 development net losses). Mirrored accuracy gains
+0.2pp, but clothing reflection-margin RMS slightly worsens0.4510->0.4527. Do not
+expand symmetry blindly. Compact mean-b input and binding are preserved for replay.
+35. Disconnected upper-pocket stencil on normalized first-layer brightness3:
+[[1/3,-1,1/3],[0,0,0],[0,1/3,0]], threshold0.1. Synthetic notch-bottom response0.513
+vs vertical gap0.248; ordinary upper-edge response0.165. The notch bottom lands at
+B row1 center, while row0 mostly sees the upper silhouette edge. Initial row0
+montage shows high responses across bright garments and does not support shirt use.
+35b. At row1 center, class mean response is top0.01776, pullover0.00411,
+dress0.00530, coat0.00404, shirt0.00527. Top-as-shirt0.01663 vs shirt-as-top0.00254.
+This supports testing a modest fixed positive top readout, not the initial shirt
+hypothesis. No logits changed in the disconnected feature investigation.
+Audit through iteration34: all24 candidate formulas replay bit for bit, errors[].
+The watchdog and two-minute backups remained healthy at14:18UTC.
+
+36. ACCEPTED under the existing rule: upper-pocket top readout2 at B[ch4,row1,col2].
+Natural confirmation84.3667% vs84.3333%; development83.8600% vs83.8520%. All-practice
+accuracy ties84.45%. This is only one confirmation and four development net rescues,
+so it is weak editing feedback under repeated adaptive testing, not robust final
+performance evidence. The selected checkpoint now has a structural feature in
+previously unused conv2 channel4, in addition to the five head biases from17.
+36b. Practice changes: two tops rescued and two shirts regressed. Development:
+13 tops rescued, six shirts and three dresses regressed, eight remained wrong.
+Image inspection shows both necklines and printed patterns drive the cue; its
+semantic specificity is partial. Preserve these counterexamples. Do not increase
+the gain merely because this one test passed.
+37. Exact unconditional mean conv2 preactivation correction added to the earlier
+brightness2->3 DC-matched consolidation, preserving the selected pocket feature.
+Confirmation ties84.3667%; development falls83.8600->83.8120 (129rescues/153regressions).
+Rejected. The mean first-layer residual0.01331875 does not explain all consolidation
+damage; spatial/image variation and nonlinear pooling remain. Compact mean-a input
+is bound to source/cache hashes and preserved for formula replay.
+
+Current incumbent iter-37.pt equals i36-pocket-top-readout.pt; SHA256
+235ed68f20e071f8a15ea12d46e7f7b03998775fe43a4cb33b5661eb1a02bc35.
+Current caches: i36-pocket-top-practice; development diag i36-pocket-top-development.
+All conv1 tensors remain initial, so initial development A cache is compatible.
+Audit through37: all27 candidate tensor formulas replay exactly; prefix/source/data/
+ID/selection hashes pass. 74probes,2357batches,1196026image evaluations (16 partial
+cached-A probes; synthetic examples included), reported forward time64.3193seconds.
+Next direction: inspect footwear confusions and their existing spatial/channel
+contributions. Most work so far addressed clothing; footwear had only bias control.
+Goal remains active; editing stop20:27:31UTC, independent watchdog owns finalization.
+
+37c. Footwear error inspection: many sneaker-as-boot images are high-top sneakers;
+several boot-as-sneaker images have low cuffs and visible under-arch heel gaps.
+Existing boot-vs-sneaker contributions suggest channels5/8 may encode heel shape.
+38. Fixed under-arch filling/cutting control on1200 practice footwear examples.
+Montage shows the fixed rows21:26 miss the actual sole in several low shoes;
+small average effects on missed boots cannot establish missing heel sensitivity.
+39. Repeated with each patch aligned to the last foreground row (>0.15), using
+same-height toe pixels to fill and zero to cut. Cut changes boot-minus-sneaker
+margin +1.453 on sneaker-as-boot, +0.867 on correct boots, +0.513 on missed boots.
+Channels5/8 carry positive cut responses; other channels often oppose them. These
+semantic image interventions diagnose computation; their accuracies select nothing.
+39b/c. Natural development hard groups do not support simple amplification of these
+channels: channel5 whole-map contribution is -0.150 on sneaker-as-boot vs-0.142 on
+boot-as-sneaker; lower-right contribution0.203 vs0.201. Raw feature-position differences
+also overlap. No gain/position reweighting candidate was authored from those data.
+40. Next diagnostic candidate uses a three-cue conjunction (dark cavity + bright
+above + bright right) built from existing first-layer channels4 and3. No readout;
+it is an alternate use of conv2 channel4 and must pay the selected pocket feature's
+small gain if ever retained. Synthetic edge controls are essential because the
+negative-DC first-layer channel4 is also orientation-sensitive.
+
+40 result: ideal conjunction responds0.3 in heel cells of the synthetic cavity,
+but a flat sole produces a global upward-edge response1.20. Natural high responders
+include sandals/printed sneakers. The conv1 darkness proxy exceeds its black-field
+baseline on bright upward edges, violating the ideal Boolean interpretation.
+41. Subtracted the exact positive-bottom-row DC gain of conv1 channel4 times local
+brightness below, shifting the center so the below cue fits the3x3 kernel. Same1.5
+conjunction threshold. Flat sole, uniform fields and vertical gap now give zero;
+heel cavity peak0.109, but closed stripe still0.120. Thus selectivity is incomplete.
+Natural hard-boot mean0.122 vs high-sneaker mean0, but the large hard-boot response
+is dominated by printed boot3749. Correct sneaker high responders still have dark
+sole stripes. Do not infer a useful boot readout from group means alone. Unselected.
+41b. Saved first-layer brightness, dark/edge and right-edge maps for3667,3748,3830,
+3749,3854,3168 to locate missing-cue/stripe failures before any further circuit edit.
+The selected model remains the iteration36 pocket model, copied through iter-41.
+41b inspection: thin-heel cases3667/3748/3854 have visible A6 right-edge peaks;
+A3 blurs the narrow heel and A4 clips near bright material above the cavity. The
+printed boot3749 and sneaker3168 also have strong edge/stripe responses, so simply
+using A6 is not enough. Possible next diagnostic: DC-corrected normalized A6 as
+the right-wall cue, with the existing below-brightness inhibition and unchanged
+conjunction threshold. Test thin heels and closed stripes explicitly; no readout
+or strength tuning until selectivity is established. Current incumbent unchanged.
+Audit through41: all29 candidate weight formulas replay bit for bit. Source/data/
+sample-ID/ledger/selection audit passes:82probes,2387batches,1208843image evaluations,
+16cached partial probes,69.1769reported forward seconds. Synthetic interventions are
+included in these counts. No author assets, later weights or final evaluations read.
+Independent watchdog heartbeat and backup return codes were healthy at14:36UTC.
+
+42. Right-wall cue replaced by DC/bias-corrected first-layer edge6 normalized by
+its signed horizontal step gain. Two-pixel synthetic heel response rises to0.319;
+flat sole/vertical gap remain0, but closed stripe0.132 persists. No readout.
+43. New representation branch starts from the measured mean-centered consolidation
+(i37), replacing freed conv1 channel2 by ReLU(1-mean3x3(image)). This bounded darkness
+has no upward-edge overshoot; max pooling preserves dark extrema. Cavity formula:
+dark center +half brightness above +half right-edge evidence -brightness below -1.5.
+Synthetic heel0.324, closed stripe0.211 (in row3; row4zero), flat sole0. Natural
+correct-sneaker feature mean falls0.0245->0.00882; correct boots0.105, missed boots0.103.
+High-responder montage now shows real heels in boots/sandals rather than mostly
+printed soles. Some sneaker contours and closed stripes remain confounds; the
+feature is not a perfect morphology detector. Initial A caches are invalid for
+this branch because conv1 channel2 changed.
+44. One fixed readout trial: -2 times the lower-right four cavity cells to sneaker
+score. Sandals also have heels, so this is evidence against sneaker rather than an
+unconditional boot boost. The disconnected branch is measured on development to
+expose consolidation and lost-pocket costs. Acceptance still requires strict
+confirmation gain and nonregressing total development accuracy. No gain sweep.
+44 result: bounded-darkness heel readout alone24rescues/9regressions on development
+(+15), but its branch costs31examples, leaving total-16. Confirmation ties84.3667.
+Rejected. The physical feature has measurable value, but does not repay capacity cost.
+45. Same readout transferred unchanged to the original-first-layer circuit42.
+Readout alone19rescues/17regressions (+2), lost-pocket cost4, total-2 development;
+confirmation ties. Rejected. Extra stripe responses erase most of the benefit.
+45b. One exact square kernel-moment solve for first-layer2 using channels3/6/7
+(no data-fit coefficients):[0.26703694,0.46592152,0.33024767]. Matches DC,x,y moments,
+but pooled reconstruction RMS0.09346 exceeds DC-only0.08569; centered RMS also
+worsens0.08559 vs0.08464. No model edit or alternate-basis sweep pursued.
+46. Diagnostic clamp A4<=its black-field bias0.36514 loses204development examples,
+mainly coats/shirts; confirmation83.7667. Existing upward-edge overshoots are useful,
+so do not replace that path globally just to create a cleaner darkness feature.
+47. Exact bounded copy using first-layer2 as a zero-bias duplicate of first-layer4:
+maxpool ReLU(u+b)-maxpool ReLU(u)=min(maxpool ReLU(u+b),b). Verified maxerror5.96e-8.
+Original A4 consumers stay unchanged; only the new cavity circuit uses the copy.
+Synthetic behavior remains essentially the same as bounded-average darkness43,
+including the closed-stripe response. No readout selected; capacity cost remains.
+47b. New direction: second-layer brightness redundancy, using unlabeled cached
+activations and existing weights only. B3/B14 correlation0.988740; B3/B6 0.920407;
+B6/B14 0.924661. At a uniform intensity0.5, exact active-branch slopes/intercepts:
+B3 slope3.63398695 intercept0.16123292; B14 slope4.02699232 intercept0.11261742.
+Next single candidate: consolidate head readout of B3 into B14 with their weight-
+derived slope ratio; restore mean logits using the unconditional development mean
+B maps (no label fit). This could free a second-layer feature without altering the
+first layer. High correlation is only motivation; natural checks must decide.
+Current selected model remains iteration36, copied through iter-47.pt.
+Audit through47: all34 candidate formulas replay exactly; provenance audit passes.
+96probes,2928forward batches,1482876image evaluations,21cached partial probes;
+reported forward time84.4316seconds. No final/reference data read.
+48. B3->B14 consolidation used exact active-branch DC slope ratio0.90240723,
+transferred the head, and preserved unconditional mean logits. Confirmation lost9
+examples, development lost2; rejected. Bound mean-B artifact preserves replay.
+48b. Fixed equal-mixture analysis reduced ideal centered readout error RMS from
+0.04940 to0.02148. No coefficient sweep or candidate scoring in this diagnostic.
+49. Balanced conv2 kernel merge followed by exact mean-preserving head merge:
+actual pooled feature differs from average of pooled originals (RMS0.01560),
+actual logit error RMS0.02236. Confirmation lost4, development lost9; rejected.
+Mean-old/new/ratio artifact is source-bound for portable formula replay.
+50. Existing pocket B4 lower-right response counters synthetic closed sole stripes,
+but is mostly absent on real heel-readout regressions. No paired readout added.
+Full selected development A/B/Z cache i50-pocket-footwear-development is available.
+50b. All16-channel activation atlas saved with top8 label-independent maxima and
+exact10x10 receptive-field boxes. High activation does not prove causal importance.
+50c. Existing B2 upper-minus-lower right-sleeve contrast reinforces top/shirt errors:
+development top-as-shirt mean0.046 vs shirt-as-top0.377; no amplification authored.
+50d/e. Original shirt-offset boundary decomposition erroneously included unchanged
+shirt->shirt self-transitions. Corrected immutable50e skips competitor6; all other
+rows and model results unchanged. Development rescues/regressions: top135/165,
+pullover157/217,dress19/25,coat124/164. No narrower shirt boost justified.
+50f. First8 near-boundary images per top/shirt truth/prediction group show varied
+collars, printing and shapes. No consistent collar-only rule in this small sample;
+this is not proof of label noise or irreducibility.
+51. Project dominant brightness conv1 filter3 to nonnegative coefficients while
+preserving total DC gain; bias unchanged. Practice +3 examples but confirmation
+ties. Development46rescues/47regressions (-1). Rejected; incumbent remains36.
+All first-layer tensors remain initial; initial A caches remain compatible.
+Audits through51 pass:38/38 candidate formulas bit exact,105probes,3443batches,
+1744887image evaluations,25cached partial probes,100.67185 reported forward seconds.
+These cover editor-visible data only; no final/reference assets accessed.
+51b. Investigating existing upper-pocket response on bag handles with cached natural
+hard-group statistics and first-ID images. No new coefficient or candidate yet.
+51b result: pocket mean on development correct bags0.097, missed bags0.023,
+false bags0.054; practice same ordering. Handle-only boost not justified by this.
+52. One fixed bag head bias -0.25: practice2rescues/5regressions, confirmation-4;
+development32rescues/28regressions (+4). Rejected under fixed acceptance rule.
+Counts of false positives do not suffice to predict local boundary improvement.
+52b records pocket responses on changed examples, without scoring any new rule.
+52b result: development pocket mean0.037 on offset rescues versus0.024 on
+regressions, nonzero on only9/28 regressed bags (practice1/5). No combined
+pocket/bias candidate justified. Bag branch closed. Resumable state updated52c.
+52d. Weight-only spatial moments: first-layer brightness2 vs3 has centroid delta
+(x,y)=(0.51525,-0.06066)input pixels; divide by stride2 for pooled-map displacement.
+52e. Fixed centroid-derived bilinear shift, without displacement fitting, reduces
+cached A2 reconstruction RMS0.08569->0.07743 development and0.08555->0.07722practice.
+53. Implemented phase transport of channel2 conv2 taps into channel3, clamping mass
+at3x3 support edges, preserving DC and unconditional mean preactivation (maxerror
+1.79e-7). Confirmation lost8 and development lost28 examples; rejected. This is
+worse than mean-only consolidation37 (-24development), despite better ideal pooled
+reconstruction. No further displacement or gain sweep. Compact mean_a preserved;
+portable weight auditor extended for53.
+54. Returning to a specific unresolved shoe confound: synthetic closed-stripe
+response occupies row3 for bounded darkness and both3/4 for original darkness.
+Shallow true heels occupy row4; deep heels are a known counterexample. Capturing
+original-cavity development B and comparing fixed upper/lower rows on prior
+rescues/regressions. No new readout or accuracy-based location selection yet.
+54 result: original heel readout regressions have lower-minus-upper response0.396
+versus0.094 on rescues. All9 bounded-dark regressions have zero upper response;
+height contrast cannot remove these. No height-readout candidate. The first54
+summary failed on an empty practice regression group after its successful probe;
+immutable54b resumes that exact cache, handles empty groups, and closes iteration
+without repeating forwards. Original54 source and failure log preserved.
+55. Mean-preserving removal of first texture5 consumers loses44confirmation and
+330development examples (464rescues/794regressions). Sandals -202, shirts -108;
+tops gain67, boots48, bags25, but global cost is substantial. Rejected. Low
+activation amplitude does not imply dispensability. Source-bound mean_a saved.
+56. New cavity uses conservative inverse max-pooled brightness3 for darkness,
+with the same above/right/below conjunction. No first-layer capacity cost.
+Synthetic true heel0.06641, closed stripe0, missingrightheel0, uniforms0. Natural
+correct sneaker mean0.000459 vs missedboot0.004328; prior45rescues mean0.01747,
+prior45regressions0.000335. Coverage is low:5/19 priorrescues,1/17 regressions active.
+57. Exact same fixed-2 sneaker lower-right readout as44/45. Readout alone gains2
+practice and1development examples, with0regressions; full branch loses3development
+because it removes the pocket benefit. Confirmation ties84.3667. Rejected.
+Audits through57:43candidate formulas replay bit exactly; provenance passes for
+117probes,4072batches,2064898image evaluations,36cached partial probes. Reported
+forward time124.2141seconds. No author/reference data accessed.
+Additional cached-analysis binding audit passes23analysis rows through52e, indexing
+306editor artifacts and resolving23unique declared input hashes. It verifies
+source bytes and hash bindings, not semantic correctness or completeness of
+declared dependencies. Author/reference assets are explicitly excluded. Corrected
+50d/50e records both remain preserved.
+57b. Decomposing the already observed texture-disconnection score changes, since
+tops gained67development examples while shirts/sandals suffered. This computes
+existing per-channel logit differences on documented groups, not new edited
+predictions or a ranked candidate search. Any class-specific duplicate would need
+to pay the measured second-layer consolidation cost and preserve inherited weights.
+57b result: top score rises more on132new false tops(+0.3087mean) than on85
+rescued true tops(+0.2184). Existing sleeveB2 contributes+0.05985 vs+0.04651;
+necklineB12 effect is tiny. Top-only clone is not justified. Next inspect first
+texture5 receptive-field patches: low-amplitude high-frequency response may encode
+useful edge/strap junctions, consistent with major sandal harm on disconnection.
+57d. First-layer5 atlas (exact4x4 pooled receptive-field unions) shows bright
+anti-diagonal corners around dark sandal strap openings, garment edges and print
+junctions. Calling this path merely texture/noise was incomplete; its geometry
+is consistent with the severe sandal/shirt damage in55.
+57e. One per-cell cavity cap0.5, derived from ideal unit-valued conjunction response,
+leaves all19original-readout development rescues unchanged, changes7/17regressions,
+and changes none of the practice rescues/regressions. Within this fixed branch,
+clipping moves only sneaker score toward its disconnected value: no new correct
+cases can arise outside prior rescues/regressions, so readout gain is at most9
+net development examples. Additional B3/B14 consolidation costs9 plus removed
+pocket cost, with interactions not bounded by this calculation. No cap candidate
+was justified; no cap-level sweep. This is not a universal bound on learned proxies.
+58. Based on57d paired-corner geometry, one180-degree parity projection on first
+filter5 preserves DC and anti-diagonal orientation while removing first spatial
+moments. Bias/consumers unchanged. New first-layer forwards used; old A cache is
+invalid for this candidate. Natural acceptance decides; no symmetry-strength sweep.
+58 result: confirmation ties, development219rescues/233regressions(-14); rejected.
+58b: parity reduces A5 mean0.076663->0.070788(-7.7%), shifts mean logits bag+0.13636,
+boot+0.09163,sandal-0.06722. Geometry and induced output offset are confounded.
+59: restore exact unconditional development mean logits with one head-bias
+subtraction of observed58-minus36 mean. No labels or tunable coefficients used.
+Selected: confirmation+2examples (84.4333%), development212rescues/201regressions
+(+11,83.8820%). All practice15rescues/17regressions(-2,84.40%); screen loses4.
+Mean logit preservation maxerror4.77e-7. Small mixed adaptive result; no hidden data.
+New selected hash28996d6e1d24f7002921fedb45351ad506305e61f757ca2188260ac51f5247aa.
+FIRST LAYER CHANGED: initial A caches invalid; use i59-centered-parity-* caches.
+All45 candidate formulas through59 replay bit exactly, including bound59 mean input.
+59b paired inspection: development rescues/regressions by true class were
+[15,4,17,16,69,17,35,35,4,0] / [10,6,56,19,1,4,67,5,12,21]. First-ID montages
+show heterogeneous clothing and footwear, with no single demonstrated visual
+explanation for net gain. Confirmation13rescues/11regressions, screen2/6.
+60. New first-filter5 half-turn equivariance maxerror1.19e-7,RMS1.67e-8 versus
+old max0.36990,RMS0.07984. This verifies the filter computation, not whole-model
+rotation invariance. One-pixel translation practice accuracy old36/new59:
+right82.05/81.95%, left82.425/82.75%. Mixed robustness; no transformed-data selection.
+61. Rechecking old pocket component after the new parity edit, since its original
+net gain was tiny. One exact readout removal (2->0), no strength sweep. Probes use
+new parity59-compatible A caches; original A cannot be used for current model.
+61 result: pocket removal loses1confirmation and5development (7rescues/12regressions).
+Retained. Audits through61 pass46formulas,129probes,4426batches,2244898image evals,
+40cached partial probes,137.0524reported forwardseconds. Analysis bindings pass
+28rows through59b, with34unique input hashes; new61b pending next audit.
+61b: among19boots newly changed to sneaker, inverse cavity is zero on all; original
+cavity mean0.02547. Among34rescued sneakers from boot, inverse cue also allzero,
+original mean0.03257. No targeted heel transplant supported. Compatibility of these
+isolated old B4 features was proved by their unchanged used first-layer inputs;
+full old A caches were never used to execute the new current model.
+Cache backup started15:56:07UTC, current600s invocation still live at15:59:58 with
+489MB local. Future invocations extended to3600s (bounded before editing stop),
+compression/partial resume enabled. Independent watchdog unchanged and owns finalization.
+61d: ankle-height signal reinforces errors. Development missedboots vs falsely
+boot-labelled sneakers have B14upper-right-minus-left2.537 vs3.007 and pixel-height
+contrast6.30 vs7.83. Hard cohorts overlap; no height readout authored.
+62: half-intensity control on selected59 reduces A5 active fraction0.57518->0.41175.
+Exact pooled threshold formula ReLU(0.5*A+0.5*bias) verifiedmaxerror2.98e-8.
+Whole-model accuracy84.40->79.65%; this does not isolate all loss to that filter.
+63: one zero-bias A5 candidate with predeclared mean-logit correction. Raw intermediate
+was ineligible for selection. Centered result loses3confirmation/44development;
+rejected. Physical contrast homogeneity alone does not ensure natural improvement.
+64: normalized adjacent falling/rising edge coincidence, vertically averaged,
+detects1/2/3pixel dark gaps (peaks0.753/0.819/0.554), rejects tested single edges,
+horizontal lines and stripes. No first-layer capacity cost. Correct trouser lower
+center mean0.642, missedtrouser0.0389, correctdress0.00356, false-trouser dress0.0164.
+65: transfers unchanged earlier2*meanlowergap-0.3 trouser readout. New feature replaces
+pocket, whose loss remains in acceptance. Disconnected64 is exactly equivalent to
+measured61 by tensor proof (only unused conv2out4 differs); no redundant controlforward.
+Cache backup attempt1 timed out after600s and retained completed files. Attempt2
+compressed incremental copy succeeded at16:08:50UTC, local cache about6.8GB. No live
+backup worker remains. Snapshot hash verification follows current65 and incremental
+catch-up. Watchdog/finalization unchanged; activation caches can be pre-copied safely.
+65 outcome: confirmation84.4000%, development83.8620%; rejected. Readout alone14rescues/
+19regressions, plus5-example pocket cost. 65b analysis failed an overly tightfloat32
+roundoff assertion; immutable65c proves unchanged otherchannels exactly and score
+identity within data-dependent summation error bound. No repeat forwards. Of16regressed
+trousers,15have zero gap; folds/touching legs defeat categorical gap-absence penalty.
+66 positive-only component removes absence penalty without gain/offset search. Alone
+12development trouser rescues/10regressions (+2), but pocket cost5 yields-3 total;
+confirmation loses1. Rejected. 66b fixed midfoot gap does not separate hard footwear:
+missed sandals respond, but sneaker logos and boot seams respond too. No sandal readout.
+Audits through66:51/51formulas,139probes,4859batches,2464912image evaluations,45partial,
+154.166reported forward seconds;32analysis binding rows, zero errors. Cache snapshot
+verification pending completion of incremental backup begun16:23:52UTC.
+Cache incremental attempt3 completed16:27:54UTC. SHA256 verification at16:28:22UTC
+matches95cachefiles,8045564760bytes, against remote analysis audit snapshot through66.
+67: paired slit endpoint caps. Midfoot region sum1.638309 unchanged under upper/lower
+closure. Exact same10x10 receptive fields yield bit-equal allchannel B values; only
+end cells carry closure evidence. Identical grayscale hole/paint renders remain
+identical representations. No sandal readout or new candidate. Incumbent59 retained.
+67b: normalized DC-removed edge1/reflected-edge6 mismatch norm1.132 vs individual
+norms0.945/1.280. Pooled proxy mismatch RMS0.09227; correct/wrong groups overlap,
+with no consistent error association. Saved mirror cache reuse restricted to
+explicitly verified unchanged first-layer1/3/6; no old full-A execution.
+68: fixed half projection pairs normalized DC-removed opposite-edge kernels under
+horizontal reflection, preserving each original DC and horizontal first moment.
+Predeclared exact unconditional mean-logit preservation; raw intermediate ineligible.
+Confirmation84.4333->84.1667 (-8); development83.882->83.810 (176rescues/212regressions,
+net-36); allpractice12rescues/18regressions. Rejected. Means preserved to4.77e-7.
+This says learned edge differences contain useful structure; no strength search.
+Current firstlayer remains selected59, current caches remaini59-centered-parity-*.
+Compact68 mean input and formula-audit support preserved. Audits/cachecopy refreshing.
+Audits through68 pass53formulas,143probes,5064batches,2568918image evaluations,
+45partialprobes,159.401reported forward seconds;33analysis binding rows. Latestcache
+snapshot98files/8427072437bytes hashverified16:34:57UTC. No cache worker remains.
+69 factorial intervention diagnosis: only projected firstlayer1 loses20development
+(after unconditional mean-logit centering), firstlayer6 loses1. Edge1 classnet shirt-62,
+coat+46,top+15; edge6 shirt+22,top-21. Bothprojection loses36. Interaction logitRMS
+roughly0.0033-0.0055. No intervention checkpoint selected; no mixing sweep. 2additional
+logged partialprobes,196batches,100000image evaluations. Adds1analysis row, no caches.
+Next investigate whether preservedDC/xmoment but alteredymoment changes edge tilt;
+do not assume kernel asymmetry is nuisance. Current59 remains unchanged through69.
+69c:68 changed verticalmoments1:-0.4154->-0.6469,6:-0.5535->-0.4076.
+Vertical components account2.114percent of squared weight changes. Largest A1 changes
+occur at collars/shoulders/hems and patterns in both harmedshirts/rescuedcoats; no
+unique causal interpretation from montage. Errorgroup RMS0.05778 vs0.05710 overlaps.
+70 fixed opposite-edge pairing with originalDC,xmoment,ymoment allpreserved. Exact
+unconditional mean-logit correction predeclared; raw intermediate ineligible. Result
+confirmation84.0667(-11),development83.796(-43;162rescues205regressions). Compared68,
+56rescues63regressions; restoringtilt did not recover performance. Rejected. Close
+this symmetry branch without mixing/threshold sweep. Current59 unchanged through70.
+70b new fixed anatomical diagnostic: B14 lower lateral occupancy minus waist lateral
+occupancy at rows4vs2 andcolumns0/4. Inspectactualtop/dresserrors; no readout yet.
+70b fixedB14 lower-minus-waist lateral occupancy: missedtops asdress mean+0.4766,
+correctdress+0.0976, dressastop-0.0102. Cue reinforces top/dresserrors; imagegroups
+include sleeveless/longtops and shortdresses with overlapping shapes. No top/dress edit.
+70c coat/dress and coat/shirt boundaries separate in the expected direction, while
+coat/pullover overlaps. Nearfalse-dress contrast-0.0407 vs nearcorrect-dress-0.0803
+has wrongdirection, so no dressreadout. Coat-only fixedtest motivated by narrowerboundary.
+71 mean-centered quarter-scale waist-minus-hem readout forcoat: confirmation ties,
+allpractice+3, development103rescues/123regressions(-20). Rejected. Rescues mostly
+70coats, but loses44coats/38shirts/26dresses. Groupmeans did not ensure boundary gain.
+72 new disconnected relative neckcontrast ReLU(.9*surround-uppercenter), replacing
+absolute ReLU(surround-uppercenter-.1), algebraically correcting firstbrightness3bias.
+Same support geometry, no threshold/gain/location search. Causal bright/darkcontrols
+and natural practice hardgroups precede any readout. Current59 stillselected.
+72 synthetic relative-neck response bright/darkdeep0.5508/0.1333 versusold0.5127/0.0488;
+darkshallow0.01183vs0. Filledbody/uniformrejected, butdarkverticalslit0.0751vs0confound.
+Practice meannew top-as-shirt0.02214 vs shirt-as-top0.01564; top-as-dress0.02950 vs
+false-topdress0.05020. Mixed semantic evidence. One unchanged originalgain/locationtest.
+73 sameheadgain2/locationrow1col2 with predeclared unconditional mean-logit correction.
+Confirmation84.4333->84.3000(-4),development83.882->83.868(-7;39rescues46regressions);
+allpractice2rescues5regressions. Rejected. Raw calibration intermediate tieddevelopment
+but was ineligible by predeclared design; no posthoc selection or offset tuning.
+73b pending exact observed feature/bias decomposition; thenaudits/cacheverification.
+73b: raw73 unchangeddevelopment17rescues17regressions; ineligible. Predeclaredmean
+correction subtracts0.0572551 fromtop. Centeredrescuedtops7 havefeatureincrease0.09929,
+regressedtops38 have0.000545, rescuedothers32 have0.00425, regressedothers8 have0.11772.
+This is an absence-effect tradeoff, not evidence for retuning the offset. Onlytoplogits
+changed, otherclassesbitexact; observedfeature/bias decomposition maxerror1.65e-6.
+Audits through73 pass59candidateformulas,156probes,5784batches,2934938imageevaluations,
+53partial,178.469reportedforwardseconds;38analysisbindingrows. Local CPU replay via
+.venv/bin/python overnight_lab/audit_local_formulas.py reproduces59/59exactly under
+2.15.0+cpu, while remote2.12.1+cu130 also passes. Preserves backed-up remoteauditreport.
+Cache snapshot107files/9599865362bytes hashverified16:55:28UTC. Allworkerhandlesclosed.
+74 source authored but NOT EXECUTED: brightness3 cap at normalized0.5 versushalf-gain
+control, with predeclared descriptivemean corrections and no candidate selection.
+Exact saturation min(A3,cap)=A3-ReLUcopy(pre3-cap), including maxpool commutation.
+It needs anotherfirstchannel; any weightrealization must explicitly paybrightness2
+consolidationcost, and remeasurethatcost on currentparity59. Do not silently claim
+an activation intervention as a validweightcheckpoint. Gain/cap sweeps prohibited.
+74 two predeclared activation controls, not candidate edits. Brightness3 midpointcap
+1.22672 withunconditional mean-logit restoration: development83.7000(-91;776rescues/
+867regressions), confirmation84.0333(-12). Half-gain control centereddevelopment83.612
+(-135;731rescues866regressions),confirmation83.8667(-17). Saturation loses335netcoats
+while rescuing273netshirts; neither warrants a fullweightrealization/cap sweep.
+75 running fullfeature measurement on all10000development coats/shirts for exact
+existing-channel coat-minus-shirt margin decomposition and first-ID image cohorts.
+75 clippingreplay on10000coats/shirts matches74logitsbitexact; channel margin
+decompositionmaxerror4.17e-6. Rescuedshirt-from-coat194 vsregressedcoat-to-shirt264
+have almostidentical16channel marginchanges andmeaninputbrightness0.46276vs0.46504.
+MontagefirstIDs shows overlapping garment appearance. No restrictedbrightnessroute.
+76 narrowgap feature cannotreplaceupperneck: zero on synthetic4pixelnotches andslits,
+inactiveon11/12development pocketrescuedtops andall2practice rescues. No neckreadout.
+76b reverse sharing also unsupported: existingpocketlowercue zero onbothpractice
+gap66rescues; developmentmean0.01085rescues vs0.01063regressions. Existingpocketmissed
+trousersasdress0.00453 vsfalse-trouserdresses0.01881 reinforceserrors. No sharingedit.
+76c existingA0-minusA7 orientation reinforces difficultshoeerrors. Rawpixel normalized
+horizontal-minusverticalcurvature appears to separate sneaker-as-sandal0.6917 from
+sandal-as-sneaker0.4400, but unnormalized differences areclose. 76d decomposesorientation
+fraction andtexture-density/brightness tocheck thatconfound beforeconstructingafeature.
+76d correctedinterpretation: hard sandal-as-sneaker vs sneaker-as-sandal horizontal
+fractions0.67559/0.67654 essentiallyequal. Raw normalizedorientation separation came
+frombrightness0.4277/0.3073 andtotalrelativecurvature1.276/1.933. Existingparity5relative
+texture0.1855/0.2954; easycorrectsandals0.3571 andcorrectsneakers0.1379 show that simply
+amplifyingthiscue would reinforce existing class confounds. No lacefeature/readout.
+77 exactwhole footwear17offset removal: confirmation-1,development-46 (68rescues114
+regressions), despite allpractice+5. Currentfootwearbiasblock retained; nolevelsearch.
+78 current horizontalnatural/left/right equalconsensus: rawdevelopment83.334,
+mean-restored83.450(-216), practice83.75(-26),confirmation83.60(-25). Not aneligible
+architecture; evendescriptive naturalbehavior worsens. No smoothing/shift-weight edit.
+Newaudit_selection.py reconstructs all5acceptedtransitions from canonical natural
+predictions, excluding transforms/interventions. Allpassedstrictconfirmationgain and
+nonregressingdevelopment. Fixed5258parameters; final-current changed341tensorelements,
+including250headentries becauseinitialdeadchannel4readouts werezeroed thenreused.
+Initial-to-current:practice84rescues73regressions(+11),screen17/24(-7),confirmation67/49
+(+18),development1074/753(+321). Descriptivepaired95percent intervals(pp):practice
+[-0.339,0.889],confirmation[-0.103,1.303],development[0.475,0.809]. Notadjustedforadaptive
+selection; developmentoriginaltraining, so finalreserveddataessential.
+Audits through78 pass60formulas,166probes,6319batches,3206948imageevaluations,59partial,
+192.884reportedforwardseconds;45analysisbindingrows. LocalCPU60formulasbitexactunder
+2.15.0+cpu versusremote2.12.1+cu130. Backupfinished17:22UTC; hashverificationrunning.
+79-clothing-offset-component.py authored but NOT EXECUTED: one exactreversalof16
+pullover+.25/dress-.25 to test existingcomponent afterlaterparity. No bias-levelsweep.
+Cache snapshot111files/10052044579bytes hashverified17:22:40UTC against78manifest.
+All audit/copy/verifier/remoteprogram handles terminal. Researchstate updatedvia78b.
+
+79 clothing-offset reversal after parity loses9confirmation/103development, allpractice-12.
+80 pure zero-DC diagonal5 projection with predeclared unconditional mean-logit preservation
+loses10confirmation/173development. Flat fields rejected correctly; learned DC still useful.
+80b exact centered channel score decomposition (maxerror6.68e-6),12750near-boundaryexamples:
+smallest learned6/12 marginRMS.1765/.1786 versus pocket4.0491. No spare inferred from rank.
+81 fixed16 geometric controls:6strongverticalbar/upperbrightness/diagonals;12stronghorizontal
+bar/lowerbrightness. Always-active6 is not simply brightness. No brightness replacement.
+81b fixed centerline contrast authored and running; diagnostic only, no readout fitting.
+Local editor-data-audit passes editor schema,float32range,labelbalance,source uniqueness,
+practice/dev sourceintersection0 and173loggedhashes. Source mapping not independentlychecked.
+No author/reserved/full-original reads. All reports saved in overnight_lab.
+81b fixed centerline shape: developmentpullover-as-coat-.0258 vscoat-as-pullover-.0450,
+reinforcing wrongpredictions despitecorrectpullover-.0592 vscorrectcoat-.00265.
+Shirt-as-coat-.0290 vscoat-as-shirt-.0170 overlapswide;practice evenreverses. Montage
+first8IDs pererrorgroup shows garmentswithambiguouspatterns. No new headedit.
+82 opposite-diagonal response equalaverage authoredlocally, NOT YET EXECUTED. Current5
+halfturnsymmetry preserves diagonalhandedness. Reflectfull28input andfirstlayer13poolto
+measure oppositekernel exactly, then fixedaverageA5 andunconditionalmeanlogitrestoration.
+Diagnostic only; physicalrealization needsa secondfirstlayerchannel andcapacitycost.
+63formulas replaybitexactonremote2.12.1+cu130 andlocal2.15.0+cpu; prefixthrough81
+174probes/6632batches/3364972images/61partial/202.036forwardsec;selection5transitionspass.
+Auditbindings through81b pass47rows/721editorartifacts/72uniqueinputhashes; diagnostics/i*.json
+indexed to resolve immutable81control report usedby81b. Scope declaredhashesonly.
+Cachecopy completed17:44UTC; fresh81snapshotverification launched17:49UTC.82 launched
+after81c auditstate refresh; activationdiagnostic only, no candidate selection.
+Cache snapshot118files/10815147652bytes hashverified17:49:44UTC; errorsempty.
+82 equal-opposite-diagonal average: A5/opposite correlation.4555dev,.4560practice,
+responseRMSdifference.09087. Syntheticmain/antilinepeak.24277/.49036. Unconditionalmean-
+restoreddevelopment83.874(-4;117rescues121regressions),practice84.45(+2),confirmation
+84.3667(-2). No implementation warranted before additionalfeature-slot cost. No sweep.
+Existing64 practicegapmiddlecenter missedcoat-as-pullover.000004 vs falsecoatpullover
+.012115; cuealreadyabsent in hardgroup, so no duplicateplacket probe or headedit.
+83 joint tangentialline projection authored: averageC1filter0withinrows and7withincols,
+preserveperpendicularprofiles/DC/bias, then exactunconditionalmeanlogitcorrection.
+Singlepairedhypothesis, nochannel-subset/strength/thresholdsweep. Startingnow.
+83 line-profilecontrols horizontalmaxerror3.58e-7,vertical0. Rawdev83.862.
+Centeredconfirmation84.500(+2),development83.876(-3;100rescues103regressions),practice
+84.5(+4). Strictdevelopmentnonregression fails; rejected. No channel subset or strength
+sweep. Means restored4.77e-7. Formulaauditor now supports compact83; nextreplaypending.
+83b fixed existingpocket4 forefoot region meanrows2:4,cols1:3 toinspect enclosed dark
+sandalstrap openings. Distinctfrom oldlower-rightheelcue; no newlogits or forwards.
+Cache83incrementalcopy running after118file81snapshot was fullyverified.
+83b forefootpocketcue mean missed-sandal-as-sneaker .079935dev/.087781practice,
+false-sandal-sneaker .059872/.057607; near-sandal nonwinners true sandals .07274,
+sneakers .05053,boots .07045. First-ID montage shows actualopenings butboottextureconfound.
+84 single centeredgain2 forefootreadout ACCEPTED: confirmation84.5(+2),dev83.894(+6;
+16rescues10regressions),practice84.475(+3;3rescues0regressions). Meanforefoot.041492965,
+headbias5subtract.08298593; four headweightsclass5/channel4rows2:4cols1:3 plus.5each.
+Developmentrescues13sandals/3bags; regressions3sandals/5sneakers/1bag/1boot. Meanlogit
+error0. Currenthash c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e.
+New referenceZ/caches i84-centered-forefoot-practice/development.59A/Bremaincompatible
+but59Zstale. Oldconditionaluncertainty deleteduntilnewselectionaudit. No gain/offsetsweep.
+Fresh66formula/provenance/selection/bindingaudit chain launchedthrough84; pending.
+Audits through84:66formula candidates bitexactlocal+remote;185probes,7156batches,
+3630988imageevals,65partial,220.078forwardseconds.6acceptedtransitionspassselection.
+49analysisbindings/764indexededitorartifacts/77uniqueinputhashespass. Cache124files/
+11578191236bytes hashverified18:08:17UTC. All audit/copy/verifierworkersclosed.
+84a strictheadformulatolerance2e-6 failedwithoutnewforwards or reportwrites.84b measured
+3.43e-6practice/4.05e-6development discrepancies on logitsnear-16; allA/B and otherclass
+logitsbitexact.84c correctedwithstandardgamma401float32absoluteaccumulationbound and
+preservedfailure. Mean84sandalchanges:13rescuedsandals+.1651,3rescuedbags-.06766,
+3regressedsandals-.06493,7regressedothers+.10572. Images showlaceholes/logos/hardware,
+notmerelyupperboundaries, so a symmetriccurvature correction is notsupported.
+84d historical51brightnesspositivity: meancontrastdriftRMS.00656 vs centered.01886,
+meanclassshiftup.01505. OriginalDCpreservation didnotpreservepooledoutputmeans.
+85 startingone unchangedpositivity/DCprojection on current84 withpredeclared exactmean-
+logitpreservation. Syntheticramp+pixel3,3 increment testsoldnegative-tap pooledmonotonicity
+violation anditsremoval. No strength/bias/normalizationsweep; rawcalibrationineligible.
+85 exactmean-preserving monotonebrightness rejected:confirmation84.3(-6),development
+83.884(-5;44rescues49regressions),practice84.375(-4). Rawdevtied83.894 butineligible.
+Syntheticpixelincrement loweredoldpooledbrightness-.0081954;projectedchange0. Physical
+monotonicity succeeds butnaturalclassificationdoesnot. Closefamily, no furtherbiascontrol.
+86 capturesactualC2maxpoolindices withsamepooloperation, noextraforward; outputfeatures
+andlogitsbitexact84. Pocket=lateralconcavity+verticaldifference-.1 atactivewinners,
+decompmax1.19e-7.84devrescuedsandal lateral.06533/vertical.12602 vsregressedother
+lateral.04170/vertical.12765. Diagnosticonly;current84retainedthrough86.
+87 disconnected normalized lateralonly[.5,-1,.5] atsameanchor/threshold: horizontal
+step/stripezero, butsingleverticaledgepeak.15012vsold.06675,brightstripe.17182vs.08122.
+Harddevmissedsandal/sneaker forefoot.02069 vsfalse-sandal-sneaker.01847; neckmissedtop
+.00527vsfalse-topshirt.01022. No unchanged-head realization; edgeconfounds/neckcost.
+87b fixedB14verticalproxy calibratedfromuniformgain4.16776: centereddevcorr.31709,
+RMSerror.05355 vsactualRMS.05472;proxynegativewhereactualverticaltermpositiveonhardshoes.
+No correction or opportunistic alternate readout. Current84remains through87.
+69candidateformulas passbitexactlocal2.15.0+cpu/remote2.12.1+cu130. Freshprefix/selection/
+bindingchainrunning81222;incremental85/87cachecopyrunning24343. Lastverified124file84
+snapshot18:08:17UTC.87c highmarginerroratlas authoredlocally, NOT YET EXECUTED; runafter
+activeauditwrapper. First8IDs pertrueclasswrongwithtop-two margin>=2, plusfixedrankstats.
+Through87 auditsPASS:69formulas(local+remote),196probes,7576batches,3843010images,
+69partial,244.393forwardsec,6selectedtransitions,54bindings/810artifacts/85uniquehashes.
+Cache132files/12341283303bytes hashverified18:30:49UTC. Allworkersclosed.
+87c current84top2accuracy94.846dev/95.025practice, top3 98.188/98.375. Dev5476/8053
+errors trueclasssecond;5522margin<1;754margin>=2. AtlasfirstIDs shows overallsasdress,
+backpacksasshirt, visuallyoverlappingclothing/footweartypes; no automaticerrorrule.
+87d narrowgap zeroon28/34 confidentoveralls-as-dress; lateralzero31/34 andbothzeroon
+all2practicehigh-margincases. Lateralharddevtrouser-as-dressmean.00544 vsfalse-trouser-
+dress.02125. Existingfeatureunavailability; no strongerreadout or thresholdtuning.
+87e side-strap narrowgap:allmissedbags.02206 vsfalsebags.02174; bag-as-shirt.03936 vs
+shirt-as-bag.03524. Near-boundarybag.01711 vsshirt.02258/pullover.03439; no bagreadout.
+87f class-minus-common-head input-Linf absolute-pathbounds354..515; scalesmean/bound
+[1.043,.864,1.158,1.047,1.117,.847,1.232,.927,.960,.948]. No labelschoosefactors.
+88 one fixedparameter-onlydirection normalization authored/running; exactunconditional
+meanB restoresclassmeans. Positiverescaling2xhidden3/14 plusinversedownstreamcompensation
+algebraicallytestsboundinvariance withoutforwards orvalidationcheckpoint. No norm,
+strengthorclass-subset sweep; effectsunknown untilnaturaltestsfinish.

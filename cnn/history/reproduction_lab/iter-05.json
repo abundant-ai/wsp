@@ -1,0 +1,10 @@
+{
+  "iteration": 5,
+  "selected": "iter-04.pt",
+  "hash": "46175399b1ee5c17a1748a9b87b1bea1aebcd3a4d38c1a2d2e37368bd3a21951",
+  "batches": 220,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round05.py",
+  "source_hash": "798bae2f22e253a6f86eac7d9082f8473bbf8325ecaaef6227618998c6f7ca2f",
+  "interpretation": "Clothing labels are reflection-invariant. Test a modest head-only horizontal reflection average for apparel, leaving directional footwear and bags intact. Convolutional channel orientation and pooling offsets may limit this approximation; a flipped-input diagnostic measures the underlying asymmetry. Development paired result {\"rescued\": 971, \"regressed\": 1271, \"gain\": -0.6000000238418579}. Practice paired result {\"rescued\": 76, \"regressed\": 105, \"gain\": -0.7249999642372131}. Rejected.",
+  "ledger_hash": "775fbe1fd11c8e9c9a05c872f69922a090c5b67eef4bd2709b878ebe753bb085"
+}

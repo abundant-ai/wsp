@@ -1,0 +1,10 @@
+{
+  "iteration": 13,
+  "selected": "iter-12.pt",
+  "hash": "5175cbe885b80c48a495cdff71e0819cc92bdfeb7fb91b9866f348b77db941b6",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round13.py",
+  "source_hash": "730df7c2d6500b99d00289587b3cddbdb1537b29e3b209fd5d4ea0101197e3fa",
+  "interpretation": "Move the compensated threshold intervention to the first layer. Add 0.1 to every conv1 bias and subtract the analytically propagated constant from conv2 biases. This leaves positive first-layer paths unchanged downstream and exposes weak edge/texture responses formerly clipped by the first ReLU. Development paired result {\"rescued\": 415, \"regressed\": 594, \"gain\": -0.3580000102519989}. Practice paired result {\"rescued\": 40, \"regressed\": 51, \"gain\": -0.2750000059604645}. Rejected.",
+  "ledger_hash": "81a0b8c776da82e025e5a5f9dafd64818b9b9a4d853968218bfc4bcd3e080c1c"
+}

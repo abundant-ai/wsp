@@ -1,0 +1,48 @@
+{
+  "practice.pt": {
+    "x": {
+      "shape": [
+        4000,
+        1,
+        28,
+        28
+      ],
+      "dtype": "torch.float32"
+    },
+    "y": {
+      "shape": [
+        4000
+      ],
+      "dtype": "torch.int64"
+    },
+    "source_indices": {
+      "shape": [
+        4000
+      ],
+      "dtype": "torch.int64"
+    }
+  },
+  "development.pt": {
+    "x": {
+      "shape": [
+        50000,
+        1,
+        28,
+        28
+      ],
+      "dtype": "torch.float32"
+    },
+    "y": {
+      "shape": [
+        50000
+      ],
+      "dtype": "torch.int64"
+    },
+    "source_indices": {
+      "shape": [
+        50000
+      ],
+      "dtype": "torch.int64"
+    }
+  }
+}

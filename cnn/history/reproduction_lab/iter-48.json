@@ -1,0 +1,10 @@
+{
+  "iteration": 48,
+  "selected": "iter-47.pt",
+  "hash": "e858470efb9a128922cdb03767de57850c7ff4a7ebbaab388b9e8fa41e0d9b95",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round48.py",
+  "source_hash": "58d4a4bc6acb6038d99cd82d9bb0f80f4d786e0cfb300b56110166dfaf007cac",
+  "interpretation": "The ankle-height contrast helped sneakers but reduced boot recall, contrary to its intended local cue. Both footwear types have more lower-right than upper-right mass, so the zero-sum template can act as an extra negative boot offset. Add a small fixed +0.15 boot/-0.15 sneaker correction to test whether centering that offset reveals useful shape discrimination. Development paired result {\"rescued\": 66, \"regressed\": 81, \"gain\": -0.030000001192092896}. Practice paired result {\"rescued\": 8, \"regressed\": 3, \"gain\": 0.125}. Rejected.",
+  "ledger_hash": "99ff155e8d1e65f3b4349b508873110cea8ff79f909291281a0cc5ffd208e355"
+}

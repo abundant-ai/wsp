@@ -1,0 +1,120 @@
+DISTRIBUTED NUMERICAL FEATURES FOLLOW-UP — 2026-11-13
+
+Outcome: the selected numerical-feature edit improved practice accuracy but did
+not improve evaluation accuracy over the completed overnight model. The previous
+run is preserved; no checkpoint was reselected after evaluation.
+
+                        Previous model   Selected model   Difference (pp)
+Derivation, 40,000           83.9225          83.9275           +0.005
+Diagnostic, 10,000           83.7800          83.8500           +0.070
+All development, 50,000      83.8940          83.9120           +0.018
+Practice selection, 4,000    84.4750          84.9250           +0.450
+Reserved confirmation,1,000  83.8000          83.5000           -0.300
+Holdout, 5,000               83.9000          83.7200           -0.180
+Official test, 10,000        82.8300          82.7200           -0.110
+
+Official incremental paired bootstrap 95% interval: [-0.37,+0.14] pp;
+78 rescues and 89 regressions. Holdout: [-0.50,+0.14] pp, 29 rescues and
+38 regressions. Confirmation: [-1.10,+0.50] pp. These do not establish an
+improvement or a reliable degradation. Intervals are conditional on frozen models,
+not adjusted for adaptive research or dataset reuse.
+
+The epoch3 model was 82.18% on official test, so the new model remains +0.54 pp
+above epoch3; the prior overnight model was +0.65 pp. This follow-up did not add
+to the prior gain. Epoch15 weights were never transferred or inspected here.
+
+What changed in the investigation
+--------------------------------
+The agent authored 19 candidates across 13 numbered investigative programs.
+Directions were allowed to be distributed numerical vectors with no semantic
+interpretation. There was no gradient computation, optimizer, coefficient grid,
+automatic fitness-driven search, or architecture change. Labeled activation means,
+covariances, PCA/SVD/QR diagnostics, and explicit tensor formulas were used. This
+is label-informed statistical feature construction, not data-free reasoning.
+
+The agent adapted hypotheses between tool executions, changed an intervention's
+strength when evidence warranted, explored coordinated changes, and continued a
+branch despite an intermediate regression. One circuit replaced a conv2 channel
+with a rectified mixture of existing channels and changed its downstream weights.
+That branch failed; the final selected model changes output weights only.
+
+01: Diagnose six pairwise boundary contrasts in the 400-dimensional pooled state.
+02: Add sneaker/boot contrast, with opposite-sign control. Both lose accuracy.
+03: Constrain non-target class mean shifts. Still loses accuracy.
+04: Coat/shirt contrast and joint clothing corrections. Both lose accuracy.
+05: Suppress a leading within-class covariance direction orthogonal to all class
+    mean contrasts, preserving mean logits. Loses accuracy: variation that does
+    not separate means is not necessarily dispensable.
+06: Construct a nonlinear distributed conv2 channel before ReLU/pooling; wire a
+    spatial readout and compensate the displaced channel mean. Loses accuracy.
+07: Match confidence bins and decorrelate the direction from existing logits.
+    This corrects the earlier assumption that Euclidean weight orthogonality
+    guarantees new information. Coat/shirt intervention still loses accuracy.
+08: Contrast errors versus correct predictions for a fixed predicted class at
+    matched confidence; suppress the shirt-error direction. Mixed/weak result.
+09: Coat-error direction improves all three editing splits. Revised shoe direction
+    improves development but slightly reduces practice accuracy.
+11: Add top-error or pullover-error directions to the coat branch. Top+coat wins
+    practice; reverse-sign coat control loses accuracy on all editing splits.
+10: Separate nonlinear branch clips weak conv2 responses at an unlabeled percentile
+    and restores mean logits. Loses accuracy.
+12: Double coat strength; test all three clothing-error corrections together.
+    Neither beats top+coat practice accuracy.
+13: Separate sample-dependent feature effects from their average score offsets.
+    Mean-offset-only control reaches 84.400%; centered-feature-only 84.900%;
+    combined 84.925%, versus 84.475% baseline. The practice gain is not reproduced
+    by the average bias shift alone. This control does not establish transfer.
+
+Selected edit
+-------------
+For predicted classes 0 (top) and 4 (coat), use derivation examples with top-two margin
+below 3. Compare incorrect and correct predictions within fixed half-logit bins;
+average their hidden-activation mean differences. Project away directions coupled
+to existing logits using the hidden/logit cross-covariance. Normalize the resulting
+direction v. Let mu be the midpoint of the error/correct means, and sigma the
+standard deviation of its projection on the derivation group.
+
+For each of these two output rows:
+    W_c <- W_c - 0.25*v/sigma
+    b_c <- b_c + 0.25*dot(v,mu)/sigma
+
+This changes 800 output weights and 2 biases relative to the previous model.
+It reduces scores when an unnamed numerical pattern associated with errors is
+present, and increases them when the opposite pattern is present. Individual
+channels and spatial coefficients were not assigned visual meanings.
+
+Selected: 11-coat-plus-top-error
+SHA256: 28f71573a05701d81bbe4efd84be687e59324f9de1fc633013811736d4e30fc3
+Previous: c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e
+
+Validation, limitations and artifacts
+------------------------------------
+40k/10k development split fixed with seed 130511. All 50k were original training
+data and available in the previous run; the 4k practice set was also reused. The
+reserved confirmation, holdout and public test were already evaluated in previous
+studies. They were not exposed to this editing phase before its freeze, but this
+is an exploratory follow-up, not a new blind benchmark. We selected using practice
+accuracy, froze once, then evaluated only initial/previous/selected models.
+
+All 19 candidates were checked by actual GPU CNN forwards on 4,000 practice images
+and 1,024 diagnostic images each. Every prediction matched the cached intervention
+results; maximum logit difference 1.145e-5. Source/checkpoint/input hashes passed.
+The final formula replayed bit-exact on local CPU Torch 2.15.0; GPU execution used
+Torch 2.12.1+cu130. Frozen evaluation predictions reproduce all reported counts.
+
+RTX A6000 instance oicc42h1 was deleted and absence verified after about 14.4 minutes;
+estimated hosting $0.084, excluding agent costs. Independent one-hour deletion
+watchdog was installed and stopped after verified early deletion.
+
+Sources: feature_lab/01_*.py through 16_*.py, common.py, PROTOCOL.txt.
+Frozen model/candidates/directions/diagnostics/predictions:
+artifacts/feature-run/remote/.
+Final result:results/feature-run.json.
+Verification:artifacts/feature-run/remote/verification14.json and local-replay-check.json.
+Completion/lifecycle:feature_lab/completion.json and artifacts/feature-run/control/lifecycle.json.
+
+Conclusion: unnamed distributed features can be inspected, intervened on, and
+compiled into explicit weight edits in this setup. This experiment did so, but its
+best practice gain did not transfer. It does not show that semantic interpretation
+is necessary, or that numerical feature editing cannot work; it shows that these
+specific contrasts and edits did not establish an incremental accuracy improvement.

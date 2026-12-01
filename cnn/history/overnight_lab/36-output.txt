@@ -1,0 +1,7 @@
+{"iteration": 36, "base": "iter-35.pt", "used": 0}
+{"probe": "i36-pocket-top-practice", "accuracy": 84.45, "ce": 0.44583, "used": 8, "class_accuracy": [78.8, 96.0, 73.0, 86.8, 75.5, 94.0, 54.8, 92.5, 97.2, 96.0], "confirm_accuracy": 84.367}
+PRACTICE_PAIRED {'rescued': 2, 'regressed': 2, 'gain': 0.0}
+{"probe": "i36-pocket-top-development", "accuracy": 83.86, "ce": 0.45791, "used": 106, "class_accuracy": [80.6, 96.2, 74.7, 87.1, 73.4, 92.6, 52.3, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 13, 'regressed': 9, 'gain': 0.007999999448657036}
+CHANGED_CLASSES {"practice": {"changed": 4, "rescues_by_class": [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], "regressions_by_class": [0, 0, 0, 0, 0, 0, 2, 0, 0, 0]}, "development": {"changed": 30, "rescues_by_class": [13, 0, 0, 0, 0, 0, 0, 0, 0, 0], "regressions_by_class": [0, 0, 0, 3, 0, 0, 6, 0, 0, 0]}}
+{"saved": "iter-36.pt", "selected": "i36-pocket-top-readout.pt", "batches": 106, "interpretation": "One fixed upper-pocket top readout. Natural confirmation 84.3333 -> 84.3667; development 83.8520 -> 83.8600. Selection requires strict confirmation gain and nonregressing development."}

@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "weight_only_gain_achieved": false,
+  "conditional_memory_gain_achieved": true,
+  "fixed_cnn_unchanged": true,
+  "compiled_weight_candidates": 3,
+  "prototype_bank_examples": 40000,
+  "prototype_bank_bytes": 67683737,
+  "official_gain_pp": 1.82,
+  "holdout_gain_pp": 1.66,
+  "all_verifications_passed": true,
+  "gpu_deleted": true,
+  "gpu_hosting_seconds_through_verified_deletion": 1850.1362919807434,
+  "estimated_gpu_usd": 0.17987436172035004,
+  "remote_manifest_sha256": "a9e0ba7ee5623bb74b5c17026f1d1d18b3fba201e26e9ff26237df4af597bef8"
+}

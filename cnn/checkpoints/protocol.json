@@ -1,0 +1,33 @@
+{
+  "seed": 505,
+  "partition_seed": 5505,
+  "early_epoch": 3,
+  "final_epoch": 15,
+  "training_examples": 50000,
+  "practice_examples": 4000,
+  "confirmation_examples": 1000,
+  "holdout_examples": 5000,
+  "iteration_cap": null,
+  "forward_batch_cap": null,
+  "batch_size": 512,
+  "development_examples": 50000,
+  "training": "Adam lr=.001 batch=256; fixed epochs; no checkpoint selection",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "training_seconds": 12.625769257999991,
+  "sha256": {
+    "author/partitions.pt": "832c1576d1e348c170a90c161509dc1dfd80d81248be7602e5aee790c9204cc1",
+    "author/confirmation.pt": "b3a97bcca8288359ac6155e55820f2e41d435d654423250fe0f3806381384080",
+    "author/holdout.pt": "cfa033f4995924e96d6a7ed9a405949ffc598cc1d4fcb1d8826d26589d1b778b",
+    "author/epoch-15.pt": "4eef4191075fe895df47d77bd67fd693b092de48bd816864178febdb3c2dabeb",
+    "author/epoch-3.pt": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+    "editor/initial.pt": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+    "editor/development.pt": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+    "editor/practice.pt": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0"
+  },
+  "limitations": [
+    "Same assistant retains previous experiment context.",
+    "Public benchmark previously evaluated; only new reference weights withheld."
+  ]
+}

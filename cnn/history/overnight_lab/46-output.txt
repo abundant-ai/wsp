@@ -1,0 +1,7 @@
+{"iteration": 46, "base": "iter-45.pt", "used": 0}
+{"probe": "i46-darkness-clamped-practice", "accuracy": 84.025, "ce": 0.45515, "used": 8, "class_accuracy": [80.8, 96.2, 77.0, 86.8, 70.2, 92.8, 50.0, 92.0, 97.5, 97.0], "confirm_accuracy": 83.767}
+PRACTICE_PAIRED {'rescued': 42, 'regressed': 59, 'gain': -0.42500001192092896}
+{"probe": "i46-darkness-clamped-development", "accuracy": 83.452, "ce": 0.46725, "used": 106, "class_accuracy": [81.5, 96.3, 78.6, 87.1, 68.9, 91.9, 49.2, 90.0, 95.2, 95.7], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 400, 'regressed': 604, 'gain': -0.40799999237060547}
+CLAMP_CHANGES {"practice": {"changed": 112, "rescues_by_class": [9, 1, 16, 2, 0, 1, 6, 1, 2, 4], "regressions_by_class": [1, 0, 0, 2, 21, 6, 25, 3, 1, 0], "mean_absolute_logit_change": 0.1290724128484726}, "development": {"changed": 1198, "rescues_by_class": [59, 6, 194, 21, 1, 13, 73, 6, 4, 23], "regressions_by_class": [11, 0, 0, 20, 229, 47, 226, 56, 10, 5], "mean_absolute_logit_change": 0.12968525290489197}}
+{"saved": "iter-46.pt", "selected": "iter-45.pt", "batches": 106, "interpretation": "Causal removal of first-layer channel4 edge overshoots above its exact black-background bias. This leaves lower activations intact and measures whether an existing computation relies on the overshoots. The clamp is a diagnostic intervention, not an architecture-compliant saved weight edit; no candidate selected."}

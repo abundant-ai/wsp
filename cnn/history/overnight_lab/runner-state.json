@@ -1,0 +1,189 @@
+{
+  "updated_unix": 1794601188.3819706,
+  "started_unix": 1794601178.0418477,
+  "stage": "finished; analyzing results",
+  "source": "/home/ubuntu/.paradev/worktrees/wsp/curious-learn-more-weight-efb5ec5e/overnight_lab/programs/99c-refresh-audit-state.py",
+  "source_hash": "3c8870d8215c612ea5d20b4db4b9108ca48d4881671bb3345ef3f9ef3a78c566",
+  "returncode": 0,
+  "remote_state_refreshed": true,
+  "last_saved_research_state": {
+    "updated_unix": 1794601185.1196492,
+    "iteration": 99,
+    "next_iteration": 100,
+    "incumbent": "iter-99.pt",
+    "incumbent_hash": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+    "accepted_candidate": "i84-centered-forefoot-pocket-readout.pt",
+    "accepted_changes": "Five head biases from iteration17 (pullover+.25,dress-.25,coat-.5,sandal+.25,boot-.25), plus upper-pocket zero-DC stencil on normalized conv1 brightness3 in conv2 channel4, bias-.1, and sole nonzero channel4 head weight top,row1,col2=2. First-layer diagonal-gap5 averaged with180-degree rotation; original mean development logits restored by subtracting the unconditional parity-minus-selected logit mean from head biases. Existing pocket4 mean over pooledrows2:4,cols1:3 adds gain2 to sandal, with exactunconditional developmentmean compensation84; originaltopneckline retained.",
+    "metrics": {
+      "practice_confirmation": 84.5,
+      "all_practice": 84.4749984741211,
+      "development": 83.89400482177734,
+      "initial_confirmation": 83.833333,
+      "initial_development": 83.24
+    },
+    "uncertainty": "Current84 initial-to-selected confirmation+20/3000 and allpractice+14/4000 have descriptive paired95percent intervals includingzero. Screen loses6/1000. Development+327/50000 is originaltraining reusedadaptively. No selection-adjusted or independent claim; final/reference sealed.",
+    "reference_artifacts": {
+      "practice_cache": "i84-centered-forefoot-practice",
+      "development_diagnostic": "i84-centered-forefoot-development",
+      "full_current_development_cache": "i84-centered-forefoot-development",
+      "compatible_a_cache": "i59-centered-parity-development"
+    },
+    "recent_negative_results": [
+      "Iteration32 conditional brightness correction improved scaled probes but failed natural acceptance.",
+      "Iteration34 restricted horizontal head symmetry lost confirmation and development.",
+      "Iteration37 mean-preactivation-preserving brightness consolidation tied confirmation and lost24 development examples; rejected.",
+      "Iterations38/39 arch cuts show existing channels5/8 already encode heel gaps, but cached natural hard groups overlap; no reweighting candidate justified.",
+      "Iteration40 dark/above/right conjunction confounded by upward edges. Iteration41 algebraic below-brightness inhibition removes flat soles but not closed stripes. Both disconnected, unselected.",
+      "Iteration44 bounded-dark heel readout gains15 development examples alone but its branch costs31; confirmation ties, rejected.",
+      "Iteration45 exact same readout with original first layer gains2 alone but loses4 pocket examples; total-2, confirmation ties, rejected.",
+      "Iteration45b exact kernel-moment basis reconstruction worsens pooled error; no edit. Iteration46 A4 overshoot clamp loses204 development examples.",
+      "Iteration47 exact clipped-copy identity holds within5.96e-8 but cavity/stripe selectivity remains limited; no readout.",
+      "48 unilateral B3->B14 consolidation loses9 confirmation and2 development examples. 49 balanced kernel/head merge loses4 confirmation and9 development; both rejected.",
+      "50 pocket sole countercue is mostly absent on actual heel-readout regressions. Existing B2 sleeve contrast reinforces top/shirt errors; no readout.",
+      "50d shirt-offset self-transition report corrected in immutable50e; actual boundary rows unchanged. All major shirt-offset boundaries regress.",
+      "51 nonnegative brightness projection ties confirmation and loses1 development example; rejected, first layer remains initial.",
+      "52 fixed bag bias -0.25: confirmation84.2333, development83.8680; rejected.",
+      "52b pocket responses do not rescue the failed bag-offset mechanism: development mean0.037 on offset rescues versus0.024 on regressions; only9/28 regressed bags have nonzero pocket. Practice1/5. No combined pocket/bias candidate justified.",
+      "53 phase-aware brightness consolidation: confirmation84.1000, development83.8040; rejected.",
+      "54 height contrast fails natural-error test: original heel regressions have stronger lower-minus-upper response than rescues; all9 bounded branch regressions have zero upper response. No readout edit. Empty quantile group fixed in immutable54b using saved54 probe, without repeated forwards.",
+      "55 texture5 disconnection: confirmation82.9000, development83.2000; rejected.",
+      "57 fixed inverse-cavity readout: confirmation84.3667, development83.8540; rejected.",
+      "57b global texture removal raises top logit more on new false tops(+0.3087,132examples) than rescued true tops(+0.2184,85examples). Existing sleeve B2 contribution follows same direction(+0.05985 vs+0.04651); neckline B12 effect is tiny. No class-specific clone/edit justified.",
+      "57e fixed0.5 per-cell heel cap leaves all19development rescues unchanged but affects only7/17 regressions; no changed practice endpoint affected. Upper bound within unchanged branch is9net development readout gain, before any new capacity cost. No cap candidate authored.",
+      "58 diagonal-gap parity: confirmation84.3667, development83.8320; rejected.",
+      "61 pocket removal after parity: confirmation84.4000, development83.8720; rejected, pocket readout retained.",
+      "61b parity shoe changes do not support transplanting old heel readouts: inverse cue is zero on all19newly lost boots and34rescued sneakers; original cue mean0.02547 on lost boots versus0.03257 on rescued sneakers. No new heel readout.",
+      "61d ankle-height contrast reinforces footwear confusions: development missedboot B14contrast2.537,height\u03946.30 vs falseboot sneaker3.007,height\u03947.83. No height amplification.",
+      "63 centered zero-bias diagonal gap: confirmation84.3333, development83.7940; rejected.",
+      "65 opposed-gap readout: confirmation84.4000, development83.8620; rejected.",
+      "66 positive-only gap component: confirmation84.4000, development83.8760; rejected.",
+      "68 centered reflection-paired opposite edges: confirmation84.1667, development83.8100; rejected.",
+      "69 diagnostic mean-centered single-edge interventions: edge1 -20development, edge6 -1development; no candidate selection. Both68 -36. Learned differences serve distinct class boundaries.",
+      "70 centered moment-preserving opposite edges: confirmation84.0667, development83.7960; rejected.",
+      "71 centered coat waist-hem readout: confirmation84.4333,development83.8420; rejected.",
+      "73 centered relative neck-contrast: confirmation84.3000, development83.8680; rejected.",
+      "77 complete footwear-offset removal: confirmation84.4000,development83.7900; rejected.",
+      "79 complete clothing-offset removal: confirmation84.1333,development83.6760; rejected.",
+      "80 centered zero-DC diagonal detail: confirmation84.1000, development83.5360; rejected.",
+      "83 centered tangential-line projection: confirmation84.5000,development83.8760; rejected.",
+      "85 centered monotone brightness:confirmation84.3000,development83.8840; rejected.",
+      "88 mean-preserving class-path normalization:confirmation82.9333,development82.7060;rejected.",
+      "90 fixedline-pocketcomposition:confirmation84.5000,development83.8860;rejected.",
+      "91 centeredaxis-marginalprojection:confirmation84.3000,development83.8940;rejected.",
+      "92 fixedseededextrapolation:confirmation77.0000,development77.1980;rejected.",
+      "93 fixedcubicgaincontrol:confirmation79.9667,development80.2660;rejected."
+    ],
+    "audits": {
+      "formula_candidates": 77,
+      "formula_errors": [],
+      "prefix_through": 99,
+      "probes": 230,
+      "image_evaluations": 4753030,
+      "prefix_errors": [],
+      "analysis_binding_rows": 77,
+      "analysis_binding_errors": [],
+      "analysis_binding_scope": "Through99b,77 analysis rows. Index includes Python source and candidate/iteration metadata used by retention audit. Declared hash binding is not semantic completeness.",
+      "compact_inputs": "All77candidate formulas replay bitexact onremote2.12.1+cu130 andlocal2.15.0+cpu. Includes90reused83mean input,91newmean,92publicseed+initial tensors andmean,93meanB.",
+      "selection_audit_through": 99,
+      "selection_audit_errors": [],
+      "selected_transitions_verified": 6,
+      "editor_data": "Local editor-data-audit.json validates only practice/development schema, ranges, labels, source-index disjointness and logged hashes,173 probes. No reserved or full-original access; source mapping itself not independently verified.",
+      "cache_verification": {
+        "at_unix": 1794601112.0554564,
+        "remote_manifest_at_unix": 1794601034.1226182,
+        "manifest_sha256": "d8e7a6391895590548715e4aae6f9b538f6ae5c44f910da3471569c7c52b2ca4",
+        "verified_cache_files": 146,
+        "verified_bytes": 14630204348,
+        "errors": [],
+        "scope": "All cache/*.pt in completed remote index through99b; no new cache files since94. Local SHA256 verified20:18:32UTC. Later cache additions require another verification."
+      },
+      "forward_batches": 9364,
+      "cached_partial_probes": 77,
+      "reported_forward_seconds": 290.15603069300784,
+      "preserved_recent_failures": [
+        "Original90 improperlyasserteddevelopmentmeanpreservation onpractice.90a resumedsavedpracticeforward andcorrectedmeanscope; no repeatedpracticeforward orweightchanges.",
+        "Analysisbinding91 initiallycouldnotresolve90originalPython sourcehashbecauseindexexcludedPython. Indexextended; originalerrorreportretained, all68rowsnowpass.",
+        "Earlier84a overlytightfloat arithmetic tolerancefailure preserved andcorrected84b/c."
+      ]
+    },
+    "next": "All model work through99 and analyses through99b complete; selected84 unchanged. Audits230probes/77formulas/77analyses pass, all146cachefiles reverified. Continue useful read-only investigation until20:27:31UTC; full window remains active, no arbitrary iteration/forward cap. Watchdog alone owns freeze/evaluation/deletion. After actual result+freeze+deletion, run frozen audits, plot, render_frozen_report.py, inspect outputs and verify fresh provider absence before goal completion.",
+    "runtime": {
+      "editing_stop_unix": 1794601651.0,
+      "finalization_owner": "Independent local controller/watchdog; do not compete unless it failed.",
+      "continuation": "Persistent goal active, no token/forward/iteration cap."
+    },
+    "conv1_unchanged": false,
+    "descriptive_paired_uncertainty": {
+      "practice": {
+        "n": 4000,
+        "initial_correct": 3365,
+        "final_correct": 3379,
+        "rescued": 86,
+        "regressed": 72,
+        "gain_percentage_points": 0.35000000000000003,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.26590192790427203,
+          0.9659019279042721
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "screen": {
+        "n": 1000,
+        "initial_correct": 850,
+        "final_correct": 844,
+        "rescued": 18,
+        "regressed": 24,
+        "gain_percentage_points": -0.6,
+        "conditional_normal_95_interval_percentage_points": [
+          -1.8703159948322807,
+          0.6703159948322804
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "confirmation": {
+        "n": 3000,
+        "initial_correct": 2515,
+        "final_correct": 2535,
+        "rescued": 68,
+        "regressed": 48,
+        "gain_percentage_points": 0.6666666666666667,
+        "conditional_normal_95_interval_percentage_points": [
+          -0.03670758748975291,
+          1.3700409208230864
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      },
+      "development": {
+        "n": 50000,
+        "initial_correct": 41620,
+        "final_correct": 41947,
+        "rescued": 1084,
+        "regressed": 757,
+        "gain_percentage_points": 0.654,
+        "conditional_normal_95_interval_percentage_points": [
+          0.48590108486610223,
+          0.8220989151338978
+        ],
+        "interval_scope": "Descriptive paired normal interval conditional on these checkpoints and samples. Not corrected for repeated adaptive selection; development is original training data, not independent validation."
+      }
+    },
+    "finalization_preparation": {
+      "local_auditors": [
+        "overnight_lab/audit_frozen.py",
+        "overnight_lab/audit_frozen_editor.py"
+      ],
+      "local_plot": "overnight_lab/plot_overnight.py",
+      "state": "All frozen tools syntaxchecked and prefreeze gates refuse as intended; full executions pending actual freeze/results/deletion. audit_frozen_editor also checks every indexed editor artifact against preserved remote manifest, beyond cache verification. No frozen artifact writes, model inference, finalization or deletion from audit/report tools.",
+      "source_snapshot": "Localfinalization-source-manifest.json recordsmatchingremote/local preparation,model,finalizerandexperiment sourcehashes; prefreezeconsistencysnapshot, notexecutionattestation.",
+      "local_report_writer": "overnight_lab/render_frozen_report.py"
+    },
+    "late_diagnostics": {
+      "97a_probability_quality": "Cross entropy/Brier improve on editor data, but fixed10-bin ECE worsens; no calibration fitting.",
+      "98_pool_routing": "Half-turn parity changes23.06% active first-pool winners; exact direct+routing identity maxerror2.98e-8, original logits bitexact, no clean rescued/regressed separation.",
+      "98a_retention": "77 candidates,51 complete natural comparisons,26 incomplete; six accepted,zero unselected numeric passes. No retrospective selection.",
+      "99_precision": "GPUfloat64 control changedzero initial/current predictions on54000 editorimages; same pairedgains. Stored/finalweights remainfloat32.",
+      "99a_resources": "230probes,9364batches,4753030 image evaluations,77partial; reportedprobe elapsed290.156sec includesCPUcopies/metrics. Natural uniqueIDs4000practice/50000development.",
+      "99b_class_tradeoffs": "Development pullover64.54->73.96%,coat83.18->74.80%. Netcorrect byclass[71,17,471,-51,-419,100,154,45,-10,-51]. Overallgain is not classwise dominance."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "iteration": 2,
+  "selected": "iter-01.pt",
+  "hash": "46175399b1ee5c17a1748a9b87b1bea1aebcd3a4d38c1a2d2e37368bd3a21951",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round02.py",
+  "source_hash": "83b701a7817e642dfdb50ad6b8e23c47e98e0a6a1731b1836d2260d9083c7fd0",
+  "interpretation": "Shirts remain under-recognized (47% recall) after the pullover correction. Add a modest fixed +0.4 shirt and +0.15 top bias to protect these competing lightweight-garment classes; test whether residual errors are primarily thresholds. Development paired result {\"rescued\": 692, \"regressed\": 757, \"gain\": -0.12999999523162842}. Practice paired result {\"rescued\": 55, \"regressed\": 63, \"gain\": -0.20000000298023224}. Rejected.",
+  "ledger_hash": "e5e3651faa82214f98c52df323bd8a5ac8741c1c234bef62bc1d811a8eeb16cc"
+}

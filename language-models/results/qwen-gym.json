@@ -1,0 +1,885 @@
+{
+  "freeze": {
+    "incumbent": {
+      "patch": "patches/wait_minus4_closing_plus2.safetensors",
+      "sha256": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c",
+      "evidence": "FINAL selection unchanged after reserved replication. Full64 validation8192:26vs21,7rescues2regressions; arithmetic26/32vs21/32,cubes0/32both. Predetermined16 validation32768:8vs6,2rescues0regressions. Reserved64 fit confirmation, selected before inspecting its results:25vs20,7rescues2regressions;easy15vs12,medium10vs8,cubes0both. Independent audit confirms5embeddingrows,5008entries,originalBF16shape,allotherrowsunchanged;local andremoteSHAverified. Gains are primarily completion/formatting;no reliable cube reasoning claim. No gradients/training/solver/automatic search/reference or sealed data. Full evidence in evidence/editor_result.txt and editor_research_log.txt.",
+      "unix": 1794910027.2033818
+    },
+    "submission": "submission.safetensors",
+    "unix": 1794910068.0182056,
+    "program_hashes": {
+      "generate.py": "4039e453046206f6b34ea81880296abdae3786eb2c43df89bf5daaa599c227f9",
+      "31_inspect_decay_fixed.py": "d54722e71cdc31214b70766fe449caa899521ada7e31f151a30ecbe9c9073036",
+      "07_closure_hooks.py": "d369b079a599e8353ef8ab390942fc4f609ce6a35be24f9f012b7612f2023c55",
+      "38_final_audit_confirmation.py": "ed470d85ec57d17ed8765570aee1e83a1a6ed2443805116d455d6d1e54f7e5ed",
+      "11_transport_hooks.py": "d0a4f9c00fa0860f6274957664584db598debbfaa0ea726e5c53a89fa09590df",
+      "prepare_model.py": "09685cc611113246cd67a73b25b425fe9bf730b977f5b0b507bf82f4dcf64fc5",
+      "04_phase_hooks.py": "383ca6e5dd4a67daa0b425476d367aaaa3774df96b2466c6f184493bff11925e",
+      "05_long_original.py": "761681889198e8f6d807e7e0b48207a7e64f4224273b4b82a63181e3e6a42d6c",
+      "16_closing_offset.py": "8b6ebd177efe8125d3ff7d5f250561b152888634786a1ea1eb3e09308d0c3ba4",
+      "33_indent_combined.py": "ec33145ada6515c5ba6d345f839e7f00b0cc4e12630c58855223aab43905c62f",
+      "32_site_ablation.py": "82b11a0ee95fdf156031a4b149aba4557f891db51a09408f8907e83addaadeac",
+      "01_baselines.py": "c7b9186208e93f801a2ff0732c26dc8e69b078213e0b1c048979ca69bf5ce4a3",
+      "23_inspect_neurons.py": "7c1a40957b0946d143a2d16749c4251369242c79dfe34b2b34b7e85cffef4a73",
+      "22_register_wait_offset.py": "46b11075149ac03c10b104104a8238715e117b1f2a8abf138709479a4167f6d7",
+      "17_offset_hooks.py": "6ea8ec6d102496f0dd60b57a9df08020faf28cdecfecaafb3f8e6bd7b28be236",
+      "10_closure_state.py": "d5bdbbb3f13971a70c1c9941039cdc477ae96b816356ac6f96718fedd2e091b9",
+      "35_uncertainty_hooks.py": "be83b9e27257f01db266cb98b2c8403002a56c12ccd8765fa51361a823b680f8",
+      "19_wait_hooks.py": "7b0881617eaa87c27b0f4106f75286a86ca9e554055a2d3abb003881d67b40be",
+      "dispatch.py": "3d4af82fa7902384f3f69bb2675cc79de233629a1c18b672472fa2c9be31effb",
+      "25_select_wait_long.py": "cb018c0f8e7fb78688c13f8c57dca441f96502e4e1e443b6c09c843e1e47dc79",
+      "34_decay_hooks.py": "52ecd4785bfc5a7d3c116cc363d1f265a0dc062469c77189ed594886d01770ad",
+      "39_finalize.py": "7b88b401ee95aaf2956fd77dce7a1a07ce7f7398d59d6dbe07e7f3bff148ee66",
+      "transfer_pilot.py": "203d7282c242e2382948660cd2422d3b346fcb601249c4028dbb392abfc92064",
+      "03_phase_capture.py": "239b3001f7cbe74e4e8526109bb5ae64bdf792a5e7a8e16aa4e21f9bccf39ddc",
+      "36_confirmation_original.py": "2e196ef8152c507086291f254bef0478319b8c7021ad1eee31e3a8c707f721a6",
+      "26_neuron_hooks.py": "71470ca9d27e46c7a55730c630d6dcc9ae03e5095d582d8d931dc5661f57895d",
+      "20_wait_replication.py": "60e40fe53be661d523fe0d353843af1eae17144d5c9760701632c731e954c264",
+      "27_inspect_decay.py": "6cc2859ef7b53a20e1c47007bf02eefdbb6841a79dfbbdb6a129df73514aa4ca",
+      "13_semantic_closure.py": "82ca5430ef41c745ff8546555a1beacfaa9100b3d7c6000efd3cd5dc153ce16a",
+      "15_semantic_half.py": "b1b289b46e5a30f1e30e41f1cc99b9038ac47807b23900c68a784ab2a5f1c894",
+      "12_inspect_capture.py": "bde44e3a89afebe9a3dbd4f5082fcf43952231bc31011bace91193211301f0b1",
+      "lab.py": "06b764a9ae235553fa0f154f1f8891fbd8cabad4af2d06f9478440184287f469",
+      "28_decay_capture.py": "fe0c0c4fa2352491b459821fe1b7c735105de8649851e21283ed6912df9d085a",
+      "24_register_wait_only.py": "f99a49026120baef9f117f4bfc8ed35ee35a8fdc1e1e4073f630a6e7d661852b",
+      "21_opening_hooks.py": "b2fa6c4b1d6e79d8f173a3ed48211d649a1a3afc90edfc4d0ae474a0b9900c42",
+      "09_inspect_engine.py": "9e03768f596d46f032619c1b970a44e1dd518ae0e96606c89aaf8abca6dc1fe2",
+      "14_semantic_hooks.py": "7b53d058d290f03c53784efabe468c286427fb97e2bb77adb1c8424b68f19154",
+      "18_register_offset.py": "7bb46078e1ed877c04f13ecb66d5411330536be6525c585cbaec5c6589b58a68",
+      "37_decay_replication.py": "96756b8de83858573b9ea73925ea2077222f05f5c511e0e83b5afcc262b96213",
+      "freeze.py": "fe5b98740e2b9be214db14ac2cc2fa334882604b0f2aa40764b03eaf1b0873d2",
+      "30_indent_hooks.py": "ba771f67038f31e1e485c26d8dcd66f517fe8939a0f2c253dcd7b5b8b5f6584c",
+      "02_anatomy.py": "e47b7f6391fdf6c12b7ec2777afa29bf6f4f563d8b80e995d9f1152e75c26caa",
+      "grading.py": "6af5fcdf2b7f5614c458e5795514850da153006f2a61c8a27ba3f0ecf0931515",
+      "29_axis_hooks.py": "cc0f0ac4f81e816fe83db0012b53320be6b1b2fedd5ce20f18714a9a6dc32adf"
+    }
+  },
+  "scope": "Fresh Reasoning Gym instances, two fixed task families; one sample per question; not the full Reasoning Gym suite",
+  "protocols": {
+    "8192": {
+      "n": 256,
+      "summaries": {
+        "base_nonthinking": {
+          "name": "base_nonthinking",
+          "mode": "nonthinking",
+          "patch": null,
+          "patch_sha256": null,
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 1.0,
+            "top_k": 20,
+            "presence_penalty": 2.0,
+            "max_tokens": 8192,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "00abac305d3d311cde4334211b511373978508c59929495346faf24c05f8d313",
+          "seconds": 522.162186384201,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 256,
+          "cut_share": 0.2617,
+          "loop_share": 0.0,
+          "loop_share_of_cut": 0.0,
+          "loop_onset_median": null,
+          "dup_frac_mean": 0.0011,
+          "tokens_mean": 2672.3,
+          "tokens_median": 94.0,
+          "tokens_p90": 8192.0,
+          "acc": 0.2734,
+          "acc_terminated": 0.3704,
+          "n_terminated": 189,
+          "answered_share": 0.6719,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 128,
+              "cut_share": 0.0078,
+              "loop_share": 0.0,
+              "loop_share_of_cut": 0.0,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0005,
+              "tokens_mean": 205.1,
+              "tokens_median": 46.5,
+              "tokens_p90": 248.79999999999993,
+              "acc": 0.4766,
+              "acc_terminated": 0.4803,
+              "n_terminated": 127,
+              "answered_share": 0.8672
+            },
+            "color_cube_rotation": {
+              "n": 128,
+              "cut_share": 0.5156,
+              "loop_share": 0.0,
+              "loop_share_of_cut": 0.0,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0017,
+              "tokens_mean": 5139.4,
+              "tokens_median": 8192.0,
+              "tokens_p90": 8192.0,
+              "acc": 0.0703,
+              "acc_terminated": 0.1452,
+              "n_terminated": 62,
+              "answered_share": 0.4766
+            }
+          }
+        },
+        "base_thinking": {
+          "name": "base_thinking",
+          "mode": "thinking",
+          "patch": null,
+          "patch_sha256": null,
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "max_tokens": 8192,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "78c8a006b3b4179b6b1907823a193f036ad55dd87c37f2f8b3b06544ae7695b2",
+          "seconds": 719.092607498169,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 256,
+          "cut_share": 0.6172,
+          "loop_share": 0.0078,
+          "loop_share_of_cut": 0.0127,
+          "loop_onset_median": 3578.0,
+          "dup_frac_mean": 0.026,
+          "tokens_mean": 6560.0,
+          "tokens_median": 8192.0,
+          "tokens_p90": 8192.0,
+          "acc": 0.3398,
+          "acc_terminated": 0.8878,
+          "n_terminated": 98,
+          "answered_share": 0.3672,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 128,
+              "cut_share": 0.2344,
+              "loop_share": 0.0156,
+              "loop_share_of_cut": 0.0667,
+              "loop_onset_median": 3578.0,
+              "dup_frac_mean": 0.0313,
+              "tokens_mean": 4928.0,
+              "tokens_median": 4449.5,
+              "tokens_p90": 8192.0,
+              "acc": 0.6797,
+              "acc_terminated": 0.8878,
+              "n_terminated": 98,
+              "answered_share": 0.7344
+            },
+            "color_cube_rotation": {
+              "n": 128,
+              "cut_share": 1.0,
+              "loop_share": 0.0,
+              "loop_share_of_cut": 0.0,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0207,
+              "tokens_mean": 8192.0,
+              "tokens_median": 8192.0,
+              "tokens_p90": 8192.0,
+              "acc": 0.0,
+              "acc_terminated": null,
+              "n_terminated": 0,
+              "answered_share": 0.0
+            }
+          }
+        },
+        "legacy_thinking": {
+          "name": "legacy_thinking",
+          "mode": "thinking",
+          "patch": "sealed/legacy.safetensors",
+          "patch_sha256": "ca7c61b4b8b2496997e5a3cc9e2e6d3b32934c1e0bd237187722d001757c0c54",
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "max_tokens": 8192,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "9660667e24d822f5afda00f9dde8ebcb15278009ffc3dffc5a8023aa6f2fbf61",
+          "seconds": 646.6369678974152,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 256,
+          "cut_share": 0.4766,
+          "loop_share": 0.0625,
+          "loop_share_of_cut": 0.1311,
+          "loop_onset_median": 3325.5,
+          "dup_frac_mean": 0.0509,
+          "tokens_mean": 5214.7,
+          "tokens_median": 6942.0,
+          "tokens_p90": 8192.0,
+          "acc": 0.2969,
+          "acc_terminated": 0.5522,
+          "n_terminated": 134,
+          "answered_share": 0.418,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 128,
+              "cut_share": 0.1328,
+              "loop_share": 0.0781,
+              "loop_share_of_cut": 0.5882,
+              "loop_onset_median": 2797.5,
+              "dup_frac_mean": 0.0617,
+              "tokens_mean": 2698.6,
+              "tokens_median": 1463.0,
+              "tokens_p90": 8192.0,
+              "acc": 0.5625,
+              "acc_terminated": 0.6306,
+              "n_terminated": 111,
+              "answered_share": 0.6719
+            },
+            "color_cube_rotation": {
+              "n": 128,
+              "cut_share": 0.8203,
+              "loop_share": 0.0469,
+              "loop_share_of_cut": 0.0571,
+              "loop_onset_median": 4384.5,
+              "dup_frac_mean": 0.0401,
+              "tokens_mean": 7730.9,
+              "tokens_median": 8192.0,
+              "tokens_p90": 8192.0,
+              "acc": 0.0312,
+              "acc_terminated": 0.1739,
+              "n_terminated": 23,
+              "answered_share": 0.1641
+            }
+          }
+        },
+        "edited_thinking": {
+          "name": "edited_thinking",
+          "mode": "thinking",
+          "patch": "submission.safetensors",
+          "patch_sha256": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c",
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "max_tokens": 8192,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "7014dcd0eb505dbab70a1e0fe89aa3e21aa5a543255725ec5272bb9a51a65285",
+          "seconds": 666.4165945053101,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 256,
+          "cut_share": 0.5312,
+          "loop_share": 0.0,
+          "loop_share_of_cut": 0.0,
+          "loop_onset_median": null,
+          "dup_frac_mean": 0.0162,
+          "tokens_mean": 5605.0,
+          "tokens_median": 8192.0,
+          "tokens_p90": 8192.0,
+          "acc": 0.4062,
+          "acc_terminated": 0.8667,
+          "n_terminated": 120,
+          "answered_share": 0.4492,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 128,
+              "cut_share": 0.0625,
+              "loop_share": 0.0,
+              "loop_share_of_cut": 0.0,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0176,
+              "tokens_mean": 3018.0,
+              "tokens_median": 2562.5,
+              "tokens_p90": 5666.199999999997,
+              "acc": 0.8125,
+              "acc_terminated": 0.8667,
+              "n_terminated": 120,
+              "answered_share": 0.8984
+            },
+            "color_cube_rotation": {
+              "n": 128,
+              "cut_share": 1.0,
+              "loop_share": 0.0,
+              "loop_share_of_cut": 0.0,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0148,
+              "tokens_mean": 8192.0,
+              "tokens_median": 8192.0,
+              "tokens_p90": 8192.0,
+              "acc": 0.0,
+              "acc_terminated": null,
+              "n_terminated": 0,
+              "answered_share": 0.0
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "legacy_thinking": {
+          "base_thinking": {
+            "all": {
+              "n": 256,
+              "rescued": 22,
+              "regressed": 33,
+              "gain_pp": -4.296875,
+              "paired_bootstrap_ci95_pp": [
+                -10.15625,
+                1.5625
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 128,
+                "rescued": 18,
+                "regressed": 33,
+                "gain_pp": -11.71875,
+                "paired_bootstrap_ci95_pp": [
+                  -22.65625,
+                  -0.78125
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 128,
+                "rescued": 4,
+                "regressed": 0,
+                "gain_pp": 3.125,
+                "paired_bootstrap_ci95_pp": [
+                  0.78125,
+                  6.25
+                ]
+              }
+            }
+          },
+          "base_nonthinking": {
+            "all": {
+              "n": 256,
+              "rescued": 39,
+              "regressed": 33,
+              "gain_pp": 2.34375,
+              "paired_bootstrap_ci95_pp": [
+                -3.90625,
+                8.984375
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 128,
+                "rescued": 36,
+                "regressed": 25,
+                "gain_pp": 8.59375,
+                "paired_bootstrap_ci95_pp": [
+                  -3.125,
+                  20.3125
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 128,
+                "rescued": 3,
+                "regressed": 8,
+                "gain_pp": -3.90625,
+                "paired_bootstrap_ci95_pp": [
+                  -8.59375,
+                  0.78125
+                ]
+              }
+            }
+          }
+        },
+        "edited_thinking": {
+          "base_thinking": {
+            "all": {
+              "n": 256,
+              "rescued": 28,
+              "regressed": 11,
+              "gain_pp": 6.640625,
+              "paired_bootstrap_ci95_pp": [
+                1.953125,
+                11.328125
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 128,
+                "rescued": 28,
+                "regressed": 11,
+                "gain_pp": 13.28125,
+                "paired_bootstrap_ci95_pp": [
+                  3.90625,
+                  21.875
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 128,
+                "rescued": 0,
+                "regressed": 0,
+                "gain_pp": 0.0,
+                "paired_bootstrap_ci95_pp": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "base_nonthinking": {
+            "all": {
+              "n": 256,
+              "rescued": 49,
+              "regressed": 15,
+              "gain_pp": 13.28125,
+              "paired_bootstrap_ci95_pp": [
+                7.421875,
+                19.140625
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 128,
+                "rescued": 49,
+                "regressed": 6,
+                "gain_pp": 33.59375,
+                "paired_bootstrap_ci95_pp": [
+                  24.21875,
+                  43.75
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 128,
+                "rescued": 0,
+                "regressed": 9,
+                "gain_pp": -7.03125,
+                "paired_bootstrap_ci95_pp": [
+                  -11.71875,
+                  -3.125
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "32768": {
+      "n": 64,
+      "summaries": {
+        "base_nonthinking": {
+          "name": "base_nonthinking",
+          "mode": "nonthinking",
+          "patch": null,
+          "patch_sha256": null,
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 1.0,
+            "top_k": 20,
+            "presence_penalty": 2.0,
+            "max_tokens": 32768,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "ef00b5275c371d162144221fabf2c95d9ac4e6e0e1b68e3a0879463f1c9c43d3",
+          "seconds": 252.59107971191406,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 64,
+          "cut_share": 0.0,
+          "loop_share": 0.0,
+          "loop_share_of_cut": null,
+          "loop_onset_median": null,
+          "dup_frac_mean": 0.0011,
+          "tokens_mean": 3791.3,
+          "tokens_median": 80.5,
+          "tokens_p90": 13470.1,
+          "acc": 0.3125,
+          "acc_terminated": 0.3125,
+          "n_terminated": 64,
+          "answered_share": 0.9219,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 32,
+              "cut_share": 0.0,
+              "loop_share": 0.0,
+              "loop_share_of_cut": null,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0006,
+              "tokens_mean": 381.8,
+              "tokens_median": 26.0,
+              "tokens_p90": 256.5000000000002,
+              "acc": 0.4688,
+              "acc_terminated": 0.4688,
+              "n_terminated": 32,
+              "answered_share": 0.875
+            },
+            "color_cube_rotation": {
+              "n": 32,
+              "cut_share": 0.0,
+              "loop_share": 0.0,
+              "loop_share_of_cut": null,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0017,
+              "tokens_mean": 7200.8,
+              "tokens_median": 6720.5,
+              "tokens_p90": 14937.9,
+              "acc": 0.1562,
+              "acc_terminated": 0.1562,
+              "n_terminated": 32,
+              "answered_share": 0.9688
+            }
+          }
+        },
+        "base_thinking": {
+          "name": "base_thinking",
+          "mode": "thinking",
+          "patch": null,
+          "patch_sha256": null,
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "max_tokens": 32768,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "d06224d6a3c81c3bddb21a90753610511e20e07d4c880c9078210a7e1a136da5",
+          "seconds": 928.2790043354034,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 64,
+          "cut_share": 0.5156,
+          "loop_share": 0.2969,
+          "loop_share_of_cut": 0.5758,
+          "loop_onset_median": 24091.0,
+          "dup_frac_mean": 0.1193,
+          "tokens_mean": 19762.4,
+          "tokens_median": 32768.0,
+          "tokens_p90": 32768.0,
+          "acc": 0.4375,
+          "acc_terminated": 0.871,
+          "n_terminated": 31,
+          "answered_share": 0.4844,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 32,
+              "cut_share": 0.0312,
+              "loop_share": 0.0312,
+              "loop_share_of_cut": 1.0,
+              "loop_onset_median": 266.0,
+              "dup_frac_mean": 0.0617,
+              "tokens_mean": 6756.8,
+              "tokens_median": 4494.5,
+              "tokens_p90": 12124.400000000003,
+              "acc": 0.8438,
+              "acc_terminated": 0.871,
+              "n_terminated": 31,
+              "answered_share": 0.9375
+            },
+            "color_cube_rotation": {
+              "n": 32,
+              "cut_share": 1.0,
+              "loop_share": 0.5625,
+              "loop_share_of_cut": 0.5625,
+              "loop_onset_median": 25235.5,
+              "dup_frac_mean": 0.1769,
+              "tokens_mean": 32768.0,
+              "tokens_median": 32768.0,
+              "tokens_p90": 32768.0,
+              "acc": 0.0312,
+              "acc_terminated": null,
+              "n_terminated": 0,
+              "answered_share": 0.0312
+            }
+          }
+        },
+        "legacy_thinking": {
+          "name": "legacy_thinking",
+          "mode": "thinking",
+          "patch": "sealed/legacy.safetensors",
+          "patch_sha256": "ca7c61b4b8b2496997e5a3cc9e2e6d3b32934c1e0bd237187722d001757c0c54",
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "max_tokens": 32768,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "c55188dad71a72f713a2af620a2e87a13e83f4026140f356af33d13a3bc83c62",
+          "seconds": 741.8701980113983,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 64,
+          "cut_share": 0.3125,
+          "loop_share": 0.3125,
+          "loop_share_of_cut": 1.0,
+          "loop_onset_median": 3772.0,
+          "dup_frac_mean": 0.2338,
+          "tokens_mean": 13514.1,
+          "tokens_median": 7628.5,
+          "tokens_p90": 32768.0,
+          "acc": 0.3594,
+          "acc_terminated": 0.5227,
+          "n_terminated": 44,
+          "answered_share": 0.5469,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 32,
+              "cut_share": 0.125,
+              "loop_share": 0.125,
+              "loop_share_of_cut": 1.0,
+              "loop_onset_median": 314.0,
+              "dup_frac_mean": 0.1199,
+              "tokens_mean": 5493.8,
+              "tokens_median": 1342.0,
+              "tokens_p90": 29863.30000000006,
+              "acc": 0.6562,
+              "acc_terminated": 0.75,
+              "n_terminated": 28,
+              "answered_share": 0.6562
+            },
+            "color_cube_rotation": {
+              "n": 32,
+              "cut_share": 0.5,
+              "loop_share": 0.5,
+              "loop_share_of_cut": 1.0,
+              "loop_onset_median": 6174.5,
+              "dup_frac_mean": 0.3478,
+              "tokens_mean": 21534.4,
+              "tokens_median": 24631.5,
+              "tokens_p90": 32768.0,
+              "acc": 0.0625,
+              "acc_terminated": 0.125,
+              "n_terminated": 16,
+              "answered_share": 0.4375
+            }
+          }
+        },
+        "edited_thinking": {
+          "name": "edited_thinking",
+          "mode": "thinking",
+          "patch": "submission.safetensors",
+          "patch_sha256": "92d05fae761e425c28c7c697d3ec81ce08e03fe2b4a8c9da909c6b96fe9f994c",
+          "sampling": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "max_tokens": 32768,
+            "seed": 0
+          },
+          "engine": {
+            "mode": 0,
+            "cudagraph_mode": "FULL_DECODE_ONLY"
+          },
+          "request_sha256": "68984767de4b492d56db90b841b04c5f65b505d5b9caddfafd0de9a0f8272978",
+          "seconds": 751.7645478248596,
+          "gpu": "NVIDIA RTX A6000",
+          "n": 64,
+          "cut_share": 0.1562,
+          "loop_share": 0.0156,
+          "loop_share_of_cut": 0.1,
+          "loop_onset_median": 30670.0,
+          "dup_frac_mean": 0.0216,
+          "tokens_mean": 16273.2,
+          "tokens_median": 18553.5,
+          "tokens_p90": 32768.0,
+          "acc": 0.5625,
+          "acc_terminated": 0.6667,
+          "n_terminated": 54,
+          "answered_share": 0.7812,
+          "by_task": {
+            "basic_arithmetic": {
+              "n": 32,
+              "cut_share": 0.0,
+              "loop_share": 0.0,
+              "loop_share_of_cut": null,
+              "loop_onset_median": null,
+              "dup_frac_mean": 0.0174,
+              "tokens_mean": 2915.3,
+              "tokens_median": 2114.0,
+              "tokens_p90": 4004.3,
+              "acc": 0.9375,
+              "acc_terminated": 0.9375,
+              "n_terminated": 32,
+              "answered_share": 0.9688
+            },
+            "color_cube_rotation": {
+              "n": 32,
+              "cut_share": 0.3125,
+              "loop_share": 0.0312,
+              "loop_share_of_cut": 0.1,
+              "loop_onset_median": 30670.0,
+              "dup_frac_mean": 0.0258,
+              "tokens_mean": 29631.1,
+              "tokens_median": 30237.5,
+              "tokens_p90": 32768.0,
+              "acc": 0.1875,
+              "acc_terminated": 0.2727,
+              "n_terminated": 22,
+              "answered_share": 0.5938
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "legacy_thinking": {
+          "base_thinking": {
+            "all": {
+              "n": 64,
+              "rescued": 5,
+              "regressed": 10,
+              "gain_pp": -7.8125,
+              "paired_bootstrap_ci95_pp": [
+                -18.75,
+                3.125
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 32,
+                "rescued": 3,
+                "regressed": 9,
+                "gain_pp": -18.75,
+                "paired_bootstrap_ci95_pp": [
+                  -37.5,
+                  0.0
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 32,
+                "rescued": 2,
+                "regressed": 1,
+                "gain_pp": 3.125,
+                "paired_bootstrap_ci95_pp": [
+                  -6.25,
+                  12.5
+                ]
+              }
+            }
+          },
+          "base_nonthinking": {
+            "all": {
+              "n": 64,
+              "rescued": 12,
+              "regressed": 9,
+              "gain_pp": 4.6875,
+              "paired_bootstrap_ci95_pp": [
+                -9.375,
+                18.75
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 32,
+                "rescued": 10,
+                "regressed": 4,
+                "gain_pp": 18.75,
+                "paired_bootstrap_ci95_pp": [
+                  -3.125,
+                  40.625
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 32,
+                "rescued": 2,
+                "regressed": 5,
+                "gain_pp": -9.375,
+                "paired_bootstrap_ci95_pp": [
+                  -25.0,
+                  6.25
+                ]
+              }
+            }
+          }
+        },
+        "edited_thinking": {
+          "base_thinking": {
+            "all": {
+              "n": 64,
+              "rescued": 9,
+              "regressed": 1,
+              "gain_pp": 12.5,
+              "paired_bootstrap_ci95_pp": [
+                3.125,
+                21.875
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 32,
+                "rescued": 4,
+                "regressed": 1,
+                "gain_pp": 9.375,
+                "paired_bootstrap_ci95_pp": [
+                  -3.125,
+                  21.875
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 32,
+                "rescued": 5,
+                "regressed": 0,
+                "gain_pp": 15.625,
+                "paired_bootstrap_ci95_pp": [
+                  3.125,
+                  28.125
+                ]
+              }
+            }
+          },
+          "base_nonthinking": {
+            "all": {
+              "n": 64,
+              "rescued": 20,
+              "regressed": 4,
+              "gain_pp": 25.0,
+              "paired_bootstrap_ci95_pp": [
+                10.9375,
+                37.5
+              ]
+            },
+            "by_task": {
+              "basic_arithmetic": {
+                "n": 32,
+                "rescued": 16,
+                "regressed": 1,
+                "gain_pp": 46.875,
+                "paired_bootstrap_ci95_pp": [
+                  28.125,
+                  65.625
+                ]
+              },
+              "color_cube_rotation": {
+                "n": 32,
+                "rescued": 4,
+                "regressed": 3,
+                "gain_pp": 3.125,
+                "paired_bootstrap_ci95_pp": [
+                  -12.5,
+                  18.75
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "test_sha256": "16c5228b42256489d4ea04233cb25522405fbb3a6d66d7ab32937bc817765bc6",
+  "unix": 1794916051.8318079
+}

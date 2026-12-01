@@ -1,0 +1,29 @@
+{
+  "patch": "patches/L23_boundary_redirect.safetensors",
+  "checks": [
+    {
+      "index": 5,
+      "kl_runtime_to_weights": 0.0002601415035314858,
+      "top1_agreement": 1.0
+    },
+    {
+      "index": 10,
+      "kl_runtime_to_weights": 5.334874586537808e-08,
+      "top1_agreement": 1.0
+    },
+    {
+      "index": 7,
+      "kl_runtime_to_weights": 2.4726141418796033e-05,
+      "top1_agreement": 1.0
+    }
+  ],
+  "v_norm": 0.9999999403953552,
+  "detector_bad_mean": 3.801522731781006,
+  "residual_shift_norm": 2.19004225730896,
+  "delta_frobenius": 2.189295530319214,
+  "rescued_fit_ids": [
+    "gsm8k_train_2881",
+    "gsm8k_train_1010"
+  ],
+  "damaged_fit_ids": []
+}

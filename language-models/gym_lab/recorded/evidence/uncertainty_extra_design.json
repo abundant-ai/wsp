@@ -1,0 +1,72 @@
+{
+  "extra_mapping": {
+    "However": [
+      10883
+    ],
+    "however": [
+      94459
+    ],
+    " However": [
+      4213
+    ],
+    " however": [
+      4611
+    ],
+    "Actually": [
+      50821
+    ],
+    "actually": [
+      70546
+    ],
+    " Actually": [
+      32645
+    ],
+    " actually": [
+      3404
+    ],
+    "Maybe": [
+      20734
+    ],
+    "maybe": [
+      35542
+    ],
+    " Maybe": [
+      10380
+    ],
+    " maybe": [
+      6970
+    ],
+    "Perhaps": [
+      30442
+    ],
+    "perhaps": [
+      63068
+    ],
+    " Perhaps": [
+      18200
+    ],
+    " perhaps": [
+      8106
+    ]
+  },
+  "extra_ids": [
+    3404,
+    4213,
+    4611,
+    6970,
+    8106,
+    10380,
+    10883,
+    18200,
+    20734,
+    30442,
+    32645,
+    35542,
+    50821,
+    63068,
+    70546,
+    94459
+  ],
+  "fixed_scale": -2,
+  "reason": "After Wait suppression, cube traces continue reconsideration with However/Actually/Maybe/Perhaps; test broader reconsideration transitions with separate opposite control and fixed incumbent combination."
+}

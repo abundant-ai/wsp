@@ -1,0 +1,18 @@
+Qwen GSM8K vectors are derived from the saved L23_end_component_construction.pt.
+Reader: v. Writer: (resid_end - resid_bad) / 3.801522731781006.
+The denominator is the ORIGINAL recorded detector_bad_mean from
+recorded/evidence/L23_end_component_translation.json. Recomputing the dot product
+under a different CPU/BLAS configuration produced 3.8015224933624268, enough to
+change seven BF16 entries after rounding. Using the recorded scalar reproduces
+the full archived tensor exactly against the pinned original model matrix.
+This is fixed-edit replay, not a new fit or a newly selected patch.
+
+Qwen Gym vectors are the original closing_offset.safetensors. The recipe updates
+rows 3655,11158,13428,13784 at -2 times delta and row248069 at +1 times delta.
+The complete resulting tensor was checked against the archived patch hash.
+
+Gemma's formula uses the original token embeddings and the tokenizer, with no
+bundled Gemma model values. Both edited rows were checked against the archived
+patch using separately fetched authorized original rows and the saved token-ID
+mapping. The whole original Gemma checkpoint was not downloaded/re-evaluated
+for publication. Runtime replay verifies the complete replacement tensor hash.

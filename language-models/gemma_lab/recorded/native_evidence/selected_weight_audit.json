@@ -1,0 +1,19 @@
+{
+  "changes": {
+    "model.embed_tokens.weight": {
+      "entries": 2291,
+      "shape": [
+        262144,
+        1152
+      ],
+      "rows": [
+        8072,
+        61983
+      ]
+    }
+  },
+  "patch_sha256": "473f69ea6df06211045617717bcb3fed55df9d1c47b0832e29605ad0888b79af",
+  "original_sha256": "3d4ef8d71c14db7e448a09ebe891cfb6bf32c57a9b44499ae0d1c098e48516b6",
+  "candidate_sha256": "ccb4b1d35b032884334c4f772c11f78e10c1ecf3ead9fd042b9b10a50223e379",
+  "all_other_tensors_identical": true
+}

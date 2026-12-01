@@ -1,0 +1,10 @@
+{"iteration": 13, "base": "iter-12.pt", "used": 0}
+{"probe": "i13-vertical-smooth-practice", "accuracy": 84.175, "ce": 0.46051, "used": 8, "class_accuracy": [75.8, 95.8, 72.5, 90.2, 72.5, 94.2, 54.2, 92.0, 97.8, 96.8], "confirm_accuracy": 83.867}
+PRACTICE_PAIRED {'rescued': 57, 'regressed': 56, 'gain': 0.02500000037252903}
+{"probe": "i13-vertical-smooth-up", "accuracy": 79.5, "ce": 0.51817, "used": 16, "class_accuracy": [77.0, 96.0, 82.5, 89.8, 46.8, 88.2, 33.2, 93.5, 95.2, 92.8], "confirm_accuracy": 79.1}
+SHIFT_PAIRED up {'rescued': 30, 'regressed': 62, 'gain': -0.800000011920929}
+{"probe": "i13-vertical-smooth-down", "accuracy": 81.425, "ce": 0.51294, "used": 24, "class_accuracy": [73.0, 94.5, 35.0, 86.5, 85.5, 95.2, 64.0, 84.5, 98.8, 97.2], "confirm_accuracy": 81.3}
+SHIFT_PAIRED down {'rescued': 91, 'regressed': 41, 'gain': 1.25}
+{"probe": "i13-vertical-smooth-development", "accuracy": 83.446, "ce": 0.47155, "used": 122, "class_accuracy": [78.9, 95.7, 73.9, 89.8, 70.9, 91.9, 51.5, 90.8, 95.5, 95.5], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 597, 'regressed': 619, 'gain': -0.04399999976158142}
+{"saved": "iter-13.pt", "selected": "iter-12.pt", "batches": 122, "interpretation": "Mean-preserving vertical head smoothing tested on natural images and both one-pixel vertical shifts. Natural confirmation 83.9667 -> 83.8667; candidate choice uses natural confirmation, while shift results test the stated mechanism."}

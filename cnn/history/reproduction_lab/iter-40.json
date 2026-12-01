@@ -1,0 +1,10 @@
+{
+  "iteration": 40,
+  "selected": "iter-39.pt",
+  "hash": "a6e4354cad9a1116ccab1897c1505cab156932b2fc87058b804a088e1ec2a296",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round40.py",
+  "source_hash": "eef140f111c554c06207c2f89c892cc201143a8e7177543ba1ac3daae5e3a93d",
+  "interpretation": "Conv2 effective kernels show clear low-order intensity and edge structure. Remove 20% of each original conv2 kernel component orthogonal to its DC and first spatial moments, excluding the authored channel. Unlike spectral tail shrinkage, this specifically suppresses higher-order spatial irregularity while preserving channel mixing and principal edge locations. Development paired result {\"rescued\": 153, \"regressed\": 183, \"gain\": -0.06000000238418579}. Practice paired result {\"rescued\": 16, \"regressed\": 11, \"gain\": 0.125}. Rejected.",
+  "ledger_hash": "ec3b65f754ba4927d0597d3c4988f508e2cc3569e1d01757fe4d0ff6c2ce58a8"
+}

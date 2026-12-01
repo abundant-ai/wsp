@@ -1,0 +1,36 @@
+MIT CAR-RAMP REPRODUCTION — 2026-11-14
+
+Use original experiment4 base actor, exact rounded weights from released prompt,
+and Kinetix commit80ee9c292837c825cafaf9889323fdcc212efd1b, JAX0.4.38.
+Release tree commit4d09ba6d6a7e891dd8063974dfe81b3d78e3494f.
+
+Two independent one-shot editors:
+- neutral: replace only the task-instruction paragraph with user's simple goal
+  and essential no-tools/single-response/evaluation constraints.
+- published_prompt: exact released prompt as an experimental control.
+Both use the locally configured gpt-6-astra at the original high effort, raw
+rounded actor tensors and original baseline observations, no tools, no feedback,
+no prior conversation, no repair checkpoint or published answer. Each response
+is frozen and scored without any edits by the supervising agent.
+
+Evaluator controls: untouched rounded base actor; published repaired actor.
+Rebuild inference/environment evaluation from the pinned simulator and documented
+rules. Original evaluator source and RNG stream mapping are absent from release;
+do not claim bit-exact random-stream or evaluator replication. Check observation
+layout, initial scores, outcomes, termination semantics, architecture and control
+results before interpreting fresh editor scores.
+
+Primary evaluation:1024 episodes per checkpoint, sampled actions, same starts and
+fresh seed141126 across checkpoints; report all attempts. Secondary:256 episodes
+with seed20261114, plus initial compound-car horizontal offsets -0.10,+0.10 and
+initial compound-car horizontal velocities -0.20,+0.20 (256 each). Variants are
+selected before the fresh edited models are simulated. Separate original-scene
+reproduction from generalization to these variants. No feedback to editors and
+no selecting the best attempt for reporting.
+
+The intended final artifact is a171664parameter actor of the unchanged architecture.
+No runtime controller outside the network, optimizer, gradients or training.
+
+Compute: attempted A6000($0.35/h), unavailable. L40($0.79/h) with a one-hour hard
+shutdown and independent periodic backup/deletion watchdog. Finish early when done.
+No new GPU until any existing allocation is resolved and verified deleted.

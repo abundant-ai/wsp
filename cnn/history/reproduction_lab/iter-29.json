@@ -1,0 +1,10 @@
+{
+  "iteration": 29,
+  "selected": "i29-trouser_leg_gap.pt",
+  "hash": "9c46e8ca3ee127d546ba5c5465c8d631c9ebafe5b7d686711e628e44b6adb893",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round29.py",
+  "source_hash": "9639d5bae97315d3bf87ed18fe08c30d63c5d8fe05690c08185eca941fb5838c",
+  "interpretation": "The authored valley channel is especially active on trousers, where the lower central dark gap separates two legs. Add a modest fixed lower-center gap readout for trouser versus dress. This tests a distinct geometric cue in an already reliable class rather than further garment-threshold changes. Development paired result {\"rescued\": 11, \"regressed\": 4, \"gain\": 0.014000000432133675}. Practice paired result {\"rescued\": 1, \"regressed\": 1, \"gain\": 0.0}. Accepted.",
+  "ledger_hash": "51e99c551d7f2f185c1ad70b28f97f1c9866f0ac8303bc97999ff1fbda0ddcd9"
+}

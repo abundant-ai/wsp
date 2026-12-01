@@ -1,0 +1,6 @@
+{"iteration": 61, "base": "iter-60.pt", "used": 0}
+{"probe": "i61-pocket-ablation-practice", "accuracy": 84.4, "ce": 0.44675, "used": 8, "class_accuracy": [78.5, 96.2, 72.0, 87.0, 76.0, 94.2, 55.2, 92.8, 97.0, 95.0], "confirm_accuracy": 84.4}
+PRACTICE_PAIRED {'rescued': 2, 'regressed': 2, 'gain': 0.0}
+{"probe": "i61-pocket-ablation-development", "accuracy": 83.872, "ce": 0.45789, "used": 106, "class_accuracy": [80.4, 96.2, 74.0, 87.1, 74.8, 92.9, 51.7, 91.6, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 7, 'regressed': 12, 'gain': -0.009999999776482582}
+{"saved": "iter-61.pt", "selected": "iter-60.pt", "batches": 106, "interpretation": "Pocket readout removal in selected parity59 context. Confirmation 84.4333->84.4000; development 83.8820->83.8720. No strength sweep; current59 activation caches used."}

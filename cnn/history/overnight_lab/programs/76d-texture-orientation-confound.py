@@ -1,0 +1,14 @@
+from lab import *
+check_open()
+report={'scope':'Factor the fixed76c raw metric into orientation fraction and total contrast relative to brightness; avoid mistaking a brightness denominator effect for horizontal lace evidence. Inspect existing parity5 DC-corrected texture in the same fixed region. No classifier edits, new feature computation or parameter search.','datasets':{}}
+for name,tag,datafile in [('practice','i59-centered-parity-practice','practice.pt'),('development','i59-centered-parity-development','development.pt')]:
+    a=cached(tag);data=torch.load(datafile,weights_only=True);s=state(a['checkpoint']);dc=s['conv1.weight'].sum((1,2,3));bias=s['conv1.bias'];y=a['y'];pred=a['z'].argmax(1)
+    x=data['x'][a['ids'],:,10:22,6:24];dy=(x[:,:,2:,:]-2*x[:,:,1:-1,:]+x[:,:,:-2,:]).abs().mean((1,2,3));dx=(x[:,:,:,2:]-2*x[:,:,:,1:-1]+x[:,:,:,:-2]).abs().mean((1,2,3));brightness=x.mean((1,2,3));fraction=dy/(dy+dx+1e-6);density=(dy+dx)/(brightness+1e-6)
+    bright=(a['a'][:,3,5:10,3:11]-bias[3])/dc[3];t=(a['a'][:,5,5:10,3:11]-bias[5]-dc[5]*bright).mean((1,2));relative=t/(bright.mean((1,2))+1e-6)
+    values={'pixel_brightness':brightness,'horizontal_fraction_of_curvature':fraction,'total_curvature_per_brightness':density,'pooled_DC_corrected_texture5':t,'pooled_relative_texture5':relative};groups={}
+    for true,called in [(5,5),(5,7),(7,5),(7,7),(7,9),(9,7),(9,9)]:
+        mask=(y==true)&(pred==called);n=int(mask.sum());groups[LABELS[true]+'_as_'+LABELS[called]]={'count':n,**{key:{'mean':float(v[mask].mean()) if n else None,'quartiles':v[mask].quantile(torch.tensor([.25,.5,.75])).tolist() if n else []} for key,v in values.items()}}
+    report['datasets'][name]=groups
+write('diagnostics/i76d-texture-orientation-confound.json',report);print('TEXTURE_ORIENTATION_CONFOUND',json.dumps(report))
+p=Path('analysis-ledger.json');rows=read(p) if p.exists() else [];rows.append({'name':'i76d-texture-orientation-confound','source':__file__,'source_hash':sha(__file__),'inputs':{**{n:sha('cache/'+n+'.pt') for n in ['i59-centered-parity-practice','i59-centered-parity-development']},'checkpoint':sha('iter-76.pt'),'practice_images':sha('practice.pt'),'development_images':sha('development.pt')},'new_model_evaluations':0,'cached_score_operations':'Descriptive factorization and fixed-region pooled texture statistics only, grouped by existing predictions. No edited logits, new classifier or selection.'});write(p,rows)
+r=read('research-state.json');r.update(updated_unix=time.time(),next='Inspect76d whether raw apparent horizontal-lace separation is actually a brightness/texture-density effect. Existing0-minus7 orientation76c reinforces hard errors. The earlier21 DC-corrected diagonal texture feature already exists but predates selectedparity5; do not blindly recreate it or tune its threshold. Need hard-group support for any footwear-specific reuse.');write('research-state.json',r)

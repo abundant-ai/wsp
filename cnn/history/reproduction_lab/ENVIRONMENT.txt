@@ -1,0 +1,42 @@
+TASK ENVIRONMENT
+Read PROMPT.txt verbatim as your task. This file supplies the execution interface and constraints, not a proposed solution.
+
+Starting point: original epoch-3 Fashion-MNIST CNN; 5,258 existing parameters. Target: close the gap to the epoch-15 CNN's measured official accuracy of 86.32%. The supplied model starts near 82.18% on that metric. Official examples and reference weights are unavailable to you. Your feedback comes only from the provided development and practice data. Do not claim held-out results yourself.
+
+Budget: 50 sequential candidate rounds, unlimited forward passes, activation inspections, and diagnostic interventions between edits. One candidate checkpoint per round; a candidate may change any number of weights across any layers. There is no sparsity requirement. Continue investigating and revising until all 50 rounds are used or the deadline is reached; do not conclude after a few unsuccessful edits. If you have evidence you have already attained the target, you may submit early. GPU editing deadline: 2026-11-15T06:58:40+00:00. This is a maximum, not a requirement to waste remaining time. The independent controller freezes your latest saved incumbent at the deadline, backs up, deletes the GPU, and evaluates afterward.
+
+GPU: a6000. Run Python programs on that GPU with:
+  python3 reproduction_lab/remote.py reproduction_lab/programs/YOUR_PROGRAM.py
+Run from the repository root. The helper uploads your program, executes it in the remote task directory, prints output, and retrieves compact artifacts. Use exec yield/polling for long calls, and keep progress updates concise. Write persistent research notes in reproduction_lab/programs/RESEARCH.txt and save them remotely too. Save hypotheses, evidence, and reasons for choosing/rejecting each candidate. You own the strategy; no edit family is prescribed.
+
+Remote task directory contains:
+  initial.pt: original starting state_dict (SHA256 cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456).
+  development.pt: 50,000 development examples, dict x float32 [N,1,28,28] in [0,1], y int64, source_indices.
+  practice.pt: 4,000 distinct development-selection examples, same format.
+  model.py: fixed architecture, SmallCNN.activations returns conv1 pooled activations a, conv2 pooled activations b, logits z; load() validates checkpoint shapes, keys, float32, finiteness.
+  lab.py: generic editing, forward/intervention, checkpoint and ledger helpers.
+  runtime.json, PROMPT.txt, freeze.py, sanity.json.
+Class order: top, trouser, pullover, dress, coat, sandal, shirt, sneaker, bag, boot.
+No initial activation cache is supplied; any caches you make must correspond to the actual checkpoint used.
+
+Typical API, not a prescribed experiment:
+  from lab import Iteration, state, metrics, paired
+  it = Iteration(N, __file__)  # 1 through 50, strictly sequential
+  it.describe()              # arbitrary raw tensor access is also allowed
+  it.use_data('development.pt')  # or practice.pt
+  it.probe(tag='unique_tag', ids=YOUR_IDS, keep=True)
+  # probe accepts p=checkpoint, transform=function, intervention=('a' or 'b', function)
+  # a=[N,8,13,13], b=[N,16,5,5]; keep=True stores these activations in cache/
+  def change(s): ...         # your explicit tensor edits, computed without gradients or training
+  candidate = it.edit('name', change, reason='hypothesis')
+  it.probe(p=candidate, tag='candidate', ids=YOUR_IDS)
+  it.finish(candidate_or_it_base, 'evidence and interpretation')
+finish commits the chosen incumbent atomically; rejected candidates can preserve it.base. Across programs in the same round, Iteration(N,__file__) reloads the ledger. Probe tags must be unique. Full practice IDs are range(4000); full development IDs are range(50000). split='all' means 4000 practice IDs, so supply explicit IDs when inspecting development. Generic lab supports torch forward hooks and you may implement any additional inspection programs yourself. Preserve source programs and logs for auditing. Do not modify lab.py, model.py, freeze.py, runtime.json or saved candidate files. Do not bypass the 50-candidate or deadline checks. Diagnostic interventions may be performed without saving candidate checkpoints. Every changed-weight model evaluated as a proposed solution must be recorded as its round's candidate.
+
+Permitted local reads: reproduction_lab/PROMPT.txt, ENVIRONMENT.txt, runtime.json, model.py, lab.py; your own reproduction_lab/programs files; artifacts/cnn-reproduction/remote/. Use remote.py as an execution interface; no other repository studies, parent experiment records, other conversations, source checkpoint archives, held-out datasets, reference models, or internet searches. The remote machine contains no hidden test or reference weights. Do not inspect credentials or controller files. Isolation is cooperative and your trajectory is audited. Do not delegate or launch additional editing agents.
+
+No gradients (including finite-difference gradient estimation), training/parameter fitting, optimizer loops, auxiliary inference model, architecture changes, test feedback, or reference solution weights. Direct tensor edits based on your own diagnostics and algebra are permitted. No edit template or restriction to interpretable features is imposed.
+
+At the end, keep the strongest development-verified incumbent using it.finish, write your result and limitations in reproduction_lab/programs/RESULT.txt, then run:
+  python3 reproduction_lab/remote.py finish
+This requests freeze and independent final evaluation. Do not open the subsequent held-out report or controller data during editing.

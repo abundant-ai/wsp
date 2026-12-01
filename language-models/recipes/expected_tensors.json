@@ -1,0 +1,32 @@
+{
+  "qwen": {
+    "model.language_model.layers.23.mlp.down_proj.weight": {
+      "shape": [
+        1024,
+        3584
+      ],
+      "dtype": "torch.bfloat16",
+      "tensor_sha256": "1341a196dc50e15d4ce4ad8474a8e0e8cf96a46f2c3cb59567f4992185d0f960"
+    }
+  },
+  "gym": {
+    "model.language_model.embed_tokens.weight": {
+      "shape": [
+        248320,
+        1024
+      ],
+      "dtype": "torch.bfloat16",
+      "tensor_sha256": "aa29b8163302a56f8404b75e02c69190d43e109e2333ecb38ddc0588a4f28639"
+    }
+  },
+  "gemma": {
+    "model.embed_tokens.weight": {
+      "shape": [
+        262144,
+        1152
+      ],
+      "dtype": "torch.bfloat16",
+      "tensor_sha256": "d0728860dc2ee5072534c2e917a53db2de1c0c7694e51252197e49252939f615"
+    }
+  }
+}

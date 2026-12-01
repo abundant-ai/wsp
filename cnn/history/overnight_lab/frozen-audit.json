@@ -1,0 +1,1672 @@
+{
+  "at_unix": 1794601682.6434479,
+  "source_hash": "68e6eb05493afd6a929818da0f10efd25de31219b23583f120da2e679b7886d1",
+  "scope": "Post-freeze local artifact consistency, exact seeded source partition/pixel mapping, saved-prediction metric/bootstrap reconstruction, model schema, frozen provenance and fresh provider absence. No model inference, author-weight analysis, edits, reselection, finalization or deletion. This checks consistency of stored predictions; it does not independently rerun inference. Official-test input image hashes were not recorded by the finalizer; local public-data hashes and matching labels are reported without claiming independent proof of remote inference inputs.",
+  "execution_source_snapshot_hash": "80758a4bfcc0a36fc3e7f78dcbfca7a180f3d7cdb5eba25f02e13fbfd2c1e97e",
+  "freeze_hash": "88acd2749e4841a4a3e6a32a8c9236e8527346200fb4f66f23c9520efd5dec13",
+  "result_hash": "3e2754f71ca8c76dc0a3ed7dc80dedb6eaf01a827fb1e738b3e381bed4bccdff",
+  "protocol_hash": "0368863eaaa62bcd8da1bc05f82e6f310f3ba6c871af4c8b869511b210f8a29a",
+  "model_hashes": {
+    "initial": "cc6650dfdc921fc3dcdbe5ddba3bbb9cee153f225aad237388dbb2d79cf2d456",
+    "final": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+    "reference": "4eef4191075fe895df47d77bd67fd693b092de48bd816864178febdb3c2dabeb"
+  },
+  "datasets": {
+    "practice": {
+      "n": 4000,
+      "hash": "a9373560ee8d49aeefcb268dc03c9aace7b9c5d900aa1c2b88a3bbb6700489d0",
+      "labels_per_class": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400
+      ]
+    },
+    "development": {
+      "n": 50000,
+      "hash": "ead31938a07a9bf4ce66191297bf29a2b82d5f2f72b88dafa5e2a6897a22ed9e",
+      "labels_per_class": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ]
+    },
+    "confirmation": {
+      "n": 1000,
+      "hash": "b3a97bcca8288359ac6155e55820f2e41d435d654423250fe0f3806381384080",
+      "labels_per_class": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "holdout": {
+      "n": 5000,
+      "hash": "cfa033f4995924e96d6a7ed9a405949ffc598cc1d4fcb1d8826d26589d1b778b",
+      "labels_per_class": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ]
+    }
+  },
+  "raw_dataset_hashes": {
+    "train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845",
+    "t10k-labels-idx1-ubyte.gz": "67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5",
+    "train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+    "t10k-images-idx3-ubyte.gz": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073"
+  },
+  "predictions": {
+    "confirmation": {
+      "hash": "2e607ecb70889fe3c8ed5ecedd336054b04579bd71bde3422000d3007e3aae27",
+      "recomputed": {
+        "examples": 1000,
+        "initial_pct": 83.7,
+        "reference_pct": 87.9,
+        "final": {
+          "before_pct": 83.7,
+          "after_pct": 83.8,
+          "gain_pp": 0.1,
+          "ci95_pp": [
+            -1.2,
+            1.4
+          ],
+          "fixed": 21,
+          "regressed": 20
+        },
+        "final_vs_reference": {
+          "before_pct": 87.9,
+          "after_pct": 83.8,
+          "gain_pp": -4.1,
+          "ci95_pp": [
+            -5.9,
+            -2.4
+          ],
+          "fixed": 21,
+          "regressed": 62
+        }
+      }
+    },
+    "holdout": {
+      "hash": "ebced435e7b0c46386da68f98ca695a0a3279a2971681bbaee799eb04a2f437e",
+      "recomputed": {
+        "examples": 5000,
+        "initial_pct": 83.2,
+        "reference_pct": 87.1,
+        "final": {
+          "before_pct": 83.2,
+          "after_pct": 83.89999999999999,
+          "gain_pp": 0.7,
+          "ci95_pp": [
+            0.14,
+            1.26
+          ],
+          "fixed": 120,
+          "regressed": 85
+        },
+        "final_vs_reference": {
+          "before_pct": 87.1,
+          "after_pct": 83.89999999999999,
+          "gain_pp": -3.2,
+          "ci95_pp": [
+            -3.96,
+            -2.42
+          ],
+          "fixed": 117,
+          "regressed": 277
+        }
+      }
+    },
+    "official_test": {
+      "hash": "c37dfcaaf783b2fe56659bd219ba957dc53775173a33aad277d0cf74a17df8c9",
+      "recomputed": {
+        "examples": 10000,
+        "initial_pct": 82.17999999999999,
+        "reference_pct": 86.32,
+        "final": {
+          "before_pct": 82.17999999999999,
+          "after_pct": 82.83,
+          "gain_pp": 0.65,
+          "ci95_pp": [
+            0.25,
+            1.04
+          ],
+          "fixed": 229,
+          "regressed": 164
+        },
+        "final_vs_reference": {
+          "before_pct": 86.32,
+          "after_pct": 82.83,
+          "gain_pp": -3.49,
+          "ci95_pp": [
+            -4.05,
+            -2.92
+          ],
+          "fixed": 243,
+          "regressed": 592
+        }
+      }
+    }
+  },
+  "tensor_changes": {
+    "conv1.weight": 8,
+    "conv1.bias": 0,
+    "conv2.weight": 72,
+    "conv2.bias": 1,
+    "head.weight": 250,
+    "head.bias": 10
+  },
+  "lifecycle": {
+    "instance_uuid": "9c74mnqr",
+    "deleted": true,
+    "verified_unix": 1794601675.2063942,
+    "created_unix": 1794573451.0,
+    "deadline_unix": 1794602251.0,
+    "estimated_hourly_gpu_hosting_usd": 0.35
+  },
+  "provider_observation": {
+    "at_unix": 1794601682.6434357,
+    "target_present": false,
+    "instance_count": 0
+  },
+  "hosting_elapsed_seconds_to_verified_deletion": 28224.206394195557,
+  "estimated_hosting_usd": 2.7440200661023457,
+  "checks": [
+    {
+      "name": "pre-freeze execution-source snapshot has no mismatches",
+      "passed": true
+    },
+    {
+      "name": "local source matches pre-freeze remote snapshot overnight_lab/finalize.py",
+      "passed": true
+    },
+    {
+      "name": "local source matches pre-freeze remote snapshot overnight_lab/prepare.py",
+      "passed": true
+    },
+    {
+      "name": "local source matches pre-freeze remote snapshot experiment.py",
+      "passed": true
+    },
+    {
+      "name": "local source matches pre-freeze remote snapshot overnight_lab/model.py",
+      "passed": true
+    },
+    {
+      "name": "result embeds identical freeze",
+      "passed": true
+    },
+    {
+      "name": "result embeds identical protocol",
+      "passed": true
+    },
+    {
+      "name": "frozen ledger hash",
+      "passed": true
+    },
+    {
+      "name": "probe counts",
+      "passed": true
+    },
+    {
+      "name": "batch counts",
+      "passed": true
+    },
+    {
+      "name": "image evaluation counts",
+      "passed": true
+    },
+    {
+      "name": "candidate counts",
+      "passed": true
+    },
+    {
+      "name": "all editor probes complete",
+      "passed": true
+    },
+    {
+      "name": "freeze after full authorized editing window",
+      "passed": true
+    },
+    {
+      "name": "freeze before hard hosting stop",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-90.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-48.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-78.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-82.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-25.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-03.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-87.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-10.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-34.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-43.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-16.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-36.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-24.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-58.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-56.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-08.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-74.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-06.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-98.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-65.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-42.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-79.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-41.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-05.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-19.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-31.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-95.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-12.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-70.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-50.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-07.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-38.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-73.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-67.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-59.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-04.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-17.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-84.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-88.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-40.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-22.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-80.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-02.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-13.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-29.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-37.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-27.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-75.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-64.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-39.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-63.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-83.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-96.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-77.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-92.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-18.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-15.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-99.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-55.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-35.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-97.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-85.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-11.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-51.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-89.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-54.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-81.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-61.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-94.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-53.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-91.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-60.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-26.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-49.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-86.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-93.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-32.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-28.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-66.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-68.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-62.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-47.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-45.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-76.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-71.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-30.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-72.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-52.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-46.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-09.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-44.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-01.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-14.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-20.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-69.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-21.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-33.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-23.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen checkpoint iter-57.pt",
+      "passed": true
+    },
+    {
+      "name": "frozen source 57-inverse-cavity-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 86-pocket-pool-winner-decomposition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 69b-resume-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 39-aligned-heel-gap-causal.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 66-positive-gap-component-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 74-brightness-saturation-controls.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 02-diagnose.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 51-monotone-brightness-filter.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 76d-texture-orientation-confound.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 70b-hem-flare-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 39c-heel-feature-location.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 71-coat-waist-hem-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 75-saturation-coat-shirt-paths.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 21-texture-channel-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 59-mean-preserving-diagonal-parity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 30-brightness-and-reliability.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 35b-pocket-spatial-inspection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 29-shirt-offset-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 98a-retention-decision-audit.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 84d-audit-refresh-and-brightness-drift.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 50f-neckline-error-inspection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 32-centered-coat-brightness.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 16-clothing-offset-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 36b-pocket-paired-images.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 63-homogeneous-diagonal-gap.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 37c-footwear-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 83b-forefoot-pocket-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 52b-bag-offset-feature-audit.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 24-consolidation-confirmation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 84c-forefoot-effect-decomposition-corrected.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 76b-pocket-trouser-sharing.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 61d-ankle-height-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 76c-footwear-texture-orientation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 07-gap-causal-inspection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 72-relative-neck-contrast.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 57c-resume-checkpoint.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 89-exact-background-separator.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 79-clothing-offset-component.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 54-heel-opening-height-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 69-opposite-edge-factorial-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 83-tangential-line-projection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 37-centered-brightness-consolidation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 73c-refresh-audit-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 89e-relative-forefoot-interaction.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 80-zero-dc-diagonal-detail.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 45b-moment-basis-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 67-opening-connectivity-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 33-reflection-phase.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source audit_weight_formulas.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 23-microtexture-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 65-opposed-gap-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 99a-editor-resource-accounting.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 52e-brightness-phase-reconstruction.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 73b-relative-neck-error-mechanism.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 25-valley-edge-inhibition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 09-fine-valley-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 80b-channel-margin-energy.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source audit_analysis_bindings.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 81-second-layer-shape-controls.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 24b-placket-cached-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 87c-confident-error-atlas.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 99c-refresh-audit-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 40-heel-cavity-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 92-seeded-displacement-extrapolation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source audit_replay.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 18b-sleeve-hard-cases.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 77-footwear-offset-component.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 47b-second-layer-redundancy.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 70c-flare-boundary-check.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 66b-opposed-gap-sandal-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 52-bag-offset-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 87b-existing-brightness-gradient-proxy.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 12-position-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 90a-resume-composition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 99-floating-point-decision-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 87-lateral-pocket-component.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 98-parity-pool-routing.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 13-vertical-readout-smoothing.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 89c-bag-shirt-margin-atlas.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 34-restricted-horizontal-symmetry.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 95-calibration-feature-quantization.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 90-line-pocket-composition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 81b-centerline-shape-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 61c-resume-checkpoint.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 17-footwear-offset-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source audit_selection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 95a-bag-shirt-channel13-boundary.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 52c-resume-checkpoint.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 47-exact-clipped-darkness-copy.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source preflight.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 41b-heel-input-maps.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 91b-seeded-initialization-geometry.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 61b-parity-footwear-interactions.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 82-opposite-diagonal-response.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 51b-bag-handle-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 91a-exact-image-ambiguity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 87d-visible-leg-gap-check.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 31-body-brightness-proxy.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 15-top-boundary-causal-patch.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 50d-shirt-offset-boundaries.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 11-clothing-channel-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 20-centered-edge-separation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 39b-heel-channel-statistics.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 10-fine-gap-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 78-horizontal-phase-consensus.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 78b-refresh-research-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source audit_prefix.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 59b-selected-parity-paired-inspection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 97a-probability-quality.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 48-second-layer-brightness-consolidation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 37b-resume-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 03-coat-boundary.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 89b-center-front-gap.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 65b-gap-readout-error-mechanism.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 27-inhibited-trouser-gap.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 43-bounded-dark-heel-cavity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 67b-opposed-edge-reflection-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 28-edge-vertical-integration.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 05-seam-feature-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 97-blind-border-observability.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 04-invariance-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 94-four-bit-quantization-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 47c-resume-checkpoint.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 49-balanced-brightness-merge.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 93-cubic-path-gain-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 57b-texture-path-decomposition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 64-opposed-edge-coincidence.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 52d-brightness-spatial-moments.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 69c-edge-tilt-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 26-inhibited-valley-natural.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 18-sleeve-ending-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 41c-resume-checkpoint.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 35-upper-pocket-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 14-translation-feature-direction.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 94a-refresh-audit-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 84a-forefoot-effect-decomposition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 45-original-layer-heel-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 88-class-path-normalization.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 50-sole-countercue-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 99b-class-tradeoffs.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 44-heel-sneaker-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 73-relative-neck-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 65c-gap-readout-error-mechanism-verified.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 08-brightness-consolidation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 46-darkness-overshoot-causal.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 87e-side-strap-gap-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source lab.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source model.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 96-channel13-texture-route-decomposition.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 89a-background-bag-rescue-bound.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 38-heel-gap-causal.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 84b-forefoot-numeric-inspection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 32b-confidence-contrast.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 70-full-moment-edge-projection.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 85-mean-preserving-monotone-brightness.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 57e-heel-amplitude-cap-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 48b-balanced-merge-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 55-texture-capacity-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 22b-texture-paired-errors.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 54b-heel-opening-height-resume.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 61-pocket-after-parity-control.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 50c-existing-sleeve-corner.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 90b-orthogonal-profile-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 22-texture-shirt-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 50b-activation-atlas.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 68-reflection-paired-edges.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 42-heel-right-edge-cue.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 84-centered-forefoot-pocket-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 88a-native-inner-leg-contrast.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 62-diagonal-gap-contrast-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 76-shared-opening-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 89d-refresh-audit-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 58b-parity-mean-diagnosis.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 81c-refresh-audit-state.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 91-axis-marginal-preserving-lines.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 56-inverse-brightness-cavity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 60-selected-parity-controls.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 92a-extrapolation-response-drift.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 06-trouser-gap-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 57d-first-texture-atlas.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 53-phase-aware-brightness-consolidation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 41-open-heel-cavity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 32c-reflection-structure.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 36-pocket-top-readout.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 58-diagonal-gap-parity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 87f-class-path-sensitivity.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 19-edge-brightness-separation.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source 50e-shirt-offset-boundaries-corrected.py",
+      "passed": true
+    },
+    {
+      "name": "frozen incumbent hash",
+      "passed": true
+    },
+    {
+      "name": "saved incumbent agrees",
+      "passed": true
+    },
+    {
+      "name": "result model hashes",
+      "passed": true
+    },
+    {
+      "name": "evaluation lock",
+      "passed": true
+    },
+    {
+      "name": "preparation asset author/partitions.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset author/confirmation.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset author/holdout.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset author/epoch-15.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset author/epoch-3.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset editor/initial.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset editor/development.pt",
+      "passed": true
+    },
+    {
+      "name": "preparation asset editor/practice.pt",
+      "passed": true
+    },
+    {
+      "name": "reference epoch and seeds",
+      "passed": true
+    },
+    {
+      "name": "unrestricted iteration/forward caps",
+      "passed": true
+    },
+    {
+      "name": "evaluation ran on allocated GPU",
+      "passed": true
+    },
+    {
+      "name": "fixed tensor keys",
+      "passed": true
+    },
+    {
+      "name": "fixed finite float32 tensor conv1.weight",
+      "passed": true
+    },
+    {
+      "name": "fixed finite float32 tensor conv1.bias",
+      "passed": true
+    },
+    {
+      "name": "fixed finite float32 tensor conv2.weight",
+      "passed": true
+    },
+    {
+      "name": "fixed finite float32 tensor conv2.bias",
+      "passed": true
+    },
+    {
+      "name": "fixed finite float32 tensor head.weight",
+      "passed": true
+    },
+    {
+      "name": "fixed finite float32 tensor head.bias",
+      "passed": true
+    },
+    {
+      "name": "5258 parameters",
+      "passed": true
+    },
+    {
+      "name": "reported tensor changes",
+      "passed": true
+    },
+    {
+      "name": "seeded partition train",
+      "passed": true
+    },
+    {
+      "name": "seeded partition feedback",
+      "passed": true
+    },
+    {
+      "name": "seeded partition selection",
+      "passed": true
+    },
+    {
+      "name": "practice canonical source indices",
+      "passed": true
+    },
+    {
+      "name": "practice exact source pixels",
+      "passed": true
+    },
+    {
+      "name": "practice exact source labels",
+      "passed": true
+    },
+    {
+      "name": "practice unique indices",
+      "passed": true
+    },
+    {
+      "name": "development canonical source indices",
+      "passed": true
+    },
+    {
+      "name": "development exact source pixels",
+      "passed": true
+    },
+    {
+      "name": "development exact source labels",
+      "passed": true
+    },
+    {
+      "name": "development unique indices",
+      "passed": true
+    },
+    {
+      "name": "confirmation canonical source indices",
+      "passed": true
+    },
+    {
+      "name": "confirmation exact source pixels",
+      "passed": true
+    },
+    {
+      "name": "confirmation exact source labels",
+      "passed": true
+    },
+    {
+      "name": "confirmation unique indices",
+      "passed": true
+    },
+    {
+      "name": "holdout canonical source indices",
+      "passed": true
+    },
+    {
+      "name": "holdout exact source pixels",
+      "passed": true
+    },
+    {
+      "name": "holdout exact source labels",
+      "passed": true
+    },
+    {
+      "name": "holdout unique indices",
+      "passed": true
+    },
+    {
+      "name": "four splits disjoint and cover original60000",
+      "passed": true
+    },
+    {
+      "name": "confirmation prediction labels",
+      "passed": true
+    },
+    {
+      "name": "confirmation sample count",
+      "passed": true
+    },
+    {
+      "name": "confirmation finite prediction shape initial",
+      "passed": true
+    },
+    {
+      "name": "confirmation finite prediction shape final",
+      "passed": true
+    },
+    {
+      "name": "confirmation finite prediction shape reference",
+      "passed": true
+    },
+    {
+      "name": "confirmation complete reported metrics and bootstrap",
+      "passed": true
+    },
+    {
+      "name": "holdout prediction labels",
+      "passed": true
+    },
+    {
+      "name": "holdout sample count",
+      "passed": true
+    },
+    {
+      "name": "holdout finite prediction shape initial",
+      "passed": true
+    },
+    {
+      "name": "holdout finite prediction shape final",
+      "passed": true
+    },
+    {
+      "name": "holdout finite prediction shape reference",
+      "passed": true
+    },
+    {
+      "name": "holdout complete reported metrics and bootstrap",
+      "passed": true
+    },
+    {
+      "name": "official_test prediction labels",
+      "passed": true
+    },
+    {
+      "name": "official_test sample count",
+      "passed": true
+    },
+    {
+      "name": "official_test finite prediction shape initial",
+      "passed": true
+    },
+    {
+      "name": "official_test finite prediction shape final",
+      "passed": true
+    },
+    {
+      "name": "official_test finite prediction shape reference",
+      "passed": true
+    },
+    {
+      "name": "official_test complete reported metrics and bootstrap",
+      "passed": true
+    },
+    {
+      "name": "watchdog lifecycle says deleted",
+      "passed": true
+    },
+    {
+      "name": "target absent in fresh provider listing",
+      "passed": true
+    },
+    {
+      "name": "deletion verified by hard hosting stop",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

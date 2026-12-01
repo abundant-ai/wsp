@@ -1,0 +1,9 @@
+{
+  "provider": "Thunder Compute",
+  "instance_name": "r0rh9s7a",
+  "gpu": "A6000",
+  "created_at_utc": "2026-11-13T03:09:20Z",
+  "deleted": true,
+  "deletion_verified_at_utc": "2026-11-13T03:35:47.045456+00:00",
+  "downloaded_artifact_files_verified": 391
+}

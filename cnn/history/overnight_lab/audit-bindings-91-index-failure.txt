@@ -1,0 +1,6 @@
+{"at_unix": 1794597282.6272123, "analysis_rows": 65, "indexed_editor_artifacts": 867, "unique_input_hashes": 103, "new_model_forwards": 0, "errors": [{"row": 63, "kind": "unresolved_input_hash", "label": "inputs/original_source", "hash": "ea5c836ec863fc9a4090ffa3dd02a6aa704d76f15ff6585a47f75a95808c4b71"}], "scope": "Source bytes and declared input-artifact hashes only. Alias labels resolve by content hash; this does not prove semantic correctness, dependency completeness, analysis reproducibility or checkpoint-selection validity. Known corrected50d report remains preserved alongside50e. Editor assets only; author/reference assets are excluded."}
+Traceback (most recent call last):
+  File "/home/ubuntu/wsp-overnight/artifacts/overnight-run/editor/audit_analysis_bindings.py", line 37, in <module>
+    if errors:raise RuntimeError('Analysis binding audit failed')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Analysis binding audit failed

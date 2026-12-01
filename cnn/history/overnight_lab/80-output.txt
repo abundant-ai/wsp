@@ -1,0 +1,11 @@
+{"iteration": 80, "base": "iter-79.pt", "used": 0}
+{"probe": "i80-zero-dc-reference-development", "accuracy": 83.244, "ce": 0.47023, "used": 98, "class_accuracy": [81.9, 96.0, 74.8, 86.1, 77.3, 89.3, 44.5, 90.8, 95.8, 95.9], "confirm_accuracy": null}
+{"probe": "i80-zero-dc-detail-practice", "accuracy": 84.15, "ce": 0.45263, "used": 106, "class_accuracy": [79.5, 95.0, 72.5, 86.2, 77.2, 93.5, 53.0, 91.8, 96.8, 96.0], "confirm_accuracy": 84.1}
+PRACTICE_PAIRED {'rescued': 33, 'regressed': 43, 'gain': -0.25}
+{"probe": "i80-zero-dc-detail-development", "accuracy": 83.536, "ce": 0.46454, "used": 204, "class_accuracy": [80.4, 95.6, 72.6, 87.3, 75.7, 92.2, 50.1, 91.0, 95.3, 95.2], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 319, 'regressed': 492, 'gain': -0.3460000157356262}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"probe": "i80-old-uniform-controls", "accuracy": 0.0, "ce": 2.54591, "used": 205, "class_accuracy": [0.0, null, null, null, null, null, null, null, null, null], "confirm_accuracy": null}
+{"probe": "i80-zero_dc-uniform-controls", "accuracy": 0.0, "ce": 2.65382, "used": 206, "class_accuracy": [0.0, null, null, null, null, null, null, null, null, null], "confirm_accuracy": null}
+ZERO_DC_CONTROLS {"old": {"first5_peak": [0.0, 0.031667038798332214, 0.136021688580513, 0.16295191645622253], "first5_mean": [0.0, 0.031667038798332214, 0.1360216587781906, 0.16295190155506134]}, "zero_dc": {"first5_peak": [0.0, 0.0, 0.0, 0.07019218802452087], "first5_mean": [0.0, 0.0, 0.0, 0.07019219547510147]}}
+{"saved": "iter-80.pt", "selected": "iter-79.pt", "batches": 206, "interpretation": "One zero-DC diagonal-detail projection with predeclared mean-logit preservation. Confirmation 84.4333->84.1000; development 83.8820->83.5360. Raw intermediate not eligible; all probes use new full first-layer execution, no stale A cache."}

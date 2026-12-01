@@ -1,0 +1,9 @@
+{"iteration": 57, "base": "iter-56.pt", "used": 0}
+{"probe": "i57-inverse-readout-practice", "accuracy": 84.5, "ce": 0.44638, "used": 8, "class_accuracy": [78.2, 96.0, 73.0, 86.8, 75.5, 94.0, 55.2, 92.5, 97.2, 96.5], "confirm_accuracy": 84.367}
+PRACTICE_TOTAL {'rescued': 4, 'regressed': 2, 'gain': 0.05000000074505806}
+PRACTICE_READOUT_ONLY {'rescued': 2, 'regressed': 0, 'gain': 0.05000000074505806}
+{"probe": "i57-inverse-readout-development", "accuracy": 83.854, "ce": 0.45794, "used": 106, "class_accuracy": [80.3, 96.2, 74.7, 87.1, 73.4, 92.6, 52.4, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_TOTAL {'rescued': 10, 'regressed': 13, 'gain': -0.006000000052154064}
+DEVELOPMENT_READOUT_ONLY {'rescued': 1, 'regressed': 0, 'gain': 0.001999999862164259}
+CHANGED_CLASSES {"practice": {"changed": 6, "rescues_by_class": [0, 0, 0, 0, 0, 0, 2, 0, 0, 2], "regressions_by_class": [2, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "development": {"changed": 32, "rescues_by_class": [0, 0, 0, 3, 0, 0, 6, 0, 0, 1], "regressions_by_class": [13, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "development_readout": {"changed": 2, "rescues_by_class": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "regressions_by_class": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}}
+{"saved": "iter-57.pt", "selected": "iter-56.pt", "batches": 106, "interpretation": "Fixed -2 sneaker penalty on conservative inverse-brightness cavity. Confirmation 84.3667->84.3667; development 83.8600->83.8540. Full removed-pocket cost included; no gain/location sweep."}

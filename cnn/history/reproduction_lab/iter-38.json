@@ -1,0 +1,10 @@
+{
+  "iteration": 38,
+  "selected": "iter-37.pt",
+  "hash": "a6e4354cad9a1116ccab1897c1505cab156932b2fc87058b804a088e1ec2a296",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round38.py",
+  "source_hash": "dcc2cce847242606b99a9e7845a524c68ed651da9959d9553b6c3ce36aa3901b",
+  "interpretation": "Channels 3 and 14 are nearly redundant, and pooling their readouts had little effect. Merge their filters/readouts and repurpose channel 14 as a thresholded copy at activation 3.0 with negative 20% feedback. This implements a piecewise-linear soft saturation of strong intensity evidence inside the unchanged architecture, targeting brightness-driven garment confusion. Development paired result {\"rescued\": 113, \"regressed\": 138, \"gain\": -0.05000000074505806}. Practice paired result {\"rescued\": 12, \"regressed\": 12, \"gain\": 0.0}. Rejected.",
+  "ledger_hash": "687d941762986ccf5fbaee7df5d104816b8ed5746ca15e16d70f9888a14fc932"
+}

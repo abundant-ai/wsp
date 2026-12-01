@@ -1,0 +1,30 @@
+from lab import *
+it=Iteration(90,__file__)
+base59=state('iter-59.pt');cur=state(it.base);oldline=state('i83-mean-preserving-tangential-lines.pt')
+for k in ['conv1.weight','conv1.bias','conv2.weight','conv2.bias']:assert torch.equal(cur[k],base59[k])
+hdelta=(cur['head.weight']-base59['head.weight']).view(10,16,5,5);assert (hdelta[:,[j for j in range(16) if j!=4]]==0).all()
+assert torch.equal(cur['conv1.weight'][3],oldline['conv1.weight'][3]);assert torch.equal(cur['conv1.bias'][3],oldline['conv1.bias'][3]);assert torch.equal(cur['conv2.weight'][4],oldline['conv2.weight'][4]);assert torch.equal(cur['conv2.bias'][4],oldline['conv2.bias'][4]);assert (cur['conv2.weight'][4,[j for j in range(8) if j!=3]]==0).all()
+original=Path('diagnostics/replay-inputs/i83-mean-logit-delta.pt');mean_logit_delta=torch.load(original,weights_only=True)['mean_logit_delta'];compact=Path('diagnostics/replay-inputs/i90-mean-logit-delta.pt');assert not compact.exists();torch.save({'mean_logit_delta':mean_logit_delta},compact)
+write(str(compact)+'.json',{'artifact_hash':sha(compact),'source_hash':sha(__file__),'original_derived_input_hash':sha(original),'original_binding_hash':sha(str(original)+'.json'),'derivation':'Exact reuse of83 unconditional mean-logit correction. Algebraic checks prove84 adds readout only on pocket4, whose sole inputC1.3 and kernel are untouched by83 projection ofC1.0/7. Therefore84 readout delta is identical with/withoutprojection, and83 unconditional correction remains valid; no new calibration or fitting.'})
+def compose_line_projection(s):
+    w0=s['conv1.weight'][0,0];w7=s['conv1.weight'][7,0]
+    w0.copy_(w0.mean(1,keepdim=True).expand_as(w0).clone());w7.copy_(w7.mean(0,keepdim=True).expand_as(w7).clone())
+    s['head.bias']-=mean_logit_delta
+p=it.edit('line-pocket-composition',compose_line_projection,reason='One fixed composition test after84 added an independent opening readout.83 projected both horizontal0/vertical7 line kernels onto their intended axes, preserving DC/perpendicular profiles, but was rejected.84 subsequently supplied sandal opening evidence through unchanged pocket4. Test whether this new evidence compensates for removed tangential detail at shared decision boundaries. Keep both complete formulas and gains, with no channel subsets, strength changes, new thresholds or alternatecombinations. Exact unchanged pocket-path checks justify reuse of83 unconditional mean-logit correction; current84 is the baseline. This is a manually specified interaction test, not automated candidate generation or a sweep.')
+report={'scope':'One predeclared composition of complete83 projection and selected84 readout; existing exact mean correction reused by branch-independence proof. This tests decision-boundary interactions, not new fitting or tuning.','datasets':{}}
+outs={}
+for name,n in [('practice',4000),('development',50000)]:
+    it.use_data(name+'.pt');out=it.probe(p,tag='line-pocket-'+name,ids=torch.arange(n),cache='i83-centered-lines-'+name,keep=True);outs[name]=out
+    ref=cached('i84-centered-forefoot-'+name);line=cached('i83-centered-lines-'+name);base=cached('i59-centered-parity-'+name);assert torch.equal(out['b'],line['b']);assert torch.equal(out['b'][:,4],ref['b'][:,4])
+    predicted=line['z']+(ref['z']-base['z']);error=float((out['z']-predicted).abs().max());mean_error=float((out['z'].mean(0)-ref['z'].mean(0)).abs().max());assert error<2e-5 and mean_error<2e-6
+    pair=paired(ref,out);oldgain=paired(base,line)['gain'];readoutgain=paired(base,ref)['gain'];totalgain=paired(base,out)['gain']
+    report['datasets'][name]={'paired_vs_current84':pair,'additive_logit_prediction_max_error':error,'unconditional_mean_logit_max_error':mean_error,'accuracy_interaction_percentage_points':totalgain-oldgain-readoutgain};print('COMPOSITION',name,json.dumps(report['datasets'][name]))
+write('diagnostics/i90-line-pocket-composition.json',report)
+ref=cached('i84-centered-forefoot-practice');dref=cached('i84-centered-forefoot-development');ix=split_ids('confirm');out=outs['practice'];dev=outs['development'];baseacc=metrics(ref['z'][ix],ref['y'][ix])['accuracy'];editacc=metrics(out['z'][ix],out['y'][ix])['accuracy'];devbase=metrics(dref['z'],dref['y'])['accuracy'];devedit=metrics(dev['z'],dev['y'])['accuracy'];selected=p if editacc>baseacc and devedit>=devbase else it.base
+it.finish(selected,f'Fixed83 lineprojection composed withselected84 pocketreadout; no strength, subset or alternativecomposition sweep. Confirmation{baseacc:.4f}->{editacc:.4f};development{devbase:.4f}->{devedit:.4f}. Branch feature independence and additive logits checked; natural rule unchanged.')
+r=read('research-state.json');r.update(iteration=90,next_iteration=91,incumbent='iter-90.pt',incumbent_hash=sha('iter-90.pt'),updated_unix=time.time(),next='Inspect90 fixedwhole83+84 composition and observeddecisionboundaryinteraction. No subsets, tuning orotheroldcandidatecombination sweep.89e relativeforefootdelta largeronfalse sandals(.04641)thanmissed(.03821), so noreplacement ofbothpocketreadouts. Audit90 compactreusedmean correction andcachecopy due.')
+if selected==p:
+    r.update(accepted_candidate=p,accepted_changes=r['accepted_changes']+' Jointline-axis projection83 now composed with84, preserving unconditionalmeanlogits using the original83 correction.',metrics={'practice_confirmation':editacc,'all_practice':metrics(out['z'],out['y'])['accuracy'],'development':devedit,'initial_confirmation':83.833333,'initial_development':83.24},reference_artifacts={'practice_cache':'i90-line-pocket-practice','development_diagnostic':'i90-line-pocket-development','full_current_development_cache':'i90-line-pocket-development','compatible_a_cache':'i83-centered-lines-development'},conv1_unchanged=False)
+    r.pop('descriptive_paired_uncertainty',None);r['uncertainty']='Adaptively selected fixedcomposition onreusededitor sets; final/reference sealed. Refreshpaireduncertainty.'
+else:r['recent_negative_results'].append(f'90 fixedline-pocketcomposition:confirmation{editacc:.4f},development{devedit:.4f};rejected.')
+write('research-state.json',r)

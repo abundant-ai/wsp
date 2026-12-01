@@ -1,0 +1,90 @@
+{
+  "derive": {
+    "cohorts": {
+      "paired_rescue": {
+        "n": 442,
+        "active_fraction": 0.004524887073785067,
+        "mean_gate": 1.0
+      },
+      "paired_harm": {
+        "n": 1310,
+        "active_fraction": 0.006106870248913765,
+        "mean_gate": 2.8972394466400146
+      },
+      "correct_nonshirt": {
+        "n": 31515,
+        "active_fraction": 0.050007931888103485,
+        "mean_gate": 17.897125244140625
+      }
+    },
+    "ungated_class_context": {
+      "n": 40000,
+      "correct": 32119,
+      "accuracy": 80.2975,
+      "ce": 8.31643295288086,
+      "rescues": 78,
+      "regressions": 1528,
+      "gain_pp": -3.6249999999999996
+    },
+    "with_pair_context": {
+      "n": 40000,
+      "correct": 33558,
+      "accuracy": 83.895,
+      "ce": 0.6529465913772583,
+      "rescues": 3,
+      "regressions": 14,
+      "gain_pp": -0.0275
+    }
+  },
+  "diagnose": {
+    "cohorts": {
+      "paired_rescue": {
+        "n": 84,
+        "active_fraction": 0.0,
+        "mean_gate": 0.0
+      },
+      "paired_harm": {
+        "n": 339,
+        "active_fraction": 0.014749262481927872,
+        "mean_gate": 6.790012359619141
+      },
+      "correct_nonshirt": {
+        "n": 7851,
+        "active_fraction": 0.0524773895740509,
+        "mean_gate": 19.358911514282227
+      }
+    },
+    "ungated_class_context": {
+      "n": 10000,
+      "correct": 7985,
+      "accuracy": 79.85,
+      "ce": 8.847003936767578,
+      "rescues": 12,
+      "regressions": 405,
+      "gain_pp": -3.93
+    },
+    "with_pair_context": {
+      "n": 10000,
+      "correct": 8370,
+      "accuracy": 83.7,
+      "ce": 0.704977810382843,
+      "rescues": 0,
+      "regressions": 8,
+      "gain_pp": -0.08
+    }
+  },
+  "definition": {
+    "threshold": 1.7461631298065186,
+    "scale": 0.0006920751766301692,
+    "local_site": [
+      0,
+      2
+    ],
+    "existing_donor_channel": 8,
+    "head_correction": "+0.5 normalized gate to class6",
+    "labels_at_inference": false,
+    "donor_at_inference": false,
+    "local_gate_compilable": true,
+    "pair_context_requires_extra_global_gating": true
+  }
+}

@@ -1,0 +1,149 @@
+MATCHED-CASE CONDITIONAL REPAIR EXPERIMENT — 2026-11-14
+
+Outcome
+-------
+A frozen conditional-memory prototype improved official-test accuracy from 82.83%
+to 84.65% (+1.82 percentage points), and holdout accuracy from 83.90% to 85.56%
+(+1.66 points). This is an inference-system improvement without SGD, not a successful
+weight-only CNN repair. The prototype uses an external bank of 40,000 labeled hidden
+activation vectors. The fixed CNN checkpoint remains unchanged.
+
+We tried compressing the useful decision rule into the original architecture. The
+tested approximations lost accuracy. We also implemented an exact conditional
+convolutional circuit; its predictions matched the activation prototype, but it
+did not improve accuracy. There is no claim of epoch15 parity or state of the art.
+
+Frozen evaluation
+-----------------
+Dataset                  CNN alone    CNN + memory    Gain      Paired 95% interval
+Reserved confirmation    83.80%        85.10%          +1.30pp   [+0.30,+2.30]
+Holdout, 5,000             83.90%        85.56%          +1.66pp   [+1.14,+2.20]
+Official test, 10,000      82.83%        84.65%          +1.82pp   [+1.43,+2.21]
+
+Official test: 290 errors rescued, 108 correct predictions regressed. Holdout: 131
+rescued, 48 regressed. Confirmation: 19 rescued, 6 regressed. No queried evaluation
+image had an exact-pixel duplicate in the reference bank; the runtime excludes
+such duplicates when present. Exclusion was separately exercised in a local test.
+
+The epoch15 reference from the already-completed overnight report was 86.32% on
+official test and 87.10% on holdout. The new inference system remains 1.67 and 1.54
+points below those scores respectively, while using additional memory. We read
+only the old aggregate reference metrics after freezing; no epoch15 weights were
+transferred or inspected during this experiment.
+
+Before freeze, the same fixed prototype improved diagnosis 83.78% -> 85.60% on 10,000
+examples and practice 84.475% -> 86.15% on 4,000. No gate threshold, neighbor count or
+vote threshold was tuned against final evaluation. The frozen rule was already
+specified when its first diagnostic run was executed.
+
+What the successful prototype computes
+--------------------------------------
+1. Run the unchanged CNN once; retain its 400 pooled hidden activations and logits.
+2. If the top-two logit margin is at least 1, keep its prediction.
+3. Otherwise subtract a fixed reference-bank activation mean, normalize the vector,
+   and find its five nearest stored activation vectors by cosine similarity.
+4. If at least four neighbors agree on a class, use that class. Otherwise keep the
+   CNN prediction. Query labels are never read by the inference code.
+
+The bank contains only 40,000 source images from the original development/training
+partition; the 10,000 diagnostic examples have disjoint source IDs. The bank is
+67,683,737 bytes including feature vectors, labels, source IDs and duplicate hashes.
+On official test, 2,643 images required a memory query and 1,416 satisfied the vote
+gate. Some gated votes agree with the original CNN and do not change its answer.
+
+This is conventional nearest-neighbor retrieval over frozen CNN features. It is
+not a newly discovered weight-space optimization algorithm. The ungated 5NN
+diagnostic reference scored 85.65%, similar to 85.60% for the conditional rule;
+the gain should not be attributed solely to the confidence gate. Its scientific
+value here is demonstrating useful class information in the existing activations
+that the current output layer does not extract. This does not prove that another
+linear head of the same size can extract it.
+
+Investigation and failed compilations
+-------------------------------------
+01: Controlled one-pixel translations and contrast changes on the same 4,096 images.
+    Shifts rescued some errors but introduced more; five-view averaging also lost.
+02: Layer/channel donor patches localized strong shirt/pullover sensitivity to the
+    upper pooled row, particularly channels 8, 0, 11. Conditional shifted-view rules
+    still regressed: the same movement helped some shirts but damaged many pullovers.
+03: A local numerical contrast detector used those matched failure/counterexample
+    cohorts. Its new max-pooling operation selected different positions from the
+    original feature. The threshold rarely fired on rescue cases, and normalizing
+    by their near-zero mean produced excessive corrections. This failure is saved.
+04: Horizontal-reflection probes and conditional averaging failed substantially.
+05: Corrected the pooling mismatch with a paired-filter response difference and a
+    stable cohort standard deviation. Accounted for reclaiming an existing channel.
+    The exactly representable variant still lost diagnostic accuracy; a richer
+    global class-pair gate did not rescue it either.
+06/07: Response measurements showed that matched shirt rescues increased channel 8
+    evidence. We tested strengthening that response above a threshold derived from
+    correct pullovers, including the cost of reusing channel 4. It lost accuracy.
+08: A fixed activation-neighborhood rule produced a substantial diagnosis gain.
+09: Compressed the bank to ten normalized class centroids, then compiled their
+    decisions exactly into the existing linear head. Also tried one explicit 80/20
+    blend with the original head, using label-free RMS score scaling. These are
+    supervised mean-based constructions, not data-free reasoning. The exact
+    centroid head scored 68.00% on diagnosis; the blend 82.72%, versus 83.78% baseline.
+    A conditional centroid wrapper also failed. Averaging away the neighborhood
+    structure destroyed the useful decision rule.
+10: Compiled the thresholded channel response exactly into the fixed CNN as a
+    verification control. Clone channel 8 into channel 4 with its bias reduced by
+    threshold t, and connect the resulting ReLU(B8-t) at the selected location to
+    the target outputs. Remove the displaced channel's contribution and restore
+    its development mean. All 5,258 parameter slots and architecture remain fixed.
+    Actual inference matched the prototype, but diagnosis was 83.65%, a 0.13 pp loss.
+11: Packaged the memory prototype, queried only uncertain inputs, and implemented
+    exact-input duplicate exclusion. Diagnostic predictions were unchanged.
+12/13: Froze the unchanged CNN, memory bank, runtime source and inference rule;
+    evaluated the frozen prototype once on the previously reserved datasets.
+
+No gradients, numerical weight optimizer, regression fit, automated fitness-driven
+candidate search, or later-checkpoint weights were used. Diagnostic statistics,
+SVD/QR, explicit tensor formulas, prototype class means and nearest-neighbor lookup
+were used. Three concrete fixed-architecture weight candidates were saved, and none
+was accepted. Prototype and donor-patch scores are explicitly separate from valid
+weight-submission scores.
+
+Verification and limitations
+----------------------------
+All three compiled candidates matched their activation/linear prototypes on 10,000
+actual GPU CNN forwards each, with zero prediction disagreements and maximum logit
+error 1.431e-5. All three weight formulas replayed bit-exact locally. The packaged
+runtime matched GPU predictions and gates on 64 CPU examples spanning both branches;
+the runnable CLI matched those results. Four uncertain bank-image queries confirmed
+that exact input duplicates were excluded. Saved evaluation predictions reproduce
+all result counts. All 79 remote artifacts, totaling1,411,241,958 bytes, were backed
+up and checked against remote hashes.
+
+This is one CNN seed and an exploratory follow-up. Evaluation datasets were used
+in earlier studies, although not consulted during this editing phase before freeze.
+Intervals are paired image bootstrap intervals conditional on the frozen systems;
+they do not cover variation across models/seeds or adjust for repeated research.
+The system uses substantially more inference memory and computation than the CNN
+alone. Stored timing measurements exclude loading the CNN/bank and are not a fair
+standalone latency comparison. No claim is made that the memory can fit into the
+existing 5,258 weights, or that failed approximations prove compilation impossible.
+
+Artifacts and use
+-----------------
+Frozen CNN: artifacts/causal-run/remote/weight-submission.pt
+Memory bank: artifacts/causal-run/remote/memory-bank11.pt
+Runtime: causal_lab/conditional_memory.py
+CLI: causal_lab/predict_memory.py
+Results: results/causal-run.json
+Protocol/sources/trajectory: causal_lab/
+All caches, prototypes, candidate weights and predictions: artifacts/causal-run/remote/
+Verification: causal_lab/local-verification.json
+Lifecycle and hosting cost: causal_lab/completion.json
+
+Example, using a .pt dictionary with float32 x of shape [N,1,28,28] in [0,1]:
+  .venv/bin/python causal_lab/predict_memory.py \
+    --checkpoint artifacts/causal-run/remote/weight-submission.pt \
+    --bank artifacts/causal-run/remote/memory-bank11.pt \
+    --images /path/to/images.pt --output /path/to/predictions.pt --device cuda
+
+The remaining research objective is preserving the useful neighborhood-dependent
+decision rule in a compact weight-only model. This run found and validated that
+rule, but did not complete that compression.
+
+GPU cleanup verified. Hosting duration 30.84 minutes; estimated hosting $0.180, excluding agent costs.

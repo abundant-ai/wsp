@@ -1,0 +1,11 @@
+{"iteration": 85, "base": "iter-84.pt", "used": 0}
+{"probe": "i85-old-pixel-monotonicity", "accuracy": 0.0, "ce": 2.94855, "used": 1, "class_accuracy": [0.0, null, null, null, null, null, null, null, null, null], "confirm_accuracy": null}
+{"probe": "i85-monotone-pixel-monotonicity", "accuracy": 0.0, "ce": 2.94895, "used": 2, "class_accuracy": [0.0, null, null, null, null, null, null, null, null, null], "confirm_accuracy": null}
+MONOTONICITY_CONTROL {"scope": "A positive linear image ramp makes the bottom-right conv window win in the first maxpool cell. Increasing inputpixel3,3 by.1 affects only that winning window via the original negative bottom-right tap. Projection removes that monotonicity violation. Synthetic labels/accuracy irrelevant; no transformed-data selection.", "controls": {"old": {"pooled_brightness": [0.32505613565444946, 0.31686073541641235], "change_after_pixel_increase": -0.00819540023803711}, "monotone": {"pooled_brightness": [0.3268984258174896, 0.3268984258174896], "change_after_pixel_increase": 0.0}}}
+{"probe": "i85-raw-monotone-reference-development", "accuracy": 83.894, "ce": 0.4577, "used": 100, "class_accuracy": [80.8, 96.1, 74.0, 87.1, 74.6, 93.1, 51.7, 91.6, 95.2, 94.8], "confirm_accuracy": null}
+{"probe": "i85-centered-monotone-practice", "accuracy": 84.375, "ce": 0.44568, "used": 108, "class_accuracy": [79.2, 96.2, 71.5, 87.0, 75.8, 94.8, 54.0, 92.8, 97.2, 95.2], "confirm_accuracy": 84.3}
+PRACTICE_PAIRED {'rescued': 2, 'regressed': 6, 'gain': -0.10000000149011612}
+{"probe": "i85-centered-monotone-development", "accuracy": 83.884, "ce": 0.45769, "used": 206, "class_accuracy": [80.7, 96.1, 73.9, 87.1, 74.6, 93.1, 51.7, 91.5, 95.3, 94.8], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 44, 'regressed': 49, 'gain': -0.009999999776482582}
+MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-85.pt", "selected": "iter-84.pt", "batches": 206, "interpretation": "One unconditional mean-logit-preserved monotone brightness projection on current84, with explicit pixel-monotonicity control. Confirmation84.5000->84.3000;development83.8940->83.8840. Raw intermediate ineligible, no strength/bias sweep; all new first-layer executions used full forward passes."}

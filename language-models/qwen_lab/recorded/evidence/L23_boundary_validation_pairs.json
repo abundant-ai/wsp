@@ -1,0 +1,29 @@
+{
+  "base_correct": 18,
+  "edited_correct": 26,
+  "n": 64,
+  "rescued": [
+    "gsm8k_train_2057",
+    "gsm8k_train_3367",
+    "gsm8k_train_61",
+    "gsm8k_train_5400",
+    "gsm8k_train_1339",
+    "gsm8k_train_6029",
+    "gsm8k_train_5687",
+    "gsm8k_train_3682",
+    "gsm8k_train_2788",
+    "gsm8k_train_5603",
+    "gsm8k_train_3896"
+  ],
+  "damaged": [
+    "gsm8k_train_4431",
+    "gsm8k_train_3182",
+    "gsm8k_train_5102"
+  ],
+  "base_cut": 44,
+  "edited_cut": 26,
+  "base_loops": 35,
+  "edited_loops": 26,
+  "base_completed_correct": 18,
+  "edited_completed_correct": 26
+}

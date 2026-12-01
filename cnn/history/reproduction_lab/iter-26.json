@@ -1,0 +1,10 @@
+{
+  "iteration": 26,
+  "selected": "i26-selective_positive_filter_cleanup.pt",
+  "hash": "27918b7f143540993f18e20ddac2080eb752b7919cfa929f5163f64110c9a33c",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round26.py",
+  "source_hash": "49890c2b635baf7ebea07bafde49b63a10036aff398eda59e363a0e904cd64e6",
+  "interpretation": "Broad first-layer denoising hurt useful edge channels. Isolate only the two irregular positive-DC filters 2 and 7, removing half their higher-order residual while preserving brightness and first spatial moments. The strongly directional channels and the principal intensity channel remain intact. Development paired result {\"rescued\": 89, \"regressed\": 88, \"gain\": 0.001999999862164259}. Practice paired result {\"rescued\": 11, \"regressed\": 6, \"gain\": 0.125}. Accepted.",
+  "ledger_hash": "af03550b77b59f2894a547fcebe8c37f3d3029682ac3a79eb944674188492755"
+}

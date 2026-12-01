@@ -1,0 +1,4 @@
+{
+  "reason": "Before weight edits, explicit Final Answer: The final answer is [boxed] wrappers and standard numeric units were incorrectly rejected. Corrected on development traces only. All arms use same revised parser; original scoring retained in initial_* fields.",
+  "sha256": "cbb3e8f09f95a8dab874c333e8ec890a0f8476db49b7d43e97628337ea63ba01"
+}

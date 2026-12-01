@@ -1,0 +1,10 @@
+{
+  "iteration": 4,
+  "selected": "iter-03.pt",
+  "hash": "46175399b1ee5c17a1748a9b87b1bea1aebcd3a4d38c1a2d2e37368bd3a21951",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round04.py",
+  "source_hash": "5539cc1eb426053e55bed0b2c1d412b8ea8c3a1a8fc3a111fd473abc920b1076",
+  "interpretation": "The eight 3x3 first-layer filters mix clear DC/edge structure with irregular high-order components. Remove one quarter of the residual orthogonal to constant, horizontal-ramp and vertical-ramp bases, preserving DC and first spatial moments exactly. Test whether initialization noise remains in local filters. Development paired result {\"rescued\": 197, \"regressed\": 327, \"gain\": -0.25999999046325684}. Practice paired result {\"rescued\": 21, \"regressed\": 39, \"gain\": -0.44999998807907104}. Rejected.",
+  "ledger_hash": "e82eb15ca371928d60956b542feb5c46820cfa4d086eafe1e7a18d8f018c60bc"
+}

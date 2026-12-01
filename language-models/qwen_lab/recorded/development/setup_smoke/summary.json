@@ -1,0 +1,30 @@
+{
+  "name": "setup_smoke",
+  "mode": "nonthinking",
+  "patch": null,
+  "patch_sha256": null,
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 20,
+    "presence_penalty": 2.0,
+    "max_tokens": 512,
+    "seed": 0
+  },
+  "request_sha256": "1176b6f6000bfe1591a7b99eea44140845b086ffc488b902b166abbd70d4a01b",
+  "seconds": 28.95937156677246,
+  "gpu": "NVIDIA L40",
+  "n": 2,
+  "cut_share": 0.5,
+  "loop_share": 0.0,
+  "loop_share_of_cut": 0.0,
+  "loop_onset_median": null,
+  "dup_frac_mean": 0.0059,
+  "tokens_mean": 351.5,
+  "tokens_median": 351.5,
+  "tokens_p90": 479.9,
+  "acc": 0.0,
+  "acc_terminated": 0.0,
+  "n_terminated": 1,
+  "answered_share": 0.5
+}

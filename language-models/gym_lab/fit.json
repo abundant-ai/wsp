@@ -1,0 +1,3586 @@
+[
+  {
+    "id": "fit_basic_arithmetic_medium_13",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -3 + -5 + -1 + 6 + 7.",
+    "answer": "4",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 13,
+      "expression": "-3 + -5 + -1 + 6 + 7",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_21",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -( 9 + 9 ) * -5.",
+    "answer": "90",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 21,
+      "expression": "-( 9 + 9 ) * -5",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_30",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate ( -( ( 2 + -6 ) ) - 2 ).",
+    "answer": "2",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 30,
+      "expression": "( -( ( 2 + -6 ) ) - 2 )",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_20",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a violet top side\n- a indigo right side\n- a brown front side\n- a purple left side\n- a cyan back side\n- a gold bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the back side to the top.\n\nNext, the right side is rotated to become the top face.\n\nNext, the bottom side is rotated to become the top face.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "violet",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 20,
+      "initial_state": {
+        "top": "violet",
+        "right": "indigo",
+        "front": "brown",
+        "left": "purple",
+        "back": "cyan",
+        "bottom": "gold"
+      },
+      "rotations": [
+        "left",
+        "back",
+        "right",
+        "bottom"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_16",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 5 + 0 + -1.",
+    "answer": "4",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 16,
+      "expression": "5 + 0 + -1",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_29",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a white right side\n- a cyan front side\n- a green left side\n- a blue back side\n- a magenta bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its right side at the top.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "green",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 29,
+      "initial_state": {
+        "top": "gold",
+        "right": "white",
+        "front": "cyan",
+        "left": "green",
+        "back": "blue",
+        "bottom": "magenta"
+      },
+      "rotations": [
+        "bottom",
+        "right"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_6",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 5 - -3 + -4.",
+    "answer": "4",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 6,
+      "expression": "5 - -3 + -4",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_8",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -8 * -1 - 2.",
+    "answer": "6",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 8,
+      "expression": "-8 * -1 - 2",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_9",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate 8 + ( -6 + 9 ) + 5 - 0.",
+    "answer": "16",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 9,
+      "expression": "8 + ( -6 + 9 ) + 5 - 0",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_30",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a blue right side\n- a brown front side\n- a red left side\n- a magenta back side\n- a cyan bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the back face the top.\n\nThen the cube is rotated to bring the back side to the top.\n\nNext, the bottom side is rotated to become the top face.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gold",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 30,
+      "initial_state": {
+        "top": "gold",
+        "right": "blue",
+        "front": "brown",
+        "left": "red",
+        "back": "magenta",
+        "bottom": "cyan"
+      },
+      "rotations": [
+        "bottom",
+        "back",
+        "back",
+        "bottom"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_21",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a pink top side\n- a orange right side\n- a white front side\n- a indigo left side\n- a red back side\n- a silver bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nNow the cube is rotated to place its right side at the top.\n\nAfter that the cube is turned to make the left face the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "pink",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 21,
+      "initial_state": {
+        "top": "pink",
+        "right": "orange",
+        "front": "white",
+        "left": "indigo",
+        "back": "red",
+        "bottom": "silver"
+      },
+      "rotations": [
+        "right",
+        "front",
+        "right",
+        "left"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_26",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -18 - -( -57 * 82 ).",
+    "answer": "-4692",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 26,
+      "expression": "-18 - -( -57 * 82 )",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_31",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a yellow right side\n- a red front side\n- a purple left side\n- a brown back side\n- a cyan bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 31,
+      "initial_state": {
+        "top": "gold",
+        "right": "yellow",
+        "front": "red",
+        "left": "purple",
+        "back": "brown",
+        "bottom": "cyan"
+      },
+      "rotations": [
+        "back",
+        "front"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_2",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a brown right side\n- a green front side\n- a purple left side\n- a gray back side\n- a white bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gray",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 2,
+      "initial_state": {
+        "top": "gold",
+        "right": "brown",
+        "front": "green",
+        "left": "purple",
+        "back": "gray",
+        "bottom": "white"
+      },
+      "rotations": [
+        "bottom",
+        "bottom"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_19",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a yellow top side\n- a violet right side\n- a gray front side\n- a white left side\n- a orange back side\n- a red bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nAfter that the cube is turned to make the left face the top.\n\nNow the cube is rotated to place its right side at the top.\n\nAfter that the cube is turned to make the right face the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gray",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 19,
+      "initial_state": {
+        "top": "yellow",
+        "right": "violet",
+        "front": "gray",
+        "left": "white",
+        "back": "orange",
+        "bottom": "red"
+      },
+      "rotations": [
+        "front",
+        "left",
+        "right",
+        "right"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_4",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -46 + -63 - 14.",
+    "answer": "-123",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 4,
+      "expression": "-46 + -63 - 14",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_28",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a magenta right side\n- a indigo front side\n- a yellow left side\n- a white back side\n- a violet bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nNow the cube is rotated to place its right side at the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "violet",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 28,
+      "initial_state": {
+        "top": "gold",
+        "right": "magenta",
+        "front": "indigo",
+        "left": "yellow",
+        "back": "white",
+        "bottom": "violet"
+      },
+      "rotations": [
+        "front",
+        "front",
+        "right",
+        "front"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_29",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 2 - -3 * -2.",
+    "answer": "-4",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 29,
+      "expression": "2 - -3 * -2",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_23",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -( -( -3 - -6 ) ) + 8.",
+    "answer": "11",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 23,
+      "expression": "-( -( -3 - -6 ) ) + 8",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_30",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gray top side\n- a cyan right side\n- a blue front side\n- a purple left side\n- a white back side\n- a red bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nThen the cube is rotated to bring the left side to the top.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gray",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 30,
+      "initial_state": {
+        "top": "gray",
+        "right": "cyan",
+        "front": "blue",
+        "left": "purple",
+        "back": "white",
+        "bottom": "red"
+      },
+      "rotations": [
+        "back",
+        "left"
+      ],
+      "target_side": "front",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_14",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a green top side\n- a pink right side\n- a indigo front side\n- a cyan left side\n- a magenta back side\n- a gray bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the front face the top.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "indigo",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 14,
+      "initial_state": {
+        "top": "green",
+        "right": "pink",
+        "front": "indigo",
+        "left": "cyan",
+        "back": "magenta",
+        "bottom": "gray"
+      },
+      "rotations": [
+        "bottom",
+        "front"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_23",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -( -( 41 * -23 + 8 ) ) * -64 * -10.",
+    "answer": "-598400",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 23,
+      "expression": "-( -( 41 * -23 + 8 ) ) * -64 * -10",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_2",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a red right side\n- a magenta front side\n- a yellow left side\n- a silver back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nThen the cube is rotated to bring the front side to the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "silver",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 2,
+      "initial_state": {
+        "top": "orange",
+        "right": "red",
+        "front": "magenta",
+        "left": "yellow",
+        "back": "silver",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "right",
+        "front",
+        "front",
+        "bottom"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_10",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( ( -62 + -89 ) * 81 * 26 ) * 3.",
+    "answer": "-954018",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 10,
+      "expression": "( ( -62 + -89 ) * 81 * 26 ) * 3",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_15",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( -( -3 + 4 ) * 3 * -3 - 6 ).",
+    "answer": "3",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 15,
+      "expression": "( -( -3 + 4 ) * 3 * -3 - 6 )",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_16",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a magenta right side\n- a cyan front side\n- a white left side\n- a indigo back side\n- a green bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nThen the cube is rotated to bring the right side to the top.\n\nAfter that the cube is turned to make the right face the top.\n\nAfter that the cube is turned to make the front face the top.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gold",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 16,
+      "initial_state": {
+        "top": "gold",
+        "right": "magenta",
+        "front": "cyan",
+        "left": "white",
+        "back": "indigo",
+        "bottom": "green"
+      },
+      "rotations": [
+        "back",
+        "right",
+        "right",
+        "front"
+      ],
+      "target_side": "top",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_15",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a white top side\n- a silver right side\n- a purple front side\n- a gray left side\n- a brown back side\n- a indigo bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the bottom side to the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "purple",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 15,
+      "initial_state": {
+        "top": "white",
+        "right": "silver",
+        "front": "purple",
+        "left": "gray",
+        "back": "brown",
+        "bottom": "indigo"
+      },
+      "rotations": [
+        "left",
+        "bottom"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_11",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -2 * -8 - -1.",
+    "answer": "17",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 11,
+      "expression": "-2 * -8 - -1",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_18",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -( -5 - 7 * -1 ) * 3 - 6.",
+    "answer": "-12",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 18,
+      "expression": "-( -5 - 7 * -1 ) * 3 - 6",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_22",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a gold right side\n- a indigo front side\n- a gray left side\n- a purple back side\n- a magenta bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nNow the cube is rotated to place its left side at the top.\n\nAfter that the cube is turned to make the right face the top.\n\nAfter that the cube is turned to make the front face the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "purple",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 22,
+      "initial_state": {
+        "top": "orange",
+        "right": "gold",
+        "front": "indigo",
+        "left": "gray",
+        "back": "purple",
+        "bottom": "magenta"
+      },
+      "rotations": [
+        "back",
+        "left",
+        "right",
+        "front"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_11",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a magenta top side\n- a gold right side\n- a purple front side\n- a blue left side\n- a red back side\n- a white bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its right side at the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "white",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 11,
+      "initial_state": {
+        "top": "magenta",
+        "right": "gold",
+        "front": "purple",
+        "left": "blue",
+        "back": "red",
+        "bottom": "white"
+      },
+      "rotations": [
+        "bottom",
+        "right"
+      ],
+      "target_side": "left",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_2",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 19 - 95 * 10.",
+    "answer": "-931",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 2,
+      "expression": "19 - 95 * 10",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_15",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a violet top side\n- a silver right side\n- a indigo front side\n- a cyan left side\n- a yellow back side\n- a green bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nNext, the back side is rotated to become the top face.\n\nNext, the front side is rotated to become the top face.\n\nThen the cube is rotated to bring the right side to the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "silver",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 15,
+      "initial_state": {
+        "top": "violet",
+        "right": "silver",
+        "front": "indigo",
+        "left": "cyan",
+        "back": "yellow",
+        "bottom": "green"
+      },
+      "rotations": [
+        "left",
+        "back",
+        "front",
+        "right"
+      ],
+      "target_side": "right",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_25",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -11 * 25 - -( -13 - 55 ) + -52.",
+    "answer": "-395",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 25,
+      "expression": "-11 * 25 - -( -13 - 55 ) + -52",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_31",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -4 + -2 - -4.",
+    "answer": "-2",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 31,
+      "expression": "-4 + -2 - -4",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_20",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 9 + -( -( -1 * 5 ) ).",
+    "answer": "4",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 20,
+      "expression": "9 + -( -( -1 * 5 ) )",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_7",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a silver top side\n- a gray right side\n- a purple front side\n- a brown left side\n- a blue back side\n- a cyan bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nAfter that the cube is turned to make the left face the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "purple",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 7,
+      "initial_state": {
+        "top": "silver",
+        "right": "gray",
+        "front": "purple",
+        "left": "brown",
+        "back": "blue",
+        "bottom": "cyan"
+      },
+      "rotations": [
+        "front",
+        "left"
+      ],
+      "target_side": "right",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_3",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( ( -9 * 57 + 6 ) ) - -92 * -43.",
+    "answer": "-4463",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 3,
+      "expression": "( ( -9 * 57 + 6 ) ) - -92 * -43",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_28",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -15 * 79 + -36 - 3 * -48.",
+    "answer": "-1077",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 28,
+      "expression": "-15 * 79 + -36 - 3 * -48",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_18",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a green top side\n- a silver right side\n- a gray front side\n- a yellow left side\n- a white back side\n- a cyan bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its front side at the top.\n\nAfter that the cube is turned to make the back face the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "yellow",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 18,
+      "initial_state": {
+        "top": "green",
+        "right": "silver",
+        "front": "gray",
+        "left": "yellow",
+        "back": "white",
+        "bottom": "cyan"
+      },
+      "rotations": [
+        "bottom",
+        "front",
+        "back",
+        "bottom"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_19",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -6 - 6 * 2.",
+    "answer": "-18",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 19,
+      "expression": "-6 - 6 * 2",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_22",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a cyan top side\n- a green right side\n- a violet front side\n- a red left side\n- a blue back side\n- a white bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nNext, the bottom side is rotated to become the top face.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "cyan",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 22,
+      "initial_state": {
+        "top": "cyan",
+        "right": "green",
+        "front": "violet",
+        "left": "red",
+        "back": "blue",
+        "bottom": "white"
+      },
+      "rotations": [
+        "front",
+        "bottom"
+      ],
+      "target_side": "front",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_12",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -58 - -33 - -55.",
+    "answer": "30",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 12,
+      "expression": "-58 - -33 - -55",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_18",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -8 + -64 - 84.",
+    "answer": "-156",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 18,
+      "expression": "-8 + -64 - 84",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_6",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( ( -8 - -6 ) + 6 ) * 9 * -1.",
+    "answer": "-36",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 6,
+      "expression": "( ( -8 - -6 ) + 6 ) * 9 * -1",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_24",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a silver top side\n- a brown right side\n- a orange front side\n- a purple left side\n- a yellow back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nNext, the left side is rotated to become the top face.\n\nAfter that the cube is turned to make the front face the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "yellow",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 24,
+      "initial_state": {
+        "top": "silver",
+        "right": "brown",
+        "front": "orange",
+        "left": "purple",
+        "back": "yellow",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "left",
+        "front",
+        "left",
+        "front"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_9",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a green top side\n- a violet right side\n- a brown front side\n- a gray left side\n- a gold back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the back side to the top.\n\nAfter that the cube is turned to make the front face the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "pink",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 9,
+      "initial_state": {
+        "top": "green",
+        "right": "violet",
+        "front": "brown",
+        "left": "gray",
+        "back": "gold",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "left",
+        "back",
+        "front",
+        "bottom"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_20",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -43 + -99 - -22 * 55 + 36.",
+    "answer": "1104",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 20,
+      "expression": "-43 + -99 - -22 * 55 + 36",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_24",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 2 - 3 + -9.",
+    "answer": "-10",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 24,
+      "expression": "2 - 3 + -9",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_21",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a red right side\n- a yellow front side\n- a brown left side\n- a gold back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nAfter that the cube is turned to make the front face the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 21,
+      "initial_state": {
+        "top": "indigo",
+        "right": "red",
+        "front": "yellow",
+        "left": "brown",
+        "back": "gold",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "back",
+        "front"
+      ],
+      "target_side": "left",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_14",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate 9 + 6 - 5 - -9 * 9.",
+    "answer": "91",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 14,
+      "expression": "9 + 6 - 5 - -9 * 9",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_4",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a cyan top side\n- a magenta right side\n- a blue front side\n- a pink left side\n- a violet back side\n- a white bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nThen the cube is rotated to bring the bottom side to the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "magenta",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 4,
+      "initial_state": {
+        "top": "cyan",
+        "right": "magenta",
+        "front": "blue",
+        "left": "pink",
+        "back": "violet",
+        "bottom": "white"
+      },
+      "rotations": [
+        "back",
+        "bottom"
+      ],
+      "target_side": "right",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_27",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -8 - 5 - -( -1 - 9 ) + 7.",
+    "answer": "-16",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 27,
+      "expression": "-8 - 5 - -( -1 - 9 ) + 7",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_14",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a indigo right side\n- a green front side\n- a blue left side\n- a gray back side\n- a purple bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its right side at the top.\n\nAfter that the cube is turned to make the right face the top.\n\nNow the cube is rotated to place its back side at the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "indigo",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 14,
+      "initial_state": {
+        "top": "orange",
+        "right": "indigo",
+        "front": "green",
+        "left": "blue",
+        "back": "gray",
+        "bottom": "purple"
+      },
+      "rotations": [
+        "bottom",
+        "right",
+        "right",
+        "back"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_12",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a brown top side\n- a cyan right side\n- a silver front side\n- a green left side\n- a red back side\n- a indigo bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its bottom side at the top.\n\nAfter that the cube is turned to make the back face the top.\n\nNext, the right side is rotated to become the top face.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "red",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 12,
+      "initial_state": {
+        "top": "brown",
+        "right": "cyan",
+        "front": "silver",
+        "left": "green",
+        "back": "red",
+        "bottom": "indigo"
+      },
+      "rotations": [
+        "bottom",
+        "bottom",
+        "back",
+        "right"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_1",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a gold right side\n- a gray front side\n- a indigo left side\n- a yellow back side\n- a purple bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNext, the bottom side is rotated to become the top face.\n\nNext, the back side is rotated to become the top face.\n\nNext, the back side is rotated to become the top face.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "yellow",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 1,
+      "initial_state": {
+        "top": "orange",
+        "right": "gold",
+        "front": "gray",
+        "left": "indigo",
+        "back": "yellow",
+        "bottom": "purple"
+      },
+      "rotations": [
+        "right",
+        "bottom",
+        "back",
+        "back"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_5",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -3 + 4 * 7.",
+    "answer": "25",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 5,
+      "expression": "-3 + 4 * 7",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_16",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -39 + 43 + -77 + -90 * 65.",
+    "answer": "-5923",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 16,
+      "expression": "-39 + 43 + -77 + -90 * 65",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_1",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a brown right side\n- a green front side\n- a silver left side\n- a yellow back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nNow the cube is rotated to place its front side at the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "green",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 1,
+      "initial_state": {
+        "top": "indigo",
+        "right": "brown",
+        "front": "green",
+        "left": "silver",
+        "back": "yellow",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "front",
+        "front"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_17",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 1 * 8 * -4.",
+    "answer": "-32",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 17,
+      "expression": "1 * 8 * -4",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_3",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a blue top side\n- a magenta right side\n- a indigo front side\n- a cyan left side\n- a purple back side\n- a brown bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "magenta",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 3,
+      "initial_state": {
+        "top": "blue",
+        "right": "magenta",
+        "front": "indigo",
+        "left": "cyan",
+        "back": "purple",
+        "bottom": "brown"
+      },
+      "rotations": [
+        "back",
+        "bottom"
+      ],
+      "target_side": "right",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_22",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -( -( -77 + 71 * 72 ) ) * -73 * 13.",
+    "answer": "-4778215",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 22,
+      "expression": "-( -( -77 + 71 * 72 ) ) * -73 * 13",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_13",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a magenta top side\n- a gold right side\n- a cyan front side\n- a indigo left side\n- a brown back side\n- a gray bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nNow the cube is rotated to place its bottom side at the top.\n\nAfter that the cube is turned to make the right face the top.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gold",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 13,
+      "initial_state": {
+        "top": "magenta",
+        "right": "gold",
+        "front": "cyan",
+        "left": "indigo",
+        "back": "brown",
+        "bottom": "gray"
+      },
+      "rotations": [
+        "bottom",
+        "front",
+        "bottom",
+        "right"
+      ],
+      "target_side": "top",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_31",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -3 - 4 - 5 - -8 + 1.",
+    "answer": "-3",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 31,
+      "expression": "-3 - 4 - 5 - -8 + 1",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_6",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a red top side\n- a brown right side\n- a gray front side\n- a magenta left side\n- a blue back side\n- a violet bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nNext, the right side is rotated to become the top face.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "red",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 6,
+      "initial_state": {
+        "top": "red",
+        "right": "brown",
+        "front": "gray",
+        "left": "magenta",
+        "back": "blue",
+        "bottom": "violet"
+      },
+      "rotations": [
+        "bottom",
+        "front",
+        "bottom",
+        "right"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_26",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate 0 - 2 + -1 - 3 * -4.",
+    "answer": "9",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 26,
+      "expression": "0 - 2 + -1 - 3 * -4",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_19",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a pink top side\n- a gold right side\n- a green front side\n- a orange left side\n- a red back side\n- a blue bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNext, the left side is rotated to become the top face.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "blue",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 19,
+      "initial_state": {
+        "top": "pink",
+        "right": "gold",
+        "front": "green",
+        "left": "orange",
+        "back": "red",
+        "bottom": "blue"
+      },
+      "rotations": [
+        "bottom",
+        "left"
+      ],
+      "target_side": "right",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_6",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a purple top side\n- a gray right side\n- a white front side\n- a cyan left side\n- a brown back side\n- a violet bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nNext, the back side is rotated to become the top face.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "cyan",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 6,
+      "initial_state": {
+        "top": "purple",
+        "right": "gray",
+        "front": "white",
+        "left": "cyan",
+        "back": "brown",
+        "bottom": "violet"
+      },
+      "rotations": [
+        "front",
+        "back"
+      ],
+      "target_side": "left",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_0",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a blue top side\n- a gray right side\n- a indigo front side\n- a cyan left side\n- a green back side\n- a silver bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nNow the cube is rotated to place its front side at the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "cyan",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 0,
+      "initial_state": {
+        "top": "blue",
+        "right": "gray",
+        "front": "indigo",
+        "left": "cyan",
+        "back": "green",
+        "bottom": "silver"
+      },
+      "rotations": [
+        "front",
+        "front"
+      ],
+      "target_side": "left",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_9",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -2 - -1 + 5.",
+    "answer": "4",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 9,
+      "expression": "-2 - -1 + 5",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_2",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -( 8 + -4 ) + 7 - -3 * 6.",
+    "answer": "21",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 2,
+      "expression": "-( 8 + -4 ) + 7 - -3 * 6",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_21",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -54 + -( 49 - -55 ) * -2 - -52.",
+    "answer": "206",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 21,
+      "expression": "-54 + -( 49 - -55 ) * -2 - -52",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_0",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gray top side\n- a red right side\n- a purple front side\n- a blue left side\n- a white back side\n- a yellow bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the right face the top.\n\nThen the cube is rotated to bring the bottom side to the top.\n\nAfter that the cube is turned to make the right face the top.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "purple",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 0,
+      "initial_state": {
+        "top": "gray",
+        "right": "red",
+        "front": "purple",
+        "left": "blue",
+        "back": "white",
+        "bottom": "yellow"
+      },
+      "rotations": [
+        "bottom",
+        "right",
+        "bottom",
+        "right"
+      ],
+      "target_side": "front",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_16",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a purple top side\n- a blue right side\n- a red front side\n- a gold left side\n- a violet back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nNow the cube is rotated to place its left side at the top.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "blue",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 16,
+      "initial_state": {
+        "top": "purple",
+        "right": "blue",
+        "front": "red",
+        "left": "gold",
+        "back": "violet",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "back",
+        "left"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_11",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate 70 * -( -( 47 - -87 ) - 98 ) - -91.",
+    "answer": "16331",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 11,
+      "expression": "70 * -( -( 47 - -87 ) - 98 ) - -91",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_17",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -( -7 + -5 + 2 ) - 5 * 4.",
+    "answer": "-10",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 17,
+      "expression": "-( -7 + -5 + 2 ) - 5 * 4",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_10",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 34 + 50 * -74.",
+    "answer": "-3666",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 10,
+      "expression": "34 + 50 * -74",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_8",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a cyan right side\n- a pink front side\n- a magenta left side\n- a silver back side\n- a gray bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nNext, the right side is rotated to become the top face.\n\nThen the cube is rotated to bring the front side to the top.\n\nNext, the left side is rotated to become the top face.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gray",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 8,
+      "initial_state": {
+        "top": "orange",
+        "right": "cyan",
+        "front": "pink",
+        "left": "magenta",
+        "back": "silver",
+        "bottom": "gray"
+      },
+      "rotations": [
+        "back",
+        "right",
+        "front",
+        "left"
+      ],
+      "target_side": "left",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_12",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a yellow right side\n- a cyan front side\n- a purple left side\n- a white back side\n- a indigo bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nThen the cube is rotated to bring the left side to the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "white",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 12,
+      "initial_state": {
+        "top": "orange",
+        "right": "yellow",
+        "front": "cyan",
+        "left": "purple",
+        "back": "white",
+        "bottom": "indigo"
+      },
+      "rotations": [
+        "front",
+        "left"
+      ],
+      "target_side": "left",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_7",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 6 * ( 2 * 1 ).",
+    "answer": "12",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 7,
+      "expression": "6 * ( 2 * 1 )",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_24",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( -15 * -92 ) + 69 * -9 + 50.",
+    "answer": "809",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 24,
+      "expression": "( -15 * -92 ) + 69 * -9 + 50",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_8",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a blue top side\n- a indigo right side\n- a silver front side\n- a gold left side\n- a white back side\n- a yellow bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nNow the cube is rotated to place its right side at the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "blue",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 8,
+      "initial_state": {
+        "top": "blue",
+        "right": "indigo",
+        "front": "silver",
+        "left": "gold",
+        "back": "white",
+        "bottom": "yellow"
+      },
+      "rotations": [
+        "front",
+        "right"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_17",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a white top side\n- a gold right side\n- a gray front side\n- a orange left side\n- a brown back side\n- a yellow bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nNext, the left side is rotated to become the top face.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 17,
+      "initial_state": {
+        "top": "white",
+        "right": "gold",
+        "front": "gray",
+        "left": "orange",
+        "back": "brown",
+        "bottom": "yellow"
+      },
+      "rotations": [
+        "left",
+        "left"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_0",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( -9 + -5 * 8 * 2 ) - 2.",
+    "answer": "-91",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 0,
+      "expression": "( -9 + -5 * 8 * 2 ) - 2",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_25",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a orange top side\n- a purple right side\n- a magenta front side\n- a brown left side\n- a violet back side\n- a gold bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the front face the top.\n\nNow the cube is rotated to place its left side at the top.\n\nNext, the left side is rotated to become the top face.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 25,
+      "initial_state": {
+        "top": "orange",
+        "right": "purple",
+        "front": "magenta",
+        "left": "brown",
+        "back": "violet",
+        "bottom": "gold"
+      },
+      "rotations": [
+        "bottom",
+        "front",
+        "left",
+        "left"
+      ],
+      "target_side": "right",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_22",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -99 - 20 * -61.",
+    "answer": "1121",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 22,
+      "expression": "-99 - 20 * -61",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_25",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a cyan right side\n- a silver front side\n- a yellow left side\n- a green back side\n- a blue bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNow the cube is rotated to place its back side at the top.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "cyan",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 25,
+      "initial_state": {
+        "top": "indigo",
+        "right": "cyan",
+        "front": "silver",
+        "left": "yellow",
+        "back": "green",
+        "bottom": "blue"
+      },
+      "rotations": [
+        "right",
+        "back"
+      ],
+      "target_side": "front",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_20",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a gray right side\n- a orange front side\n- a green left side\n- a magenta back side\n- a yellow bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nNow the cube is rotated to place its bottom side at the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gray",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 20,
+      "initial_state": {
+        "top": "indigo",
+        "right": "gray",
+        "front": "orange",
+        "left": "green",
+        "back": "magenta",
+        "bottom": "yellow"
+      },
+      "rotations": [
+        "front",
+        "bottom"
+      ],
+      "target_side": "right",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_23",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a green top side\n- a brown right side\n- a orange front side\n- a pink left side\n- a magenta back side\n- a silver bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nThen the cube is rotated to bring the back side to the top.\n\nNext, the bottom side is rotated to become the top face.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "magenta",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 23,
+      "initial_state": {
+        "top": "green",
+        "right": "brown",
+        "front": "orange",
+        "left": "pink",
+        "back": "magenta",
+        "bottom": "silver"
+      },
+      "rotations": [
+        "left",
+        "front",
+        "back",
+        "bottom"
+      ],
+      "target_side": "front",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_13",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 5 * 1 - 5.",
+    "answer": "0",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 13,
+      "expression": "5 * 1 - 5",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_8",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate 2 + 7 * -8 - 6 - 0.",
+    "answer": "-60",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 8,
+      "expression": "2 + 7 * -8 - 6 - 0",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_5",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -7 + 5 + -5 - ( -9 * -4 ).",
+    "answer": "-43",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 5,
+      "expression": "-7 + 5 + -5 - ( -9 * -4 )",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_27",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a blue top side\n- a yellow right side\n- a brown front side\n- a cyan left side\n- a red back side\n- a magenta bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the back side to the top.\n\nAfter that the cube is turned to make the front face the top.\n\nNext, the right side is rotated to become the top face.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 27,
+      "initial_state": {
+        "top": "blue",
+        "right": "yellow",
+        "front": "brown",
+        "left": "cyan",
+        "back": "red",
+        "bottom": "magenta"
+      },
+      "rotations": [
+        "left",
+        "back",
+        "front",
+        "right"
+      ],
+      "target_side": "front",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_3",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gold top side\n- a green right side\n- a blue front side\n- a cyan left side\n- a magenta back side\n- a white bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the bottom side to the top.\n\nNext, the left side is rotated to become the top face.\n\nNext, the right side is rotated to become the top face.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "magenta",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 3,
+      "initial_state": {
+        "top": "gold",
+        "right": "green",
+        "front": "blue",
+        "left": "cyan",
+        "back": "magenta",
+        "bottom": "white"
+      },
+      "rotations": [
+        "left",
+        "bottom",
+        "left",
+        "right"
+      ],
+      "target_side": "front",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_10",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a yellow top side\n- a blue right side\n- a green front side\n- a red left side\n- a gray back side\n- a violet bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nAfter that the cube is turned to make the left face the top.\n\nAfter that the cube is turned to make the back face the top.\n\nNow the cube is rotated to place its right side at the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "blue",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 10,
+      "initial_state": {
+        "top": "yellow",
+        "right": "blue",
+        "front": "green",
+        "left": "red",
+        "back": "gray",
+        "bottom": "violet"
+      },
+      "rotations": [
+        "back",
+        "left",
+        "back",
+        "right"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_15",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 25 * 86 * -95.",
+    "answer": "-204250",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 15,
+      "expression": "25 * 86 * -95",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_29",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( -7 + -2 + 3 ) - ( -8 * 5 ).",
+    "answer": "34",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 29,
+      "expression": "( -7 + -2 + 3 ) - ( -8 * 5 )",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_4",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a green top side\n- a orange right side\n- a silver front side\n- a yellow left side\n- a white back side\n- a violet bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nNow the cube is rotated to place its front side at the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "orange",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 4,
+      "initial_state": {
+        "top": "green",
+        "right": "orange",
+        "front": "silver",
+        "left": "yellow",
+        "back": "white",
+        "bottom": "violet"
+      },
+      "rotations": [
+        "bottom",
+        "bottom",
+        "front",
+        "front"
+      ],
+      "target_side": "right",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_7",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( 8 - -9 ) - 8 * -2 - 3.",
+    "answer": "30",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 7,
+      "expression": "( 8 - -9 ) - 8 * -2 - 3",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_12",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -3 + -7 - 2 + 9 * 2.",
+    "answer": "6",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 12,
+      "expression": "-3 + -7 - 2 + 9 * 2",
+      "num_terms": 5,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_30",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -( -( ( 44 - -30 * 0 + -61 * 14 ) ) ).",
+    "answer": "-810",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 30,
+      "expression": "-( -( ( 44 - -30 * 0 + -61 * 14 ) ) )",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_7",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a cyan top side\n- a gray right side\n- a pink front side\n- a indigo left side\n- a green back side\n- a brown bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nNext, the left side is rotated to become the top face.\n\nNow the cube is rotated to place its front side at the top.\n\nThen the cube is rotated to bring the back side to the top.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "indigo",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 7,
+      "initial_state": {
+        "top": "cyan",
+        "right": "gray",
+        "front": "pink",
+        "left": "indigo",
+        "back": "green",
+        "bottom": "brown"
+      },
+      "rotations": [
+        "back",
+        "left",
+        "front",
+        "back"
+      ],
+      "target_side": "top",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_26",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a violet top side\n- a magenta right side\n- a red front side\n- a indigo left side\n- a white back side\n- a gold bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nAfter that the cube is turned to make the front face the top.\n\nAfter that the cube is turned to make the front face the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "magenta",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 26,
+      "initial_state": {
+        "top": "violet",
+        "right": "magenta",
+        "front": "red",
+        "left": "indigo",
+        "back": "white",
+        "bottom": "gold"
+      },
+      "rotations": [
+        "back",
+        "front",
+        "front",
+        "front"
+      ],
+      "target_side": "right",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_9",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a cyan top side\n- a indigo right side\n- a gold front side\n- a silver left side\n- a white back side\n- a pink bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nAfter that the cube is turned to make the back face the top.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "white",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 9,
+      "initial_state": {
+        "top": "cyan",
+        "right": "indigo",
+        "front": "gold",
+        "left": "silver",
+        "back": "white",
+        "bottom": "pink"
+      },
+      "rotations": [
+        "right",
+        "back"
+      ],
+      "target_side": "top",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_24",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a silver top side\n- a white right side\n- a violet front side\n- a red left side\n- a purple back side\n- a cyan bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nNext, the bottom side is rotated to become the top face.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "violet",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 24,
+      "initial_state": {
+        "top": "silver",
+        "right": "white",
+        "front": "violet",
+        "left": "red",
+        "back": "purple",
+        "bottom": "cyan"
+      },
+      "rotations": [
+        "back",
+        "bottom"
+      ],
+      "target_side": "top",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_31",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a brown top side\n- a green right side\n- a pink front side\n- a gold left side\n- a silver back side\n- a purple bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nAfter that the cube is turned to make the back face the top.\n\nThen the cube is rotated to bring the bottom side to the top.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "green",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 31,
+      "initial_state": {
+        "top": "brown",
+        "right": "green",
+        "front": "pink",
+        "left": "gold",
+        "back": "silver",
+        "bottom": "purple"
+      },
+      "rotations": [
+        "right",
+        "front",
+        "back",
+        "bottom"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_5",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a silver top side\n- a yellow right side\n- a violet front side\n- a red left side\n- a gray back side\n- a purple bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nThen the cube is rotated to bring the back side to the top.\n\nThen the cube is rotated to bring the right side to the top.\n\nNext, the bottom side is rotated to become the top face.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "violet",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 5,
+      "initial_state": {
+        "top": "silver",
+        "right": "yellow",
+        "front": "violet",
+        "left": "red",
+        "back": "gray",
+        "bottom": "purple"
+      },
+      "rotations": [
+        "front",
+        "back",
+        "right",
+        "bottom"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_26",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a gray top side\n- a yellow right side\n- a silver front side\n- a indigo left side\n- a pink back side\n- a gold bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNext, the left side is rotated to become the top face.\n\nWhat is now the color of the right side of the cube?\nProvide only the color as your final answer.",
+    "answer": "yellow",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 26,
+      "initial_state": {
+        "top": "gray",
+        "right": "yellow",
+        "front": "silver",
+        "left": "indigo",
+        "back": "pink",
+        "bottom": "gold"
+      },
+      "rotations": [
+        "right",
+        "left"
+      ],
+      "target_side": "right",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_17",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a violet right side\n- a yellow front side\n- a green left side\n- a pink back side\n- a magenta bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nAfter that the cube is turned to make the back face the top.\n\nNext, the left side is rotated to become the top face.\n\nNext, the right side is rotated to become the top face.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "indigo",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 17,
+      "initial_state": {
+        "top": "indigo",
+        "right": "violet",
+        "front": "yellow",
+        "left": "green",
+        "back": "pink",
+        "bottom": "magenta"
+      },
+      "rotations": [
+        "bottom",
+        "back",
+        "left",
+        "right"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_0",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate ( -3 * 0 ) + -9.",
+    "answer": "-9",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 0,
+      "expression": "( -3 * 0 ) + -9",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_3",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 2 - -2 - -3.",
+    "answer": "7",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 3,
+      "expression": "2 - -2 - -3",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_4",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate ( -58 - ( -89 + 60 ) ) * -84 - -64.",
+    "answer": "2500",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 4,
+      "expression": "( -58 - ( -89 + 60 ) ) * -84 - -64",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_14",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -( -( 2 + -2 + -6 ) ).",
+    "answer": "-6",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 14,
+      "expression": "-( -( 2 + -2 + -6 ) )",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_18",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a silver top side\n- a pink right side\n- a brown front side\n- a green left side\n- a indigo back side\n- a yellow bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its bottom side at the top.\n\nWhat is now the color of the left side of the cube?\nProvide only the color as your final answer.",
+    "answer": "green",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 18,
+      "initial_state": {
+        "top": "silver",
+        "right": "pink",
+        "front": "brown",
+        "left": "green",
+        "back": "indigo",
+        "bottom": "yellow"
+      },
+      "rotations": [
+        "bottom",
+        "bottom"
+      ],
+      "target_side": "left",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_27",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -( -2 - 6 * 0 ).",
+    "answer": "2",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 27,
+      "expression": "-( -2 - 6 * 0 )",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_23",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a brown top side\n- a pink right side\n- a yellow front side\n- a magenta left side\n- a silver back side\n- a blue bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the right side to the top.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 23,
+      "initial_state": {
+        "top": "brown",
+        "right": "pink",
+        "front": "yellow",
+        "left": "magenta",
+        "back": "silver",
+        "bottom": "blue"
+      },
+      "rotations": [
+        "left",
+        "right"
+      ],
+      "target_side": "top",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_27",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a purple top side\n- a yellow right side\n- a pink front side\n- a blue left side\n- a indigo back side\n- a violet bottom side\n\nThe cube is rotated so that the side which was before at the front is now at the top.\n\nThen the cube is rotated to bring the left side to the top.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "violet",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 27,
+      "initial_state": {
+        "top": "purple",
+        "right": "yellow",
+        "front": "pink",
+        "left": "blue",
+        "back": "indigo",
+        "bottom": "violet"
+      },
+      "rotations": [
+        "front",
+        "left"
+      ],
+      "target_side": "front",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_25",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -1 - -9 - -6.",
+    "answer": "14",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 25,
+      "expression": "-1 - -9 - -6",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_29",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a red top side\n- a magenta right side\n- a cyan front side\n- a brown left side\n- a indigo back side\n- a purple bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNext, the front side is rotated to become the top face.\n\nAfter that the cube is turned to make the right face the top.\n\nNow the cube is rotated to place its right side at the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "purple",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 29,
+      "initial_state": {
+        "top": "red",
+        "right": "magenta",
+        "front": "cyan",
+        "left": "brown",
+        "back": "indigo",
+        "bottom": "purple"
+      },
+      "rotations": [
+        "bottom",
+        "front",
+        "right",
+        "right"
+      ],
+      "target_side": "back",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_1",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate -90 - 74 - -82 * 17 - 62.",
+    "answer": "1168",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 1,
+      "expression": "-90 - 74 - -82 * 17 - 62",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_10",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a silver right side\n- a gold front side\n- a violet left side\n- a pink back side\n- a brown bottom side\n\nThe cube is rotated so that the side which was before at the bottom is now at the top.\n\nNow the cube is rotated to place its back side at the top.\n\nWhat is now the color of the bottom side of the cube?\nProvide only the color as your final answer.",
+    "answer": "pink",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 10,
+      "initial_state": {
+        "top": "indigo",
+        "right": "silver",
+        "front": "gold",
+        "left": "violet",
+        "back": "pink",
+        "bottom": "brown"
+      },
+      "rotations": [
+        "bottom",
+        "back"
+      ],
+      "target_side": "bottom",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_13",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a yellow top side\n- a silver right side\n- a brown front side\n- a gold left side\n- a gray back side\n- a green bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nThen the cube is rotated to bring the bottom side to the top.\n\nWhat is now the color of the back side of the cube?\nProvide only the color as your final answer.",
+    "answer": "brown",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 13,
+      "initial_state": {
+        "top": "yellow",
+        "right": "silver",
+        "front": "brown",
+        "left": "gold",
+        "back": "gray",
+        "bottom": "green"
+      },
+      "rotations": [
+        "left",
+        "bottom"
+      ],
+      "target_side": "back",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_medium_19",
+    "task": "basic_arithmetic",
+    "level": "medium",
+    "problem": "Calculate 0 - -76 + -33 * 22 * 78.",
+    "answer": "-56552",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 19,
+      "expression": "0 - -76 + -33 * 22 * 78",
+      "num_terms": 5,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          5,
+          5
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_28",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate -( -64 + 86 * -96 ).",
+    "answer": "8320",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 28,
+      "expression": "-( -64 + 86 * -96 )",
+      "num_terms": 3,
+      "num_digits": 2,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_28",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a yellow top side\n- a green right side\n- a violet front side\n- a red left side\n- a magenta back side\n- a blue bottom side\n\nThe cube is rotated so that the side which was before at the back is now at the top.\n\nThen the cube is rotated to bring the front side to the top.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "violet",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 28,
+      "initial_state": {
+        "top": "yellow",
+        "right": "green",
+        "front": "violet",
+        "left": "red",
+        "back": "magenta",
+        "bottom": "blue"
+      },
+      "rotations": [
+        "back",
+        "front"
+      ],
+      "target_side": "front",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_medium_11",
+    "task": "color_cube_rotation",
+    "level": "medium",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a blue top side\n- a gold right side\n- a gray front side\n- a red left side\n- a indigo back side\n- a orange bottom side\n\nThe cube is rotated so that the side which was before at the right is now at the top.\n\nNow the cube is rotated to place its back side at the top.\n\nAfter that the cube is turned to make the right face the top.\n\nNow the cube is rotated to place its right side at the top.\n\nWhat is now the color of the front side of the cube?\nProvide only the color as your final answer.",
+    "answer": "gold",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 11,
+      "initial_state": {
+        "top": "blue",
+        "right": "gold",
+        "front": "gray",
+        "left": "red",
+        "back": "indigo",
+        "bottom": "orange"
+      },
+      "rotations": [
+        "right",
+        "back",
+        "right",
+        "right"
+      ],
+      "target_side": "front",
+      "num_rotations": 4,
+      "difficulty": {
+        "rotations": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_color_cube_rotation_easy_5",
+    "task": "color_cube_rotation",
+    "level": "easy",
+    "problem": "Rotation convention: front/back-to-top are quarter-turns about the left-right axis; left/right-to-top are quarter-turns about the front-back axis. Bottom-to-top is a half-turn about the left-right axis, exchanging top/bottom and front/back while leaving left/right fixed. No other twist is applied. Each instruction refers to the current positions.\n\nA cube has:\n- a indigo top side\n- a pink right side\n- a orange front side\n- a brown left side\n- a green back side\n- a purple bottom side\n\nThe cube is rotated so that the side which was before at the left is now at the top.\n\nAfter that the cube is turned to make the bottom face the top.\n\nWhat is now the color of the top side of the cube?\nProvide only the color as your final answer.",
+    "answer": "pink",
+    "metadata": {
+      "source_dataset": "color_cube_rotation",
+      "source_index": 5,
+      "initial_state": {
+        "top": "indigo",
+        "right": "pink",
+        "front": "orange",
+        "left": "brown",
+        "back": "green",
+        "bottom": "purple"
+      },
+      "rotations": [
+        "left",
+        "bottom"
+      ],
+      "target_side": "top",
+      "num_rotations": 2,
+      "difficulty": {
+        "rotations": [
+          2,
+          2
+        ]
+      }
+    }
+  },
+  {
+    "id": "fit_basic_arithmetic_easy_1",
+    "task": "basic_arithmetic",
+    "level": "easy",
+    "problem": "Calculate 6 - ( 2 + 6 ).",
+    "answer": "-2",
+    "metadata": {
+      "source_dataset": "basic_arithmetic",
+      "source_index": 1,
+      "expression": "6 - ( 2 + 6 )",
+      "num_terms": 3,
+      "num_digits": 1,
+      "difficulty": {
+        "num_terms": [
+          3,
+          3
+        ],
+        "num_digits": [
+          1,
+          2
+        ]
+      }
+    }
+  }
+]

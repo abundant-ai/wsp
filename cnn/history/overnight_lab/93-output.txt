@@ -1,0 +1,7 @@
+{"iteration": 93, "base": "iter-92.pt", "used": 0}
+{"probe": "i93-cubic-gain-practice", "accuracy": 80.5, "ce": 0.56985, "used": 8, "class_accuracy": [73.5, 95.2, 60.0, 78.8, 62.8, 91.5, 61.5, 93.0, 97.0, 91.8], "confirm_accuracy": 79.967}
+PAIRED_CURRENT practice {'rescued': 103, 'regressed': 262, 'gain': -3.9749999046325684}
+{"probe": "i93-cubic-gain-development", "accuracy": 80.266, "ce": 0.57587, "used": 106, "class_accuracy": [74.5, 95.2, 60.9, 79.3, 62.0, 89.4, 62.5, 91.3, 95.4, 92.2], "confirm_accuracy": null}
+PAIRED_CURRENT development {'rescued': 1531, 'regressed': 3345, 'gain': -3.627999782562256}
+CUBIC_GAIN_PROOF {"pocket_head_bitexact": true, "development_mean_logit_max_error_vs_current": 4.5802406967165865e-06, "scope": "Predeterminedcubicgaincontrol. SavedfeatureB remainsbitexact to92, pocketheadunchanged; outputmeansrestoredusingunconditionalmeanB. Factor8 isarchitectural, nottheobservedstd-ratiofit."}
+{"saved": "iter-93.pt", "selected": "iter-92.pt", "batches": 106, "interpretation": "Singlearchitecturalcubicgaincontrol of92 learnedpaths, keepingnormalizedpockethead. Factor8notfitted; no otherpower/factor/subset trials. Confirmation84.5000->79.9667;development83.8940->80.2660. Comparedtocurrent84, nottorejected92."}

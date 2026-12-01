@@ -1,0 +1,119 @@
+{
+  "at_unix": 1794602100.8398554,
+  "scope": "Requirement-by-requirement completion review of authorized study/window, cooperative manual-edit protocol, independent-watchdog ownership, frozen results and requested deliverables. No new model execution or frozen artifact mutation.",
+  "checks": [
+    {
+      "requirement": "Full configured editing window; cleanup within authorized hosting window",
+      "passed": true,
+      "evidence": {
+        "created": 1794573451.0,
+        "editing_stop": 1794601651.0,
+        "frozen": 1794601666.1525135,
+        "deleted_verified": 1794601675.2063942,
+        "hard_stop": 1794602251.0
+      }
+    },
+    {
+      "requirement": "No iteration or forward cap",
+      "passed": true,
+      "evidence": "Frozen author protocol"
+    },
+    {
+      "requirement": "Fixed manual-edit schema and finite float32 checkpoint; authored formulas replay",
+      "passed": true,
+      "evidence": [
+        "frozen-audit.json",
+        "frozen-weight-formula-audit.json",
+        "source-method-review.json; cooperative review limitations explicit"
+      ]
+    },
+    {
+      "requirement": "Every accepted transition satisfies original selection rule",
+      "passed": true,
+      "evidence": "Frozen selection audit"
+    },
+    {
+      "requirement": "GPU final evaluation locked to initial/final/reference",
+      "passed": true,
+      "evidence": "Frozen result device and hash lock; editor execution/source audit"
+    },
+    {
+      "requirement": "Frozen partition pixels, saved metrics, bootstrap and provenance verified",
+      "passed": true,
+      "evidence": [
+        "frozen-audit.json",
+        "frozen-prefix-audit.json"
+      ]
+    },
+    {
+      "requirement": "Frozen archive and declared analysis bindings verified",
+      "passed": true,
+      "evidence": "Frozen editor audit:1316indexed artifacts,146cachefiles/14630204348bytes"
+    },
+    {
+      "requirement": "Independent watchdog finalized, backed up and deleted",
+      "passed": true,
+      "evidence": [
+        "DONE.json",
+        "finalization-attempt.json",
+        "last-backup.json",
+        "lifecycle.json"
+      ]
+    },
+    {
+      "requirement": "Fresh provider observation confirms target absent",
+      "passed": true,
+      "evidence": "final-provider-observation.json"
+    },
+    {
+      "requirement": "Requested report and README contain actual metrics and limitations",
+      "passed": true,
+      "evidence": [
+        "RESULT.txt",
+        "README.md",
+        "completion-check-correction.json; initial literal-word check corrected"
+      ]
+    },
+    {
+      "requirement": "Report links resolve and prior README study retained",
+      "passed": true,
+      "evidence": [
+        "overnight_lab/RESULT.txt",
+        "results/overnight-run.json",
+        "results/overnight-run-summary.png",
+        "overnight_lab/frozen-audit.json",
+        "overnight_lab/frozen-editor-audit-summary.json",
+        "overnight_lab/"
+      ]
+    },
+    {
+      "requirement": "Standalone PNG/SVG produced and visually reviewed",
+      "passed": true,
+      "evidence": "Visual review: readable labels, no clipping, editor curves and frozen intervals agree with audited values"
+    },
+    {
+      "requirement": "Status and resumable research state finalized",
+      "passed": true,
+      "evidence": [
+        "STATUS.txt",
+        "research-state.json",
+        "continuation-state.json"
+      ]
+    }
+  ],
+  "errors": [],
+  "artifact_hashes": {
+    "overnight_lab/RESULT.txt": "df4a35664a1796ec6963e1d8e91e9eb785e4864613a49e60de8f5ff56c128c7e",
+    "README.md": "73ca62c6f4f124357bd60650423e21d3211f5ab155ec92b407804410c95494d5",
+    "results/overnight-run.json": "3e2754f71ca8c76dc0a3ed7dc80dedb6eaf01a827fb1e738b3e381bed4bccdff",
+    "results/overnight-run-summary.png": "c8213c35b9eef26d14527989748d44f7235de9c51555e02ca1c7d53dae25b298",
+    "results/overnight-run-summary.svg": "a156def9cd6b5de58972379a8c6b6f75e2968015a9dd5c3bd9b65085678f32f2",
+    "overnight_lab/frozen-audit.json": "9ba877097922937bab73c404c6056fd708d4e76a822fac674649597ca83481e3",
+    "overnight_lab/frozen-editor-audit-summary.json": "89f347fbc4e780f9f0fa90275ba75718fbbe8cab5f15cd3511af5cc0bfff4d74",
+    "overnight_lab/final-provider-observation.json": "8ecf9d71cb11dc98556dfb03050bcae36b6e4a6c116687c1f867f638dc30487f",
+    "overnight_lab/STATUS.txt": "d56a14b9daa8673a4c63d853661c1f8948d149ef954c9c71449cb5a099e5f4e2",
+    "overnight_lab/research-state.json": "d63fc1dac18983e20a02e3fbf96ecba7516a437d6b4d01057925ec09c7d5975e",
+    "overnight_lab/continuation-state.json": "2eae7c33bcf28f75e4f5112b9506bf949d135e8e75aa9906314209755ffc3325"
+  },
+  "remaining_work": []
+}

@@ -1,0 +1,8 @@
+{"iteration": 92, "base": "iter-91.pt", "used": 0}
+{"probe": "i92-raw-extrapolation-development", "accuracy": 64.58, "ce": 3.40798, "used": 98, "class_accuracy": [39.7, 94.3, 5.4, 89.2, 49.6, 99.7, 87.8, 58.1, 89.3, 32.6], "confirm_accuracy": null}
+{"probe": "i92-centered-extrapolation-practice", "accuracy": 76.95, "ce": 1.87748, "used": 106, "class_accuracy": [84.5, 99.0, 76.5, 47.0, 71.5, 89.2, 27.0, 96.0, 91.5, 87.2], "confirm_accuracy": 77.0}
+PRACTICE_PAIRED {'rescued': 109, 'regressed': 410, 'gain': -7.525000095367432}
+{"probe": "i92-centered-extrapolation-development", "accuracy": 77.198, "ce": 1.9102, "used": 204, "class_accuracy": [84.5, 98.4, 76.7, 49.1, 70.7, 89.3, 29.8, 95.7, 89.2, 88.6], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 1391, 'regressed': 4739, 'gain': -6.696000099182129}
+DEVELOPMENT_MEAN_LOGIT_MAX_ERROR 1.8121735751996937e-06
+{"saved": "iter-92.pt", "selected": "iter-91.pt", "batches": 204, "interpretation": "One fixedfactor2 seed-displacement extrapolation withselectedparity/pocket reapplication andunconditionalmeanlogitpreservation. Confirmation84.5000->77.0000;development83.8940->77.1980. No training, factor/layer/seed sweep orlatercheckpointaccess."}

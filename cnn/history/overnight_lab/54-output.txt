@@ -1,0 +1,7 @@
+{"iteration": 54, "base": "iter-53.pt", "used": 0}
+{"probe": "i54-original-cavity-feature-development", "accuracy": 83.852, "ce": 0.45807, "used": 98, "class_accuracy": [80.3, 96.2, 74.7, 87.1, 73.4, 92.6, 52.4, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+Traceback (most recent call last):
+  File "/home/ubuntu/wsp-overnight/artifacts/overnight-run/editor/54-heel-opening-height-diagnosis.py", line 12, in <module>
+    groups[label]={'count':int(mask.sum()),'upper_mean':float(upper[mask].mean()),'lower_mean':float(lower[mask].mean()),'lower_minus_upper_mean':float((lower-upper)[mask].mean()),'lower_minus_upper_quantiles':(lower-upper)[mask].quantile(torch.tensor([.25,.5,.75])).tolist()}
+                                                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: quantile() input tensor must be non-empty

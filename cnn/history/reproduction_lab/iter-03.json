@@ -1,0 +1,10 @@
+{
+  "iteration": 3,
+  "selected": "iter-02.pt",
+  "hash": "46175399b1ee5c17a1748a9b87b1bea1aebcd3a4d38c1a2d2e37368bd3a21951",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round03.py",
+  "source_hash": "c394fa2d86c3013eddac265351e1af748bdee2d583f13de416039be2294d7c5e",
+  "interpretation": "The head has substantial neighboring-cell variation despite centered garment silhouettes. Apply mild horizontal spatial smoothing to apparel and bag readouts, preserving footwear orientation. This tests whether early-head spatial noise limits recognition. Development paired result {\"rescued\": 543, \"regressed\": 689, \"gain\": -0.29200002551078796}. Practice paired result {\"rescued\": 35, \"regressed\": 53, \"gain\": -0.44999998807907104}. Rejected.",
+  "ledger_hash": "8a694a8b1f1b66563b2c2d0ce3e16059d3906cb9693689145b4e96bf6a7ae8b3"
+}

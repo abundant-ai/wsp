@@ -1,0 +1,10 @@
+{
+  "iteration": 30,
+  "selected": "iter-29.pt",
+  "hash": "9c46e8ca3ee127d546ba5c5465c8d631c9ebafe5b7d686711e628e44b6adb893",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round30.py",
+  "source_hash": "5c05f8f169c2465cfe3105f6cf0e9036420dc1ee02cc83154d7c325568b702ec",
+  "interpretation": "The earlier +0.4 shirt correction generated too many false positives, while the accepted top correction subsequently reduced shirt recall. Test a smaller, isolated +0.15 shirt bias after the retained feature edits, to recover only near-boundary shirt errors without the earlier joint top shift. Development paired result {\"rescued\": 257, \"regressed\": 285, \"gain\": -0.0560000017285347}. Practice paired result {\"rescued\": 21, \"regressed\": 24, \"gain\": -0.07500000298023224}. Rejected.",
+  "ledger_hash": "ae64fac655272c075dee32defc0995e0d978fff56ef2b32c7205cd4486a8f222"
+}

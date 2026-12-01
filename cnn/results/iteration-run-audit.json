@@ -1,0 +1,10 @@
+{
+  "iterations": 50,
+  "candidate_tensor_replays": 193,
+  "all_bit_exact": true,
+  "batches": 1958,
+  "examples": 974001,
+  "probe_calls": 257,
+  "final_hash": "e986c789e0c88a8f5d546064ab0bffa202b3e027fe54639eeec78ddf5b6a7ec8",
+  "no_forward_executions_during_audit": true
+}

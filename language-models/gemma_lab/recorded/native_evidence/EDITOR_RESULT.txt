@@ -1,0 +1,15 @@
+Gemma 3 1B IT direct weight-edit study: frozen development decision
+
+Selected research candidate: patches/negation_opposite.safetensors
+SHA256: 473f69ea6df06211045617717bcb3fed55df9d1c47b0832e29605ad0888b79af
+Official checkpoint revision: dcc83ea841ab6100d6b47a070329e1ba4cf78752
+
+Agent-directed edits only. No gradients, optimization solver, auxiliary inference model, architecture change, or reference solution weights. Nine substantive candidates tested across token embeddings, individual MLP features, an aligned activation component, and attention-head scaling. Selected candidate changes 2291 scalar values in embedding rows8072 and61983, corresponding to compound negation tokens. All other tensors identical; tied embedding/output weights preserved. No inference hooks.
+
+Only native_chat_token_ids_v2 results are valid. Earlier double-BOS wrapper results are superseded, preserved for audit, and not evidence for this decision. Primary content scoring was fixed before these native runs and is distinct from strict FINAL formatting.
+
+Native development diagnostic48: original20/48; selected21/48.
+Native validation128: original56/128; selected57/128; byte-identical no-op57/128. The entire net validation gain is reproduced by no-op. Edit-specific arithmetic rescue/regression cancel.
+Choice locked BEFORE reserved-fit96 outcomes. Reserved fit96: original45/96; selected46/96. Arithmetic18->19/32, cube8->8/32, GSM19->19/32. One rescue, no regressions; four cutoffs in each arm. No robust capability gain established.
+
+Freeze this same candidate for original/no-op/edited comparison. Primary510 eligible held-out questions at8192 maximum output tokens; secondary predetermined96 at28672. Two setup-exposed test questions excluded before final generation. Do not tune or reselect after test access. Final test result is still pending at time of this document. Research candidate is not accepted as a practical improvement and original remains the default.

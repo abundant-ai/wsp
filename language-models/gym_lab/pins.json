@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "aha_revision": "e6e94ff55d503b824389fcbdbe388388710155e9",
+  "reasoning_gym_revision": "5aea50d292a6427f12c63c77873ec8ae945cd2c0",
+  "transfer_patch_sha256": "ca7c61b4b8b2496997e5a3cc9e2e6d3b32934c1e0bd237187722d001757c0c54"
+}

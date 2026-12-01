@@ -1,0 +1,7 @@
+{"iteration": 79, "base": "iter-78.pt", "used": 0}
+{"probe": "i79-clothing-offset-removal-practice", "accuracy": 84.1, "ce": 0.44626, "used": 8, "class_accuracy": [77.5, 95.5, 65.5, 89.0, 77.8, 94.2, 56.8, 92.8, 97.0, 95.0], "confirm_accuracy": 84.133}
+PRACTICE_PAIRED {'rescued': 26, 'regressed': 38, 'gain': -0.30000001192092896}
+{"probe": "i79-clothing-offset-removal-development", "accuracy": 83.676, "ce": 0.45858, "used": 106, "class_accuracy": [79.8, 95.8, 67.5, 88.9, 75.6, 92.9, 54.4, 91.6, 95.3, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 346, 'regressed': 449, 'gain': -0.20600001513957977}
+CLOTHING_OFFSET_COMPONENT {"practice": {"rescues_by_class": [0, 0, 0, 8, 8, 0, 10, 0, 0, 0], "regressions_by_class": [6, 3, 26, 0, 1, 0, 2, 0, 0, 0]}, "development": {"rescues_by_class": [1, 1, 0, 97, 72, 0, 166, 0, 9, 0], "regressions_by_class": [47, 17, 321, 0, 33, 0, 27, 0, 4, 0]}}
+{"saved": "iter-79.pt", "selected": "iter-78.pt", "batches": 106, "interpretation": "Exact removal of original16 clothing offset block after laterparity59. Confirmation84.4333->84.1333;development83.8820->83.6760. No bias-level search."}

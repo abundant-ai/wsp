@@ -1,0 +1,7 @@
+{"iteration": 55, "base": "iter-54.pt", "used": 0}
+{"probe": "i55-texture-disconnect-practice", "accuracy": 83.275, "ce": 0.46383, "used": 8, "class_accuracy": [80.8, 94.0, 72.0, 86.2, 74.2, 88.8, 51.8, 91.0, 97.5, 96.5], "confirm_accuracy": 82.9}
+PRACTICE_PAIRED {'rescued': 38, 'regressed': 85, 'gain': -1.1749999523162842}
+{"probe": "i55-texture-disconnect-development", "accuracy": 83.2, "ce": 0.47563, "used": 106, "class_accuracy": [81.9, 95.0, 73.7, 86.7, 73.7, 88.6, 50.1, 90.3, 95.8, 96.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 464, 'regressed': 794, 'gain': -0.6599999666213989}
+DEVELOPMENT_CLASS_CHANGES {"rescues": [85, 5, 56, 43, 63, 2, 82, 48, 28, 52], "regressions": [18, 67, 109, 62, 52, 204, 190, 85, 3, 4]}
+{"saved": "iter-55.pt", "selected": "iter-54.pt", "batches": 106, "interpretation": "Mean-preserving removal of first-layer texture5 consumers. Confirmation 84.3667->82.9000; development 83.8600->83.2000. Low amplitude was only motivation for a causal capacity control."}

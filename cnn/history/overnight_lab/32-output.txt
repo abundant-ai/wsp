@@ -1,0 +1,11 @@
+{"iteration": 32, "base": "iter-31.pt", "used": 0}
+{"probe": "i32-coat-brightness-practice", "accuracy": 84.45, "ce": 0.44751, "used": 8, "class_accuracy": [78.2, 96.0, 73.5, 86.8, 75.0, 94.0, 55.2, 92.5, 97.2, 96.0], "confirm_accuracy": 84.267}
+PRACTICE_PAIRED {'rescued': 11, 'regressed': 11, 'gain': 0.0}
+OTHER_LOGIT_MAX 0.0
+{"probe": "i32-coat-brightness-dim", "accuracy": 83.55, "ce": 0.48286, "used": 16, "class_accuracy": [78.5, 94.2, 70.5, 87.8, 69.2, 93.0, 59.0, 94.0, 96.5, 92.8], "confirm_accuracy": 83.233}
+VIEW_PAIRED dim {'rescued': 17, 'regressed': 8, 'gain': 0.22499999403953552}
+{"probe": "i32-coat-brightness-bright", "accuracy": 84.425, "ce": 0.447, "used": 24, "class_accuracy": [78.8, 97.0, 74.2, 86.5, 78.2, 94.5, 50.0, 91.0, 97.2, 96.8], "confirm_accuracy": 84.133}
+VIEW_PAIRED bright {'rescued': 18, 'regressed': 14, 'gain': 0.10000000149011612}
+{"probe": "i32-coat-brightness-development", "accuracy": 83.852, "ce": 0.45921, "used": 122, "class_accuracy": [80.3, 96.2, 75.0, 87.2, 73.2, 92.6, 52.3, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 136, 'regressed': 136, 'gain': 0.0}
+{"saved": "iter-32.pt", "selected": "iter-31.pt", "batches": 122, "interpretation": "One centered, fixed-strength coat brightness correction. Natural confirmation 84.3333 -> 84.2667; development 83.8520 -> 83.8520. Brightness views test the mechanism; only natural feedback selects the incumbent."}

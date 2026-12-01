@@ -1,0 +1,738 @@
+[
+  {
+    "id": "gsm8k_train_5362",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0488,
+    "gold": "460",
+    "prediction": null,
+    "index": 0,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 2.4292097091674805
+  },
+  {
+    "id": "gsm8k_train_7367",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0104,
+    "gold": "16",
+    "prediction": null,
+    "index": 1,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.4167585372924805
+  },
+  {
+    "id": "gsm8k_train_2881",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0293,
+    "gold": "32",
+    "prediction": null,
+    "index": 2,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.430525541305542
+  },
+  {
+    "id": "gsm8k_train_263",
+    "correct": true,
+    "cut": false,
+    "tokens": 8082,
+    "loop_onset": null,
+    "dup_frac": 0.0097,
+    "gold": "30",
+    "prediction": "30",
+    "index": 3,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7826,
+        8082
+      ],
+      "pre_end": [
+        7710,
+        7839
+      ],
+      "post_end": [
+        7839,
+        7967
+      ]
+    },
+    "seconds": 1.3842072486877441
+  },
+  {
+    "id": "gsm8k_train_5015",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0216,
+    "gold": "250",
+    "prediction": null,
+    "index": 4,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.2415099143981934
+  },
+  {
+    "id": "gsm8k_train_3718",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0168,
+    "gold": "200",
+    "prediction": null,
+    "index": 5,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1450178623199463
+  },
+  {
+    "id": "gsm8k_train_4454",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.124,
+    "gold": "960",
+    "prediction": null,
+    "index": 6,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1406066417694092
+  },
+  {
+    "id": "gsm8k_train_5149",
+    "correct": true,
+    "cut": false,
+    "tokens": 2893,
+    "loop_onset": null,
+    "dup_frac": 0.0474,
+    "gold": "198",
+    "prediction": "198",
+    "index": 7,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        2637,
+        2893
+      ],
+      "pre_end": [
+        2386,
+        2515
+      ],
+      "post_end": [
+        2515,
+        2643
+      ]
+    },
+    "seconds": 0.5432090759277344
+  },
+  {
+    "id": "gsm8k_train_162",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0115,
+    "gold": "2290",
+    "prediction": null,
+    "index": 8,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1529018878936768
+  },
+  {
+    "id": "gsm8k_train_5058",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0623,
+    "gold": "240",
+    "prediction": null,
+    "index": 9,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1547424793243408
+  },
+  {
+    "id": "gsm8k_train_5107",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.1106,
+    "gold": "12500",
+    "prediction": null,
+    "index": 10,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1454308032989502
+  },
+  {
+    "id": "gsm8k_train_1023",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0134,
+    "gold": "800",
+    "prediction": null,
+    "index": 11,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.2029623985290527
+  },
+  {
+    "id": "gsm8k_train_5743",
+    "correct": true,
+    "cut": false,
+    "tokens": 7941,
+    "loop_onset": null,
+    "dup_frac": 0.0241,
+    "gold": "195",
+    "prediction": "195",
+    "index": 12,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7685,
+        7941
+      ],
+      "pre_end": [
+        7406,
+        7535
+      ],
+      "post_end": [
+        7535,
+        7663
+      ]
+    },
+    "seconds": 1.46317458152771
+  },
+  {
+    "id": "gsm8k_train_5388",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0226,
+    "gold": "5",
+    "prediction": null,
+    "index": 13,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.4766199588775635
+  },
+  {
+    "id": "gsm8k_train_1423",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0463,
+    "gold": "18",
+    "prediction": null,
+    "index": 14,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.484381914138794
+  },
+  {
+    "id": "gsm8k_train_2104",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0573,
+    "gold": "50",
+    "prediction": null,
+    "index": 15,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.500072956085205
+  },
+  {
+    "id": "gsm8k_train_5327",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0118,
+    "gold": "680",
+    "prediction": null,
+    "index": 16,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1885221004486084
+  },
+  {
+    "id": "gsm8k_train_1209",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0078,
+    "gold": "27",
+    "prediction": null,
+    "index": 17,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1750078201293945
+  },
+  {
+    "id": "gsm8k_train_5384",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0251,
+    "gold": "680",
+    "prediction": null,
+    "index": 18,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1751112937927246
+  },
+  {
+    "id": "gsm8k_train_4083",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.024,
+    "gold": "3",
+    "prediction": null,
+    "index": 19,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1785757541656494
+  },
+  {
+    "id": "gsm8k_train_7085",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0391,
+    "gold": "30",
+    "prediction": null,
+    "index": 20,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.2123997211456299
+  },
+  {
+    "id": "gsm8k_train_4894",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.1078,
+    "gold": "86",
+    "prediction": null,
+    "index": 21,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1949660778045654
+  },
+  {
+    "id": "gsm8k_train_5854",
+    "correct": true,
+    "cut": false,
+    "tokens": 5065,
+    "loop_onset": null,
+    "dup_frac": 0.0144,
+    "gold": "305",
+    "prediction": "305",
+    "index": 22,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        4809,
+        5065
+      ],
+      "pre_end": [
+        4657,
+        4786
+      ],
+      "post_end": [
+        4786,
+        4914
+      ]
+    },
+    "seconds": 0.8271358013153076
+  },
+  {
+    "id": "gsm8k_train_5975",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0065,
+    "gold": "9",
+    "prediction": null,
+    "index": 23,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1868877410888672
+  },
+  {
+    "id": "gsm8k_train_1010",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.001,
+    "gold": "15",
+    "prediction": null,
+    "index": 24,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1387906074523926
+  },
+  {
+    "id": "gsm8k_train_1536",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.017,
+    "gold": "36",
+    "prediction": null,
+    "index": 25,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1707797050476074
+  },
+  {
+    "id": "gsm8k_train_5724",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.025,
+    "gold": "90",
+    "prediction": null,
+    "index": 26,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.124129056930542
+  },
+  {
+    "id": "gsm8k_train_6263",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0413,
+    "gold": "142",
+    "prediction": null,
+    "index": 27,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1484525203704834
+  },
+  {
+    "id": "gsm8k_train_6457",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0065,
+    "gold": "1800",
+    "prediction": null,
+    "index": 28,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1504466533660889
+  },
+  {
+    "id": "gsm8k_train_7407",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0173,
+    "gold": "24",
+    "prediction": null,
+    "index": 29,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.1281030178070068
+  },
+  {
+    "id": "gsm8k_train_5175",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0303,
+    "gold": "12",
+    "prediction": null,
+    "index": 30,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.4408073425292969
+  },
+  {
+    "id": "gsm8k_train_5760",
+    "correct": false,
+    "cut": true,
+    "tokens": 8192,
+    "loop_onset": null,
+    "dup_frac": 0.0372,
+    "gold": "24",
+    "prediction": null,
+    "index": 31,
+    "windows": {
+      "early": [
+        0,
+        256
+      ],
+      "late": [
+        7936,
+        8192
+      ]
+    },
+    "seconds": 1.4792068004608154
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "name": "runtime_boundary_L23_fit32_8k",
+  "patch": null,
+  "runtime_intervention": true,
+  "source_sha256": "04cb9aadcbdedf2aba0df04af6826dd4b4af1938ae463544d90867bcbacc5042",
+  "direction_sha256": "c202866ef51d7d2370c333ae4d124a5624d3515645031ac2598ff83fb2adaaf8",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 8192,
+    "seed": 0
+  },
+  "engine": {
+    "enforce_eager": true
+  },
+  "attachment": [
+    {
+      "module": "model.layers.23.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ],
+      "v_norm": 1.0,
+      "delta_norm": 2.19004225730896
+    }
+  ],
+  "hook_calls": [
+    {
+      "model.layers.23.mlp.down_proj": 8193
+    }
+  ],
+  "seconds": 419.0470280647278,
+  "n": 32,
+  "cut_share": 0.625,
+  "loop_share": 0.2188,
+  "loop_share_of_cut": 0.35,
+  "loop_onset_median": 4771.0,
+  "dup_frac_mean": 0.1173,
+  "tokens_mean": 7607.4,
+  "tokens_median": 8192.0,
+  "tokens_p90": 8192.0,
+  "acc": 0.1875,
+  "acc_terminated": 0.5,
+  "n_terminated": 12,
+  "answered_share": 0.4062
+}

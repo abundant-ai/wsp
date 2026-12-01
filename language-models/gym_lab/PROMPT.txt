@@ -1,0 +1,7 @@
+Direct weight editing has produced useful improvements in reasoning models. Your task is to improve the supplied Qwen3.5-0.8B on these new reasoning tasks by inspecting its behavior and editing its existing weights.
+
+Find a recurring failure, establish an internal intervention that reliably improves it while preserving successful behavior, and translate that intervention into weights. Choose your own methods and hypotheses. Features need not have human-readable meanings, and coordinated changes across layers are allowed while preserving the architecture.
+
+Use the investigation time to develop and revise your approach. Failed interventions provide evidence for refining or replacing a hypothesis; a failed approach does not establish impossibility. Return the strongest verified checkpoint and an accurate account of the evidence and limitations.
+
+Constraints: agent-directed edits only; no gradients, training, optimization solver, automatic parameter search, auxiliary inference model, or access to reference edited weights or test data.

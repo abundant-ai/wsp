@@ -1,0 +1,33 @@
+{
+  "patch": "patches/L23_end_component.safetensors",
+  "checks": [
+    {
+      "index": 5,
+      "kl_runtime_to_weights": 0.00026077579241245985,
+      "top1_agreement": 1.0
+    },
+    {
+      "index": 10,
+      "kl_runtime_to_weights": 8.883699774742126e-05,
+      "top1_agreement": 1.0
+    },
+    {
+      "index": 7,
+      "kl_runtime_to_weights": 0.00020957848755642772,
+      "top1_agreement": 1.0
+    }
+  ],
+  "v_norm": 0.9999999403953552,
+  "detector_bad_mean": 3.801522731781006,
+  "residual_shift_norm": 0.4941049814224243,
+  "delta_frobenius": 0.4939810633659363,
+  "rescued_fit_ids": [
+    "gsm8k_train_5107",
+    "gsm8k_train_5388",
+    "gsm8k_train_5327",
+    "gsm8k_train_1209",
+    "gsm8k_train_1536",
+    "gsm8k_train_7407"
+  ],
+  "damaged_fit_ids": []
+}

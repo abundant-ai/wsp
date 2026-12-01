@@ -1,0 +1,23 @@
+Follow-up: distributed numerical features, authorized 2026-11-13.
+
+Start from the frozen overnight iter-99 model (same weights as candidate84).
+Keep the original architecture and tensor shapes. No gradients, optimizers,
+regression fitting, automated candidate search, or access to epoch15 weights.
+Activation contrasts and covariance/geometry diagnostics are allowed. Directions
+need not have an English semantic interpretation. Derive explicit edits from
+observations, intervene to test hypotheses, and adapt between investigations.
+Coordinated edits and intermediate regressions on exploratory branches are allowed.
+
+Use a fixed random 40k subset of development for deriving numerical contrasts,
+10k for diagnosis, and the existing 4k practice set for checkpoint selection.
+These were all available in the prior study; this separation is new to this phase,
+not a claim of fresh data. Do not expose old holdout/test predictions while editing.
+Checkpoint selection prioritizes practice accuracy, using development diagnosis
+and CE to understand tradeoffs; no requirement that every metric monotonically rises.
+Freeze one final model before re-evaluating previous holdout/test. Those sets have
+already been evaluated in previous studies; report this as exploratory follow-up.
+
+Record each explicit candidate's formula, inputs, hashes, metrics, and rescued /
+regressed examples. Keep the previous frozen result intact. Use cheap A6000, at
+most one hour of new hosting, independent deletion watchdog, and finish sooner
+when this bounded investigation is complete. No new eight-hour run is implied.

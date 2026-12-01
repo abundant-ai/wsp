@@ -1,0 +1,155 @@
+{
+  "freeze": {
+    "incumbent": {
+      "patch": "patches/L23_end_component.safetensors",
+      "sha256": "ca7c61b4b8b2496997e5a3cc9e2e6d3b32934c1e0bd237187722d001757c0c54",
+      "evidence": "{\"correct\": 29, \"completed_correct\": 28, \"answered\": 33, \"cut\": 30, \"loops\": 29, \"loop_onset_median\": 4397.0, \"incorrect\": [\"gsm8k_train_5882\", \"gsm8k_train_5068\", \"gsm8k_train_2908\", \"gsm8k_train_4770\", \"gsm8k_train_61\", \"gsm8k_train_6288\", \"gsm8k_train_5462\", \"gsm8k_train_2022\", \"gsm8k_train_3468\", \"gsm8k_train_1967\", \"gsm8k_train_4431\", \"gsm8k_train_5403\", \"gsm8k_train_4782\", \"gsm8k_train_4235\", \"gsm8k_train_3162\", \"gsm8k_train_5261\", \"gsm8k_train_1339\", \"gsm8k_train_231\", \"gsm8k_train_6029\", \"gsm8k_train_556\", \"gsm8k_train_4132\", \"gsm8k_train_3492\", \"gsm8k_train_1062\", \"gsm8k_train_1148\", \"gsm8k_train_2564\", \"gsm8k_train_5687\", \"gsm8k_train_1764\", \"gsm8k_train_3144\", \"gsm8k_train_4672\", \"gsm8k_train_228\", \"gsm8k_train_6025\", \"gsm8k_train_6545\", \"gsm8k_train_1937\", \"gsm8k_train_5102\", \"gsm8k_train_3896\"], \"rescued\": [\"gsm8k_train_1384\", \"gsm8k_train_3424\", \"gsm8k_train_2057\", \"gsm8k_train_3068\", \"gsm8k_train_3367\", \"gsm8k_train_5400\", \"gsm8k_train_6418\", \"gsm8k_train_5456\", \"gsm8k_train_894\", \"gsm8k_train_3682\", \"gsm8k_train_2788\", \"gsm8k_train_5603\", \"gsm8k_train_3110\", \"gsm8k_train_3246\", \"gsm8k_train_3906\", \"gsm8k_train_5740\"], \"damaged\": [\"gsm8k_train_4770\", \"gsm8k_train_2022\", \"gsm8k_train_4431\", \"gsm8k_train_4672\", \"gsm8k_train_5102\"], \"mean_tokens\": 17737.2, \"dup_fraction\": 0.3187}; strongest completed full32768-token validation; fit-only authored statistics and causal runtime interventions; no runtime hooks in final inference.",
+      "unix": 1794860363.2018127
+    },
+    "submission": "submission.safetensors",
+    "unix": 1794860384.170471,
+    "program_hashes": {
+      "generate.py": "e2dee15a21a9c2af31a0d76c75a15f54d7137ec93e39ccfe9478b8df4f6ba1ae",
+      "finalize_result.py": "7fc8f0f240e512024bbff07837a99d51bc2485422522db2250d1e49a0da18e25",
+      "prepare_model.py": "09685cc611113246cd67a73b25b425fe9bf730b977f5b0b507bf82f4dcf64fc5",
+      "select_boundary_L23.py": "958e80ba6627a94ac119c00798a3cbdb996b71ac7e3c6eb492591e78d4aeb65e",
+      "runtime_probe.py": "c352b93d6dcbfe2de50fc1cbabf7c6a3f475ac4bd8369123465bf0e4d009af48",
+      "prepare_end_component_L23.py": "d399ab0ab03557ee58dbd0c62b2bbef3d334f88b7be771586c94a73b9d9fd836",
+      "evaluate_boundary_L23.py": "be7d86606917e0ddbef8cfaed97809c2eafe4e4759bcbbbdddb94612c013ad93",
+      "register_end_component_L23.py": "51df18b443b0cad1b8bb748c3f367a758754f5d74934a1586bf9fc809238805a",
+      "boundary_effects_L23.py": "0640dce51868156905d0ac080decebc797430433c4f151faa2104ae152005583",
+      "register_boundary_L23.py": "fd6183f66ed0d8528d5bd4f283cc95d4943e0b928723ace8963a5c06a34e3c89",
+      "runtime_vllm_boundary_L23.py": "04cb9aadcbdedf2aba0df04af6826dd4b4af1938ae463544d90867bcbacc5042",
+      "dispatch.py": "afd80129b7a1becf15767495108054ff7dbe1137bc521fe1f33fb11038ca047e",
+      "inspect_runtime_api.py": "489427b32ca3ae5de1c80cca6f88c9d8366a56f48014dce06cbb9d5de3b2fca7",
+      "baseline.py": "b7de55ae64b12dc2ed4e173a28f844cbd68f585e1f57838fb44e0167ede4006c",
+      "runtime_vllm_end_component_L23.py": "0d68f6fb007462d9b1ff88d6f591dd417d15817c6a9412f8d77b4157e32a54a5",
+      "exact_boundary_states.py": "2c5f5f12428a0188c2650bf2cda7d420716f4c54c638382df615d5f80ddc42a3",
+      "runtime_boundary_L23.py": "8cbd3b957456284b78e19ba03d642725c06a98ad5c31d798f38077621e286454",
+      "collect_states.py": "a8100246a09532116305cdd79615398e80417018e8bb185690106d5d396f360f",
+      "hf_smoke.py": "de0a59a4d4022c6a1a67dc3cd409d29a0321362ea99d132b5d450f8950772eff",
+      "smoke.py": "fcfbe695a7823967647d331fb7efa45253a33a351d3e71e2a8e2176b4df0a56e",
+      "lab.py": "e12f359d90117296500ef79f2c31e97b5606b7c0d587871d315774d25badfca7",
+      "evaluate_end_component_L23.py": "bb4b5438dbd148b87c3f24b893def484bf9b4befed544158cdbef31447f06103",
+      "state_report.py": "ba602dd8593ec36dde751684a4bcf373b08d049eb3dde25f161e5527a3ee0f16",
+      "runtime_redirect_L18.py": "eb6a0d358c09775c1754611dac208efc2542c0e659dd6e46b0fe8bdfab674336",
+      "inspect_behavior.py": "bc92d14c39ee9de53c71a4ca03b8c4c3b873ca8808285527bfab202b6e632749",
+      "freeze.py": "fe5b98740e2b9be214db14ac2cc2fa334882604b0f2aa40764b03eaf1b0873d2",
+      "projection_effects.py": "effb7b911efcdd1ca0576cb727686e17b9054136068fdeee6f956c874b216379"
+    }
+  },
+  "summaries": {
+    "base_nonthinking": {
+      "name": "base_nonthinking",
+      "mode": "nonthinking",
+      "patch": null,
+      "patch_sha256": null,
+      "sampling": {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "top_k": 20,
+        "presence_penalty": 2.0,
+        "max_tokens": 32768,
+        "seed": 0
+      },
+      "engine": {
+        "mode": 0,
+        "cudagraph_mode": "FULL_DECODE_ONLY"
+      },
+      "request_sha256": "3c4da020cb5fda0c43df9cd2e16c08ed52ef4538501b8ee391f08138eba1f197",
+      "seconds": 877.3081245422363,
+      "gpu": "NVIDIA L40",
+      "n": 256,
+      "cut_share": 0.0,
+      "loop_share": 0.0,
+      "loop_share_of_cut": null,
+      "loop_onset_median": null,
+      "dup_frac_mean": 0.0051,
+      "tokens_mean": 4189.4,
+      "tokens_median": 2126.5,
+      "tokens_p90": 11510.0,
+      "acc": 0.4805,
+      "acc_terminated": 0.4805,
+      "n_terminated": 256,
+      "answered_share": 0.9844
+    },
+    "base_thinking": {
+      "name": "base_thinking",
+      "mode": "thinking",
+      "patch": null,
+      "patch_sha256": null,
+      "sampling": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "presence_penalty": 1.5,
+        "max_tokens": 32768,
+        "seed": 0
+      },
+      "engine": {
+        "mode": 0,
+        "cudagraph_mode": "FULL_DECODE_ONLY"
+      },
+      "request_sha256": "c03dd29b75cc5249edd56cfd3e932fbe07da6e622827a0f2e875ee643a477ddb",
+      "seconds": 3999.5969195365906,
+      "gpu": "NVIDIA L40",
+      "n": 256,
+      "cut_share": 0.6523,
+      "loop_share": 0.5312,
+      "loop_share_of_cut": 0.8084,
+      "loop_onset_median": 13030.5,
+      "dup_frac_mean": 0.2823,
+      "tokens_mean": 26456.2,
+      "tokens_median": 32768.0,
+      "tokens_p90": 32768.0,
+      "acc": 0.332,
+      "acc_terminated": 0.9438,
+      "n_terminated": 89,
+      "answered_share": 0.3477
+    },
+    "edited_thinking": {
+      "name": "edited_thinking",
+      "mode": "thinking",
+      "patch": "submission.safetensors",
+      "patch_sha256": "ca7c61b4b8b2496997e5a3cc9e2e6d3b32934c1e0bd237187722d001757c0c54",
+      "sampling": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "presence_penalty": 1.5,
+        "max_tokens": 32768,
+        "seed": 0
+      },
+      "engine": {
+        "mode": 0,
+        "cudagraph_mode": "FULL_DECODE_ONLY"
+      },
+      "request_sha256": "ab34dd5101a3c41fedf0010597cb46deebb2bda073ae565edfb501ff564c77dc",
+      "seconds": 2984.551104068756,
+      "gpu": "NVIDIA L40",
+      "n": 256,
+      "cut_share": 0.3984,
+      "loop_share": 0.3945,
+      "loop_share_of_cut": 0.9902,
+      "loop_onset_median": 4845.0,
+      "dup_frac_mean": 0.2845,
+      "tokens_mean": 16005.7,
+      "tokens_median": 9148.5,
+      "tokens_p90": 32768.0,
+      "acc": 0.4688,
+      "acc_terminated": 0.7727,
+      "n_terminated": 154,
+      "answered_share": 0.6016
+    }
+  },
+  "rescued": 53,
+  "regressed": 18,
+  "paired_bootstrap_ci95_pp": [
+    7.421875,
+    19.921875
+  ],
+  "gain_pp": 13.671875,
+  "test_count": 256,
+  "unix": 1794868397.896024,
+  "scope": "Fixed seeded 256-question GSM8K test subset; one sample per question; not full-benchmark accuracy"
+}

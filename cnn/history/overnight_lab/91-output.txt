@@ -1,0 +1,10 @@
+{"iteration": 91, "base": "iter-90.pt", "used": 0}
+{"probe": "i91-axis-marginal-controls", "accuracy": 12.5, "ce": 3.90783, "used": 1, "class_accuracy": [12.5, null, null, null, null, null, null, null, null, null], "confirm_accuracy": null}
+AXIS_PROFILE_PROOF {"scope": "Exactsame83 synthetic inputs. Cached oldC1 weights validatedagainstcurrent. Onlynew candidateforward; syntheticclassifieraccuracy ignored. First6 horizontal/vertical profiles mustmatch; checkerboard/diagonal maychange.", "channels": {"0": {"axis_profile_max_error": 1.1920928955078125e-07, "checkerboard_feature_max_change": 0.12172269821166992, "diagonal_feature_max_change": 0.058307766914367676}, "7": {"axis_profile_max_error": 1.1920928955078125e-07, "checkerboard_feature_max_change": 0.009746432304382324, "diagonal_feature_max_change": 0.11845076084136963}}}
+{"probe": "i91-raw-axis-marginal-development", "accuracy": 83.882, "ce": 0.45763, "used": 99, "class_accuracy": [80.7, 96.2, 73.9, 87.0, 74.6, 93.1, 51.9, 91.5, 95.2, 94.9], "confirm_accuracy": null}
+{"probe": "i91-centered-axis-marginal-practice", "accuracy": 84.375, "ce": 0.4457, "used": 107, "class_accuracy": [79.0, 96.2, 71.5, 86.8, 76.0, 94.8, 54.8, 92.2, 97.2, 95.2], "confirm_accuracy": 84.3}
+PRACTICE_PAIRED {'rescued': 4, 'regressed': 8, 'gain': -0.10000000149011612}
+{"probe": "i91-centered-axis-marginal-development", "accuracy": 83.894, "ce": 0.45767, "used": 205, "class_accuracy": [80.7, 96.2, 74.0, 87.0, 74.6, 93.1, 51.8, 91.5, 95.2, 94.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 45, 'regressed': 45, 'gain': 0.0}
+DEVELOPMENT_MEAN_LOGIT_MAX_ERROR 4.76837158203125e-07
+{"saved": "iter-91.pt", "selected": "iter-90.pt", "batches": 205, "interpretation": "Both-axis-marginal-preserving projection oflinekernels0/7, removingonlymixedinteraction. Sixsyntheticaxisprofiles preserved andpocketB4bitexact. Onlydevelopmentmean-restored candidateeligible. Confirmation84.5000->84.3000;development83.8940->83.8940. No strength/channel-subset sweep."}

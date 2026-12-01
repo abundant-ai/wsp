@@ -1,0 +1,7 @@
+{"iteration": 19, "base": "iter-18.pt", "used": 0}
+{"probe": "i19-dc-neutral-edge-practice", "accuracy": 84.275, "ce": 0.44827, "used": 8, "class_accuracy": [79.0, 96.2, 73.5, 86.2, 75.2, 93.5, 53.0, 92.8, 97.2, 96.0], "confirm_accuracy": 84.1}
+PRACTICE_PAIRED {'rescued': 13, 'regressed': 20, 'gain': -0.17500001192092896}
+POOLING_RESIDUAL {"dc_ratio": -0.10921660810709, "mean": 0.019284628331661224, "rms": 0.04091143608093262, "class_means": [0.018681379035115242, 0.020076865330338478, 0.023052021861076355, 0.01800246350467205, 0.023020820692181587, 0.01564708724617958, 0.019298994913697243, 0.014551851898431778, 0.01839400641620159, 0.022120796144008636]}
+{"probe": "i19-dc-neutral-edge-development", "accuracy": 83.76, "ce": 0.45954, "used": 106, "class_accuracy": [81.0, 96.2, 75.6, 86.7, 73.7, 92.0, 50.4, 90.9, 95.5, 95.5], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 150, 'regressed': 196, 'gain': -0.09200000017881393}
+{"saved": "iter-19.pt", "selected": "iter-18.pt", "batches": 106, "interpretation": "Analytic edge/brightness change of basis across first pooling, with downstream compensation. Confirmation 84.3333 -> 84.1000; development 83.8520 -> 83.7600. This tests a pooling computation, not a new fitted feature."}

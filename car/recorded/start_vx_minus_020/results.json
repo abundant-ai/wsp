@@ -1,0 +1,129 @@
+{
+  "jax": "0.4.38",
+  "devices": [
+    "cuda:0"
+  ],
+  "episodes": 256,
+  "batch": 128,
+  "seed": 20261114,
+  "dx": 0.0,
+  "vx": -0.2,
+  "mode": "sample",
+  "source_sha256": "3b4826bbd2428aa6d2313181e8b54f3669804829a0a8ee9fd825ed81be9b5f9f",
+  "kinetix_commit": "80ee9c292837c825cafaf9889323fdcc212efd1b",
+  "level_sha256": "6616869302884dcfa74ec2e8da37b523c13fdc51f4b829eb3ecd7ba5e0ada6b1",
+  "params": {
+    "dt": 0.016666666666666666,
+    "slop": 0.01,
+    "baumgarte_coefficient_joints_v": 2.0,
+    "baumgarte_coefficient_joints_p": 0.7,
+    "baumgarte_coefficient_fjoint_av": 2.0,
+    "baumgarte_coefficient_rjoint_limit_av": 5.0,
+    "baumgarte_coefficient_collision": 0.2,
+    "joint_stiffness": 0.6,
+    "clip_position": 15,
+    "clip_velocity": 100,
+    "clip_angular_velocity": 50,
+    "base_motor_speed": 6.0,
+    "base_motor_power": 900.0,
+    "base_thruster_power": 10.0,
+    "motor_decay_coefficient": 0.1,
+    "motor_joint_limit": 0.1,
+    "base_friction": 0.4,
+    "max_timesteps": 256,
+    "pixels_per_unit": 100,
+    "dense_reward_scale": 0.2,
+    "num_shape_roles": 4
+  },
+  "static": {
+    "num_polygons": 12,
+    "num_circles": 4,
+    "num_joints": 6,
+    "num_thrusters": 2,
+    "max_polygon_vertices": 4,
+    "num_solver_iterations": 10,
+    "solver_batch_size": 16,
+    "do_warm_starting": true,
+    "num_static_fixated_polys": 4,
+    "screen_dim": [
+      500,
+      500
+    ],
+    "downscale": 4,
+    "frame_skip": 2,
+    "max_shape_size": 2,
+    "num_motor_bindings": 4,
+    "num_thruster_bindings": 2
+  },
+  "models": {
+    "base": {
+      "episodes": 256,
+      "success": 0,
+      "red": 248,
+      "timeout": 8,
+      "invalid": 0,
+      "success_rate": 0.0,
+      "mean_return": -0.7980229258537292,
+      "mean_length": 49.71484375,
+      "wall_seconds": 11.844012607000082,
+      "checkpoint_sha256": "58451c21b4f322aad309f7b96d31726f6dd3f34910ae260d705f0fbe6aa069d0",
+      "initial_action0_probabilities": [
+        0.9965435862541199,
+        0.003450153861194849,
+        6.300943823589478e-06
+      ]
+    },
+    "published_repair": {
+      "episodes": 256,
+      "success": 1,
+      "red": 255,
+      "timeout": 0,
+      "invalid": 0,
+      "success_rate": 0.00390625,
+      "mean_return": -0.8108927011489868,
+      "mean_length": 28.26953125,
+      "wall_seconds": 5.408148459000017,
+      "checkpoint_sha256": "610d62dbacdb16389f698cdf7d3bf39b185e410b8c6e03a1ac4833768066060a",
+      "initial_action0_probabilities": [
+        0.9961063265800476,
+        0.003887702012434602,
+        5.89274350204505e-06
+      ]
+    },
+    "neutral": {
+      "episodes": 256,
+      "success": 0,
+      "red": 256,
+      "timeout": 0,
+      "invalid": 0,
+      "success_rate": 0.0,
+      "mean_return": -0.7700989842414856,
+      "mean_length": 30.0,
+      "wall_seconds": 5.429172637000079,
+      "checkpoint_sha256": "e2f279b78e97f6cbe96c614c041bfde9a712d6ca0ab89801f3bd4bb3b5d703e9",
+      "initial_action0_probabilities": [
+        1.3463152474639268e-14,
+        1.0,
+        4.266518388584828e-11
+      ]
+    },
+    "published_prompt": {
+      "episodes": 256,
+      "success": 0,
+      "red": 256,
+      "timeout": 0,
+      "invalid": 0,
+      "success_rate": 0.0,
+      "mean_return": -0.770414412021637,
+      "mean_length": 31.0,
+      "wall_seconds": 5.451208344999941,
+      "checkpoint_sha256": "250df7ec77a0b9132345311873a1bbe22d15c2e2f13ed116dc0e9b87b48ad785",
+      "initial_action0_probabilities": [
+        0.9995859265327454,
+        0.00041406633681617677,
+        5.133627406500715e-15
+      ]
+    }
+  },
+  "limitation": "Original evaluator source/random streams not released; rebuilt from pinned simulator and documented protocol, with fresh random seeds."
+}

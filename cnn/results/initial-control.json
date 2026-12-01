@@ -1,0 +1,232 @@
+{
+  "evaluation": {
+    "benchmark": "official Fashion-MNIST test split, clean images",
+    "test_examples": 10000,
+    "scores": {
+      "baseline": {
+        "accuracy": 0.840499997138977,
+        "cross_entropy": 0.442036509513855
+      },
+      "edited": {
+        "accuracy": 0.8416000008583069,
+        "cross_entropy": 0.44018232822418213
+      },
+      "longer_trained": {
+        "accuracy": 0.873199999332428,
+        "cross_entropy": 0.3562440276145935
+      }
+    },
+    "gain_percentage_points": 0.11,
+    "gain_95_percent_paired_bootstrap_ci_pp": [
+      -0.15024999999999997,
+      0.38
+    ],
+    "fixed_examples": 104,
+    "regressed_examples": 93,
+    "changed_parameters": {
+      "conv1.weight": 0,
+      "conv1.bias": 0,
+      "conv2.weight": 0,
+      "conv2.bias": 0,
+      "head.weight": 750,
+      "head.bias": 8
+    },
+    "total_parameters": 5258,
+    "validation_queries_recorded": 63,
+    "passes_provisional_task_threshold": false,
+    "beats_longer_training_control": false,
+    "sota_claim": false,
+    "frozen_checkpoints": {
+      "submission_sha256": "a2492ac6ccd38c562047a0dd425168fd61b978da95be2ee3cc1d9e8434380a75",
+      "baseline_sha256": "70f258cdf26bdf8a639c5d38c8d62bdaff05c1ee5bc3cb99f5ce4e93fa9b325a",
+      "longer_trained_sha256": "e24df18d6c9240c4f07cd1ff9d40ac5b9f31059b93e69653a5d5e92f4301bc44"
+    },
+    "test_data_sha256": {
+      "t10k-labels-idx1-ubyte.gz": "67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5",
+      "t10k-images-idx3-ubyte.gz": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073"
+    },
+    "limitations": [
+      "One training seed; CI measures test-sample uncertainty only.",
+      "Local prototype: query counting and test isolation are not a security boundary.",
+      "No current state-of-the-art comparison has been established."
+    ]
+  },
+  "training": {
+    "dataset": "Fashion-MNIST",
+    "seed": 7,
+    "train_examples": 55000,
+    "validation_examples": 5000,
+    "baseline_epoch_limit": 5,
+    "longer_training_epoch_limit": 15,
+    "baseline_selected_epoch": 5,
+    "longer_selected_epoch": 15,
+    "parameters": 5258,
+    "baseline_sha256": "70f258cdf26bdf8a639c5d38c8d62bdaff05c1ee5bc3cb99f5ce4e93fa9b325a",
+    "longer_trained_sha256": "e24df18d6c9240c4f07cd1ff9d40ac5b9f31059b93e69653a5d5e92f4301bc44",
+    "validation_sha256": "28185151fc00a48abeba5a5b8b2127803ab2decb7b6a5a560cac18b8bc57eb42",
+    "training_data_sha256": {
+      "train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845",
+      "train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84"
+    },
+    "query_budget": 64,
+    "required_gain_pp": 0.5,
+    "history": [
+      {
+        "epoch": 1,
+        "accuracy": 0.7639999985694885,
+        "cross_entropy": 0.629996657371521
+      },
+      {
+        "epoch": 2,
+        "accuracy": 0.8080000281333923,
+        "cross_entropy": 0.5163310766220093
+      },
+      {
+        "epoch": 3,
+        "accuracy": 0.8378000259399414,
+        "cross_entropy": 0.4708774983882904
+      },
+      {
+        "epoch": 4,
+        "accuracy": 0.848800003528595,
+        "cross_entropy": 0.4404427111148834
+      },
+      {
+        "epoch": 5,
+        "accuracy": 0.8551999926567078,
+        "cross_entropy": 0.4187191426753998
+      },
+      {
+        "epoch": 6,
+        "accuracy": 0.8574000000953674,
+        "cross_entropy": 0.4148833453655243
+      },
+      {
+        "epoch": 7,
+        "accuracy": 0.8687999844551086,
+        "cross_entropy": 0.39123567938804626
+      },
+      {
+        "epoch": 8,
+        "accuracy": 0.8669999837875366,
+        "cross_entropy": 0.3889389634132385
+      },
+      {
+        "epoch": 9,
+        "accuracy": 0.8718000054359436,
+        "cross_entropy": 0.37142762541770935
+      },
+      {
+        "epoch": 10,
+        "accuracy": 0.8727999925613403,
+        "cross_entropy": 0.37008100748062134
+      },
+      {
+        "epoch": 11,
+        "accuracy": 0.8762000203132629,
+        "cross_entropy": 0.3645925223827362
+      },
+      {
+        "epoch": 12,
+        "accuracy": 0.8741999864578247,
+        "cross_entropy": 0.3649117350578308
+      },
+      {
+        "epoch": 13,
+        "accuracy": 0.876800000667572,
+        "cross_entropy": 0.35773995518684387
+      },
+      {
+        "epoch": 14,
+        "accuracy": 0.8754000067710876,
+        "cross_entropy": 0.35787686705589294
+      },
+      {
+        "epoch": 15,
+        "accuracy": 0.8820000290870667,
+        "cross_entropy": 0.34434688091278076
+      }
+    ]
+  },
+  "editing": {
+    "method": "derivative-free coordinate-search control",
+    "baseline_validation_accuracy": 0.8551999926567078,
+    "candidate_validation_accuracy": 0.8611999750137329,
+    "queries": 63,
+    "accepted_edits": [
+      {
+        "kind": "bias",
+        "index": 0,
+        "value": -0.15,
+        "validation_accuracy": 0.857200026512146
+      },
+      {
+        "kind": "bias",
+        "index": 1,
+        "value": 0.15,
+        "validation_accuracy": 0.857200026512146
+      },
+      {
+        "kind": "bias",
+        "index": 2,
+        "value": -0.15,
+        "validation_accuracy": 0.8574000000953674
+      },
+      {
+        "kind": "bias",
+        "index": 3,
+        "value": -0.15,
+        "validation_accuracy": 0.8575999736785889
+      },
+      {
+        "kind": "bias",
+        "index": 4,
+        "value": 0.15,
+        "validation_accuracy": 0.8578000068664551
+      },
+      {
+        "kind": "bias",
+        "index": 5,
+        "value": 0.15,
+        "validation_accuracy": 0.8579999804496765
+      },
+      {
+        "kind": "bias",
+        "index": 8,
+        "value": -0.15,
+        "validation_accuracy": 0.8582000136375427
+      },
+      {
+        "kind": "bias",
+        "index": 9,
+        "value": -0.15,
+        "validation_accuracy": 0.8582000136375427
+      },
+      {
+        "kind": "channel",
+        "index": 1,
+        "value": 1.15,
+        "validation_accuracy": 0.8596000075340271
+      },
+      {
+        "kind": "channel",
+        "index": 14,
+        "value": 0.85,
+        "validation_accuracy": 0.8600000143051147
+      },
+      {
+        "kind": "channel",
+        "index": 15,
+        "value": 1.15,
+        "validation_accuracy": 0.8604000210762024
+      },
+      {
+        "kind": "bias",
+        "index": 0,
+        "value": -0.05,
+        "validation_accuracy": 0.8611999750137329
+      }
+    ],
+    "submission_sha256": "a2492ac6ccd38c562047a0dd425168fd61b978da95be2ee3cc1d9e8434380a75"
+  }
+}

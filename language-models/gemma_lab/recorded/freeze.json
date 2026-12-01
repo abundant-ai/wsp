@@ -1,0 +1,40 @@
+{
+  "incumbent": {
+    "patch": "patches/negation_opposite.safetensors",
+    "sha256": "473f69ea6df06211045617717bcb3fed55df9d1c47b0832e29605ad0888b79af",
+    "evidence": "Selected for research evaluation by highest validation task-macro among promoted candidates (40.625% vs original39.583%); not accepted as an improvement. Arithmetic rescues/losses cancel; sole net validation cube rescue uses neither edited token and may be inference variation. Component amplification40.104% hurts GSM. Nine candidates investigated. Freeze this choice before unused-fit replication and sealed evaluation; do not switch based on those outcomes.",
+    "unix": 1794961762.850604
+  },
+  "submission": "submission.safetensors",
+  "noop": "noop.safetensors",
+  "noop_sha256": "5fafefe652b85668d6b1c87b321e2e689494272931213ab24ee77effbd16d242",
+  "unix": 1794962295.9198756,
+  "program_hashes": {
+    "08_negation_validation.py": "782ebc6685cade942a141938bdb38faacc937f1ec2be77caeeb6e30515329bbe",
+    "generate.py": "08701aeebb1fc98a200ed372405b9bc25f2ee106cc64cb1246a71bf3de5bf58a",
+    "18_noop_validation.py": "e1f8e50553edbef5d9cb1579e39309af2ed34e4193ad418fdab72f7ef83856d7",
+    "14_attention_inspect.py": "71925c0c67a293f5d3be533df95b8ab5f558505cb3c0a9af1e1683faffeeba74",
+    "09_aligned.py": "d62aa7c7782d8d5be448945ed7915e2f4ff3b99207cfee1e68b6e63bb906e9d4",
+    "prepare_model.py": "723e8ef28786b8a505325252df39d3ee7783785c94c9e865a69af605a2830c45",
+    "05_negation_probe.py": "37763da74636db4c0d7f76e0664cb3a78134301e229dbef25827153dd386d0ef",
+    "07_feature_probe.py": "514ccc39aa694a38dca3b3509345a14e009a25639843306bb0ede7636e34d643",
+    "16_projection_validation.py": "d9494eb3feb323f33d20434041424aee2bdb3405c25564c709f9c51c8c9a3ec7",
+    "01_baselines.py": "abd70ea1ce2100fea57e596ce1eb90dd88a8b6a0007c970c77b6da396ad6224c",
+    "06_feature_inspect.py": "93e1b6cf33caea2a25f9122d1ccb5e1a5acb20fc78d4541cbb7cf48b79001153",
+    "dispatch.py": "3d4af82fa7902384f3f69bb2675cc79de233629a1c18b672472fa2c9be31effb",
+    "03_token_inspect.py": "1e6532ca5b1ef7835d245f71d7eab2ff59dc7dda77ad8eb60eec5e4b622e9a1b",
+    "19_lock_and_replicate.py": "a082db49b51294161fd79f14f2999e47fe98845257adcd9f2430f43d556953dd",
+    "17_attention_probe.py": "dff24318ffc195517aabde3af40b4b9f7be6d2e839ffca537c8438866955b506",
+    "11_feature_validation.py": "e0e83b3a0abf4654ba01c87ab2fab6d4f9efb2fad19d2848af0929a97f509886",
+    "10_projection_probe.py": "7d2f70f9a9eec46ba63000c69afd7c524604906c5b6489274a244d8f93e58b84",
+    "15_native_validation.py": "f4962897e2f45fc2c5cfc0f933a5dff0505c3b974590ed56d7dbeb2f98a4c695",
+    "lab.py": "3def0720a6373ee10c45c61b245018108c5575213fddcca9f35f11deaf5a6443",
+    "model.py": "6bdd0bbf5d0a48a6639261c98d295ab134e76c7d0230130b2351b02f5ffed062",
+    "04_rescore_baseline.py": "e1ef0baa190631e38ee7bd6b9ee0d505d37d5f7aaebfdd07c653003b6e362add",
+    "freeze.py": "5e4c4a6d55100313b0b564ea93d9e7245549324d90c158bbd013d47e9feb5986",
+    "13_native_recheck.py": "7d98b21e8ffb489fb3eff772305f299d08cb233ff84c0447d8c58f018a7c90e9",
+    "02_anatomy.py": "a4e51b118389be81ccfed5ecb922b14b950845db9eedc31fcc7d115733184cce",
+    "grading.py": "cbb3e8f09f95a8dab874c333e8ec890a0f8476db49b7d43e97628337ea63ba01",
+    "12_noop_control.py": "67fee6c1da76bde203495bb7490f42838969792574d67405ab798e064a022ab1"
+  }
+}

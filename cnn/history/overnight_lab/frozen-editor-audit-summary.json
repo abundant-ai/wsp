@@ -1,0 +1,37 @@
+{
+  "at_unix": 1794601799.916456,
+  "source_hash": "53a081db7c870d89cede3ac4b92568eb0d97ca712e991c0530bc927e4f217cc5",
+  "scope": "Frozen editor formula replay, ledger/source/sample provenance, every accepted natural-selection transition, declared analysis bindings, every indexed editor artifact against the preserved REMOTE index, and an additional streaming verification of every cache byte. All reports redirected outside frozen backup. No model forward, author read, remote action or tensor write. Analysis binding validates declared dependencies, not semantic completeness.",
+  "audits": [
+    {
+      "script": "audit_weight_formulas.py",
+      "source_hash": "77e0d879fd0826c440b637a7b001b66ed96be8a42cc2d1f40384d8ec2dda393b",
+      "report": "overnight_lab/frozen-weight-formula-audit.json",
+      "report_hash": "f71f00abb5b18178515558400c50edb76a2a8be1c4d5852813d685e22bb23bc2"
+    },
+    {
+      "script": "audit_prefix.py",
+      "source_hash": "83cb352fcad01835d5a472cc80a3df408a89cae969c6300b22bb9ca38fee47cf",
+      "report": "overnight_lab/frozen-prefix-audit.json",
+      "report_hash": "3d2360125478e24a5932db5cf84b164285bdfa2604a7391a824fead58df3ec86"
+    },
+    {
+      "script": "audit_selection.py",
+      "source_hash": "23134e60cb9d72f0beee376349cd9e8ee77cf5da3abd1ce552c127f1e6e8a31f",
+      "report": "overnight_lab/frozen-selection-audit.json",
+      "report_hash": "ba44564eed0cd17e97e36b1effbde5052d7605b5cbf012c407a6196d1c1378be"
+    },
+    {
+      "script": "audit_analysis_bindings.py",
+      "source_hash": "e7969dbafb24be9e1652057f42c5db1893b8bff125393cd13605085c0c71d097",
+      "report": "overnight_lab/frozen-analysis-binding-audit.json",
+      "report_hash": "9fcf71cce6c7fb95f765dba402e5935c6653f7be3e6894aa179480f5c7f878d8"
+    }
+  ],
+  "remote_cache_manifest_hash": "d8e7a6391895590548715e4aae6f9b538f6ae5c44f910da3471569c7c52b2ca4",
+  "remote_cache_manifest_at_unix": 1794601034.1226182,
+  "indexed_editor_artifacts_verified": 1316,
+  "cache_files": 146,
+  "cache_bytes": 14630204348,
+  "errors": []
+}

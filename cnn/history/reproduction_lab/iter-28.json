@@ -1,0 +1,10 @@
+{
+  "iteration": 28,
+  "selected": "iter-27.pt",
+  "hash": "7da28b50660d5be1c6099d3898e2232e2ac2aed2d8d3d551c847605fefccefcc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round28.py",
+  "source_hash": "54423df27974c23fa93911cd036f5c48090aa262b8c1476fa4fa1bb60dcc9956",
+  "interpretation": "The valley-channel maps place top side boundaries lower than the broad upper sides of coats and pullovers. Add a zero-sum upper-versus-lower outer-column shape contrast favoring short-sleeve tops over long-sleeve garments. Its zero sum avoids a global feature-level bias. Development paired result {\"rescued\": 95, \"regressed\": 118, \"gain\": -0.04600000008940697}. Practice paired result {\"rescued\": 9, \"regressed\": 9, \"gain\": 0.0}. Rejected.",
+  "ledger_hash": "023613c3f006ffcc45e07332adfe9b5c4e5d1edb4f1f5ae328d511d2ddd01865"
+}

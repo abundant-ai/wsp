@@ -1,0 +1,40 @@
+Matched-case conditional repair follow-up, authorized 2026-11-14.
+
+Start from the completed overnight checkpoint (the preceding numerical-feature
+follow-up failed to improve evaluation). Preserve all prior runs. Use only the
+existing development/practice images during editing; epoch15 weights are forbidden.
+No gradients, optimizers, regression fitting, or automatic fitness-driven search.
+Diagnostic means, covariances, decompositions, explicit formulas and causal probes
+are allowed. No semantic feature labels are required.
+
+First measure paired predictions for the SAME image under small translations and
+contrast changes. Oracle donor-activation swaps may localize failures, but must be
+marked diagnostic: they are not deployable repairs and cannot count as gains.
+Prototype repairs must use only the current input/activations, never correctness,
+true labels, transformation identity or a successful donor at inference. Test both
+rescues and collateral damage. Unchanged clean-image accuracy is the primary target;
+performance on transformed images is a separate robustness result.
+
+A prototype may temporarily use a different computation to test a causal hypothesis.
+Such a prototype is not a valid weight-space submission. Report its inference cost
+and representability. Only a fixed-architecture, single-pass checkpoint counts as
+a weight-edit result. Try to compile a useful prototype into explicit coordinated
+weight changes. Do not call an approximation an exact compilation.
+
+Use the pre-existing fixed 40k derive / 10k diagnostic division. Start diagnosis on
+a fixed 4096-image derive subset; expand mechanism tests to the diagnostic subset
+before practice selection. Keep a reusable baseline and permit exploratory branches
+to regress. Do not impose a candidate-count or forward-pass cap. Stop uninformative
+branches; a one-hour A6000 hosting limit is a cost bound, not a research target.
+
+Freeze one checkpoint before final evaluation. Prior evaluation datasets have been
+used before; label this exploratory follow-up. No post-evaluation reselection.
+If no weight candidate beats the editing baseline, retain it, report the null result,
+and do not spend evaluation data to choose among failed candidates. Log sources,
+data/checkpoint hashes, prototype results, actual weight edits, verification and costs.
+Install an independent cleanup watchdog; delete the allocated GPU before completion.
+
+The successful08/11 conditional-memory prototype is a separate inference artifact,
+not a fixed-architecture weight submission. Freeze its bank, runtime source and rule
+before evaluating it alongside the unchanged CNN. Report its additional labeled
+reference memory and distance-computation cost. No final-data tuning of this rule.

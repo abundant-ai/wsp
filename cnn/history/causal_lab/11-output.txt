@@ -1,0 +1,2 @@
+diagnose {"n": 10000, "baseline_accuracy": 83.78, "prototype_accuracy": 85.6, "gain_pp": 1.82, "rescues": 280, "regressions": 98, "gate_n": 1399, "uncertain_n": 2537, "queries_with_exact_duplicates_excluded": 0, "prediction_disagreements_vs_exploratory_prototype": 0}
+practice {"n": 4000, "baseline_accuracy": 84.475, "prototype_accuracy": 86.15, "gain_pp": 1.675, "rescues": 99, "regressions": 32, "gate_n": 529, "uncertain_n": 1014, "queries_with_exact_duplicates_excluded": 0}

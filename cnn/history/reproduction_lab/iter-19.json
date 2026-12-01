@@ -1,0 +1,10 @@
+{
+  "iteration": 19,
+  "selected": "iter-18.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 220,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round19.py",
+  "source_hash": "e6686cc0738678543c7b9c50acc058251b1c577e043d3a5d79a9f4f23287bbed",
+  "interpretation": "Opposing edge channels 1 and 6 have nonzero negative DC responses, which make edges depend on garment brightness. Subtract their DC component using intensity channel 3 as an existing basis and analytically absorb that basis change into conv2. The linear network would be unchanged; this tests a more brightness-neutral nonlinear edge code. Development paired result {\"rescued\": 166, \"regressed\": 246, \"gain\": -0.1599999964237213}. Practice paired result {\"rescued\": 17, \"regressed\": 19, \"gain\": -0.05000000074505806}. Rejected.",
+  "ledger_hash": "86903d6cd7112d01a6521bf6efd76f449664158a41422daa7e5decfabbedb987"
+}

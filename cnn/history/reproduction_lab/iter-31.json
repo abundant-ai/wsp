@@ -1,0 +1,10 @@
+{
+  "iteration": 31,
+  "selected": "i31-footwear_ankle_height.pt",
+  "hash": "dfb3ca720eec70b0d3646ed0269889c370942f7622bb0a79f83d06b3d92d3fa5",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round31.py",
+  "source_hash": "efe86b815e34daf80dec098edfdda5da8164d27a500e9623ae812cb77ed8623f",
+  "interpretation": "Boots have a taller ankle region at the right of these consistently oriented footwear images. Add a small zero-sum upper-right versus lower-right contrast through the existing intensity channels, favoring boot versus sneaker. This is shape-dependent and may recover boots lost to the accepted global footwear threshold correction. Development paired result {\"rescued\": 75, \"regressed\": 52, \"gain\": 0.04600000008940697}. Practice paired result {\"rescued\": 1, \"regressed\": 5, \"gain\": -0.10000000149011612}. Accepted.",
+  "ledger_hash": "69686940c6c5df65c75b4afb5a6981b46a046d21089daf098a4532bffb1c208f"
+}

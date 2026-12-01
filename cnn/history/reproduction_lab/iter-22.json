@@ -1,0 +1,10 @@
+{
+  "iteration": 22,
+  "selected": "iter-21.pt",
+  "hash": "cb0fb6c288f7de08f787696677ab82b5160c0a6b87693125784e21820eeaeddc",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round22.py",
+  "source_hash": "649f5cd8e04dbb32affddba027c4dc26de4563a2a832872cea41507f28c52b88",
+  "interpretation": "The previous increase in input gain harmed shirts and tops, while direct threshold shifts altered too many activation regimes. Test lower input gain (0.8) with reciprocal head gain, which strengthens the existing signed convolution-bias structure relative to image contrast while preserving homogeneous output scale. This is a single authored revision, not a numerical gradient estimate. Development paired result {\"rescued\": 467, \"regressed\": 525, \"gain\": -0.11599999666213989}. Practice paired result {\"rescued\": 34, \"regressed\": 55, \"gain\": -0.5249999761581421}. Rejected.",
+  "ledger_hash": "2e92532dbc5d9b4d5cf2a9e2687cdc3c782bfe1f2fa0e2101ea2fb772227b504"
+}

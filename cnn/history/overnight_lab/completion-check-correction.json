@@ -1,0 +1,6 @@
+{
+  "at_unix": 1794602051.4864154,
+  "failed_check": "Initial completion review used exact prose substring matching including the word previously and unnormalized Markdown wrapping.",
+  "finding": "Reports already disclose that official test was used in earlier studies; earlier studies is the actual wording. No result or method discrepancy.",
+  "correction": "Normalize whitespace and check the actual earlier-studies wording, alongside direct human review of the complete report. No frozen data or report values changed."
+}

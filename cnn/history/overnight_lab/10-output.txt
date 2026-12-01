@@ -1,0 +1,8 @@
+{"iteration": 10, "base": "iter-09.pt", "used": 0}
+{"probe": "i10-fine-gap-practice", "accuracy": 84.05, "ce": 0.44968, "used": 8, "class_accuracy": [76.5, 97.0, 66.8, 88.2, 76.0, 91.8, 57.2, 92.8, 97.2, 97.0], "confirm_accuracy": 83.767}
+PRACTICE_PAIRED {'rescued': 13, 'regressed': 17, 'gain': -0.10000000149011612}
+FEATURE_ONLY_PAIRED {'rescued': 4, 'regressed': 5, 'gain': -0.02500000037252903}
+{"probe": "i10-fine-gap-development", "accuracy": 83.472, "ce": 0.46262, "used": 106, "class_accuracy": [79.2, 96.7, 68.1, 88.9, 74.6, 90.9, 54.3, 90.7, 95.4, 95.9], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 185, 'regressed': 194, 'gain': -0.018000001087784767}
+DEVELOPMENT_FEATURE_ONLY_PAIRED {'rescued': 40, 'regressed': 49, 'gain': -0.018000001087784767}
+{"saved": "iter-10.pt", "selected": "iter-09.pt", "batches": 106, "interpretation": "First fine-detail behavioral candidate: early-channel consolidation plus hand-coded valley detector and trouser readout. Confirmation 83.9667 -> 83.7667; compare separately against consolidation-only to identify feature effect. Select only on improved confirmation."}

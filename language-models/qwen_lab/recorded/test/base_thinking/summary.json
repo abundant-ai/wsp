@@ -1,0 +1,34 @@
+{
+  "name": "base_thinking",
+  "mode": "thinking",
+  "patch": null,
+  "patch_sha256": null,
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "max_tokens": 32768,
+    "seed": 0
+  },
+  "engine": {
+    "mode": 0,
+    "cudagraph_mode": "FULL_DECODE_ONLY"
+  },
+  "request_sha256": "c03dd29b75cc5249edd56cfd3e932fbe07da6e622827a0f2e875ee643a477ddb",
+  "seconds": 3999.5969195365906,
+  "gpu": "NVIDIA L40",
+  "n": 256,
+  "cut_share": 0.6523,
+  "loop_share": 0.5312,
+  "loop_share_of_cut": 0.8084,
+  "loop_onset_median": 13030.5,
+  "dup_frac_mean": 0.2823,
+  "tokens_mean": 26456.2,
+  "tokens_median": 32768.0,
+  "tokens_p90": 32768.0,
+  "acc": 0.332,
+  "acc_terminated": 0.9438,
+  "n_terminated": 89,
+  "answered_share": 0.3477
+}

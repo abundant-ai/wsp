@@ -1,0 +1,10 @@
+{
+  "iteration": 33,
+  "selected": "i33-apparel_readout_spectral_balance.pt",
+  "hash": "9677ce485a0aa7c5c1582516e7b49f142baffa0dfdd5e9e4060e3c5bd0b4f039",
+  "batches": 212,
+  "source": "/home/ubuntu/wsp-cnn-reproduction/round33.py",
+  "source_hash": "a64baa65325cb19e17e2be9908ddafd3003f877c3c783235ca299a44323be75e",
+  "interpretation": "The apparel readouts share correlated directions, and simple row-norm equalization could not separate them. Test a mild weight-only spectral balancing within the five confusing apparel classes, raising weak discriminative directions and reducing dominant shared directions with a quarter-power rescaling. Preserve the group mean and transform biases consistently. Development paired result {\"rescued\": 358, \"regressed\": 325, \"gain\": 0.06599999964237213}. Practice paired result {\"rescued\": 27, \"regressed\": 28, \"gain\": -0.02500000037252903}. Accepted.",
+  "ledger_hash": "6d4fb4119bac05d42e53fe4b290fd58f3925894cdf50377d46c1ebfbea830147"
+}

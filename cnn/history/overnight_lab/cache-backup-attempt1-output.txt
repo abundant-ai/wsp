@@ -1,0 +1,2 @@
+rsync: [receiver] write error: Broken pipe (32)
+rsync error: error in socket IO (code 10) at io.c(849) [receiver=3.4.1]

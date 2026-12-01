@@ -1,0 +1,6 @@
+{"iteration": 22, "base": "iter-21.pt", "used": 0}
+{"probe": "i22-shirt-texture-practice", "accuracy": 84.475, "ce": 0.44698, "used": 8, "class_accuracy": [78.0, 96.0, 72.5, 86.8, 75.0, 94.0, 56.8, 92.5, 97.2, 96.0], "confirm_accuracy": 84.333}
+PRACTICE_PAIRED {'rescued': 6, 'regressed': 5, 'gain': 0.02500000037252903}
+{"probe": "i22-shirt-texture-development", "accuracy": 83.85, "ce": 0.45835, "used": 106, "class_accuracy": [80.0, 96.2, 74.1, 86.9, 73.1, 92.6, 53.9, 91.0, 95.3, 95.3], "confirm_accuracy": null}
+DEVELOPMENT_PAIRED {'rescued': 76, 'regressed': 77, 'gain': -0.001999999862164259}
+{"saved": "iter-22.pt", "selected": "iter-21.pt", "batches": 106, "interpretation": "Single interior-texture shirt readout. Confirmation 84.3333 -> 84.3333; development 83.8520 -> 83.8500. Require both confirmation improvement and no development regression; no coefficient sweep."}

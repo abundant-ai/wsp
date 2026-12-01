@@ -1,0 +1,11 @@
+{
+  "token_id": 248069,
+  "key": "model.language_model.embed_tokens.weight",
+  "delta_norm": 0.03610050678253174,
+  "actual_delta_norm": 0.03617943450808525,
+  "rounding_relative_error": 0.02542182430624962,
+  "desired_mean_logit_offset": 2.0,
+  "actual_mean_logit_offset": 2.003053665161133,
+  "changed_row_entries": 987,
+  "causal_evidence": "fit32 6->8 and independent fitnext32 7->9,4rescues0regressions; negative intervention6->2; identical prompts/sampling/grading, both tied embedding uses hooked, execution verified"
+}

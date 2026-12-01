@@ -1,0 +1,195 @@
+{
+  "freeze": {
+    "selected": "11-coat-plus-top-error",
+    "sha256": "28f71573a05701d81bbe4efd84be687e59324f9de1fc633013811736d4e30fc3",
+    "base_sha256": "c0a24e22f89ebdb77d93da1b53441592a9e3c348db9fb51dcfabd5feee3c848e",
+    "unix": 1794608418.7570186,
+    "candidate_count": 19,
+    "selection": "Highest practice accuracy among explicitly authored candidates; no final evaluation consulted. Diagnosis gain small, so transfer uncertain. Final heldout sets were already evaluated in earlier studies.",
+    "metrics": {
+      "derive": {
+        "n": 40000,
+        "accuracy": 83.92749786376953,
+        "ce": 0.45424747467041016,
+        "rescues": 284,
+        "regressions": 282,
+        "class_accuracy": [
+          80.46208190917969,
+          96.19283294677734,
+          74.2584228515625,
+          87.42799377441406,
+          75.62251281738281,
+          92.91397094726562,
+          50.623748779296875,
+          91.5894775390625,
+          95.22245025634766,
+          94.93134307861328
+        ]
+      },
+      "diagnose": {
+        "n": 10000,
+        "accuracy": 83.8499984741211,
+        "ce": 0.4622756242752075,
+        "rescues": 69,
+        "regressions": 62,
+        "class_accuracy": [
+          82.31827545166016,
+          96.12565612792969,
+          74.65753173828125,
+          84.40913391113281,
+          73.98373413085938,
+          93.76277923583984,
+          52.21773910522461,
+          91.34329223632812,
+          95.11493682861328,
+          94.6733627319336
+        ]
+      },
+      "practice": {
+        "n": 4000,
+        "accuracy": 84.92500305175781,
+        "ce": 0.4421831965446472,
+        "rescues": 37,
+        "regressions": 19,
+        "class_accuracy": [
+          81.0,
+          96.25,
+          74.5,
+          86.5,
+          77.5,
+          94.75,
+          53.749996185302734,
+          92.74999237060547,
+          97.25,
+          95.0
+        ]
+      }
+    },
+    "verification_sha256": "dfed4ba05bf67fbada1f5c24ee42a464dabdc3724468ce49cbe09afcf944064c",
+    "source_sha256": "9fc071709543878b9db1368ad9129a5226055adb2ca2a481626f555365cd8ada"
+  },
+  "sets": {
+    "confirmation": {
+      "n": 1000,
+      "data_sha256": "b3a97bcca8288359ac6155e55820f2e41d435d654423250fe0f3806381384080",
+      "scores": {
+        "initial": {
+          "accuracy": 83.7,
+          "correct": 837,
+          "ce": 0.47726789116859436
+        },
+        "previous": {
+          "accuracy": 83.8,
+          "correct": 838,
+          "ce": 0.4747222363948822
+        },
+        "selected": {
+          "accuracy": 83.5,
+          "correct": 835,
+          "ce": 0.47521552443504333
+        }
+      },
+      "selected_vs_previous": {
+        "rescues": 7,
+        "regressions": 10,
+        "gain_pp": -0.3,
+        "paired_bootstrap_95_pp": [
+          -1.1,
+          0.5
+        ]
+      },
+      "selected_vs_initial": {
+        "rescues": 25,
+        "regressions": 27,
+        "gain_pp": -0.2,
+        "paired_bootstrap_95_pp": [
+          -1.6,
+          1.2
+        ]
+      }
+    },
+    "holdout": {
+      "n": 5000,
+      "data_sha256": "cfa033f4995924e96d6a7ed9a405949ffc598cc1d4fcb1d8826d26589d1b778b",
+      "scores": {
+        "initial": {
+          "accuracy": 83.2,
+          "correct": 4160,
+          "ce": 0.4687356948852539
+        },
+        "previous": {
+          "accuracy": 83.9,
+          "correct": 4195,
+          "ce": 0.4601188600063324
+        },
+        "selected": {
+          "accuracy": 83.72,
+          "correct": 4186,
+          "ce": 0.4589890241622925
+        }
+      },
+      "selected_vs_previous": {
+        "rescues": 29,
+        "regressions": 38,
+        "gain_pp": -0.18,
+        "paired_bootstrap_95_pp": [
+          -0.5,
+          0.14
+        ]
+      },
+      "selected_vs_initial": {
+        "rescues": 122,
+        "regressions": 96,
+        "gain_pp": 0.52,
+        "paired_bootstrap_95_pp": [
+          -0.06,
+          1.1
+        ]
+      }
+    },
+    "official": {
+      "n": 10000,
+      "data_sha256": "311345b5c56c1ba087e00ede270b143cfe27d63d2fff9a1b418c2f6e2c425020",
+      "scores": {
+        "initial": {
+          "accuracy": 82.18,
+          "correct": 8218,
+          "ce": 0.48824891448020935
+        },
+        "previous": {
+          "accuracy": 82.83,
+          "correct": 8283,
+          "ce": 0.481079638004303
+        },
+        "selected": {
+          "accuracy": 82.72,
+          "correct": 8272,
+          "ce": 0.4803652763366699
+        }
+      },
+      "selected_vs_previous": {
+        "rescues": 78,
+        "regressions": 89,
+        "gain_pp": -0.11,
+        "paired_bootstrap_95_pp": [
+          -0.37,
+          0.14
+        ]
+      },
+      "selected_vs_initial": {
+        "rescues": 254,
+        "regressions": 200,
+        "gain_pp": 0.54,
+        "paired_bootstrap_95_pp": [
+          0.12,
+          0.95
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Exploratory follow-up: prior runs already evaluated these sets.",
+    "One seed and adaptive checkpoint selection; intervals are paired bootstrap, not adjusted for study-level reuse.",
+    "Epoch15 weights were neither transferred nor loaded in this follow-up."
+  ]
+}

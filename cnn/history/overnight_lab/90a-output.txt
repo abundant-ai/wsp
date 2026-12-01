@@ -1,0 +1,7 @@
+{"iteration": 90, "base": "iter-89.pt", "used": 8}
+MEASURED_ERRORS practice 5.7220458984375e-06 0.0008780956268310547
+COMPOSITION practice {"paired_vs_current84": {"rescued": 12, "regressed": 10, "gain": 0.05000000074505806}, "additive_logit_prediction_max_error": 5.7220458984375e-06, "unconditional_mean_logit_max_error": 0.0008780956268310547, "mean_preservation_required": false, "accuracy_interaction_percentage_points": -0.05000000447034836}
+{"probe": "i90-line-pocket-development", "accuracy": 83.886, "ce": 0.45819, "used": 106, "class_accuracy": [80.5, 96.2, 74.1, 87.0, 75.0, 93.1, 51.4, 91.4, 95.2, 94.9], "confirm_accuracy": null}
+MEASURED_ERRORS development 5.7220458984375e-06 4.76837158203125e-07
+COMPOSITION development {"paired_vs_current84": {"rescued": 96, "regressed": 100, "gain": -0.007999999448657036}, "additive_logit_prediction_max_error": 5.7220458984375e-06, "unconditional_mean_logit_max_error": 4.76837158203125e-07, "mean_preservation_required": true, "accuracy_interaction_percentage_points": -0.0020000003278255463}
+{"saved": "iter-90.pt", "selected": "iter-89.pt", "batches": 106, "interpretation": "Fixed83 lineprojection composed withselected84 pocketreadout; no strength, subset or alternativecomposition sweep. Confirmation84.5000->84.5000;development83.8940->83.8860. Original90 practice-mean assertion failure corrected in90a without repeated forward or weight change. Mean preservation required only on development; additive-logit proof bothdatasets."}
